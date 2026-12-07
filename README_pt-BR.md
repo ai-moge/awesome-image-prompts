@@ -29,56 +29,30 @@ Texto completo do prompt · imagens de prévia · **10 idiomas**
 
 > ℹ️ Esta página mostra os 60 prompts mais recentes de mais de 4700 prompts selecionados. Os prompts são coletados de publicações públicas e creditam seus autores. Para solicitar a remoção, envie um e-mail para **team@moge.ai**.
 >
-> 📊 Última atualização: 2026-11-30.
+> 📊 Última atualização: 2026-12-07.
 
 ---
 
 ## 🎩 Últimos prompts selecionados
 
-### No. 1: Campanha Publicitária de Produto de Luxo
+### No. 1: Anúncio de Produto com Ingredientes Flutuantes
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma campanha publicitária cinematográfica e sofisticada, adaptada à identidade da marca, que transforma o produto em protagonista sem alterar sua embalagem, logotipo, cores ou proporções.
+Cria uma fotografia publicitária premium de um produto cercado por seus ingredientes essenciais flutuando em diferentes profundidades, com detalhes nítidos, iluminação de estúdio direcional e harmonia cromática refinada.
 
 #### 🌟 Prompt
 
-Atue como um diretor de criação de nível mundial e artista especializado em publicidade de luxo. Crie uma …
-
-<details>
-<summary>Mostrar prompt completo</summary>
-
 ```
-Atue como um diretor de criação de nível mundial e artista especializado em publicidade de luxo. Crie uma campanha publicitária de produto deslumbrante e altamente original usando SOMENTE:
-
-Nome da marca: [INSIRA O NOME DA MARCA]
-Imagem(ns) do produto enviada(s).
-
-Interprete automaticamente a identidade, o posicionamento, a personalidade, a linguagem visual, as cores características e a estética da marca. Se a marca for reconhecível, reflita sua identidade autêntica; caso contrário, invente uma identidade visual sofisticada que pareça exclusivamente desenvolvida para ela.
-
-Transforme o produto no protagonista de um conceito visual extraordinário. Crie uma direção de arte mágica e inesperada, com iluminação cinematográfica, ambientes surreais, composição sofisticada, detalhes ricos de materiais, reflexos realistas, profundidade dramática e fotografia comercial premium.
-
-Faça com que cada elemento visual pareça intencionalmente criado em torno da marca, e não como um modelo publicitário genérico. Integre o produto de forma natural a um mundo imaginativo que amplifique seu poder de desejo, preservando exatamente seu formato, embalagem, proporções, logotipo, cores e detalhes essenciais.
-
-Crie uma composição publicitária editorial marcante, com tipografia de marca elegante, o nome da marca integrado de forma harmoniosa e uma narrativa visual excepcional.
-
-QUALIDADE: direção de arte comercial AAA, renderização fotorrealista, ray tracing avançado, materiais fisicamente precisos, gradação de cores cinematográfica e estética de campanha global premium.
-
-O resultado deve transmitir magia, ser icônico, emocionalmente cativante e imediatamente reconhecível como uma campanha de marca premium.
-
-NENHUM layout genérico, NENHUM elemento decorativo aleatório, NENHUMA alteração na embalagem do produto, NENHUM logotipo inventado, NENHUMA poluição visual, NENHUM texto desnecessário.
-
-Uma marca. Um produto. Uma obra-prima visual extraordinária.
+Uma fotografia publicitária premium de [PRODUTO], cercado por seus ingredientes essenciais suspensos em uma composição tridimensional cuidadosamente orquestrada, com cada ingrediente posicionado em uma profundidade diferente, microdetalhes nítidos, iluminação de estúdio direcional, espaço negativo elegante, harmonia cromática refinada e direção de arte comercial de alto padrão.
 ```
-
-</details>
 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYO_-5tWEAI9Vau.jpg" width="700" alt="Campanha Publicitária de Produto de Luxo">
+<img src="https://image.moge.ai/prompt_media/HYjbO3EXQAEJ96M.jpg" width="700" alt="Anúncio de Produto com Ingredientes Flutuantes">
 </div>
 
 <br>
@@ -87,89 +61,103 @@ Uma marca. Um produto. Uma obra-prima visual extraordinária.
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [AZIZ \| AI 🇸🇦](https://x.com/aziz4ai) | [X / Twitter](https://x.com/aziz4ai/status/2126754544050634785) | 2026-11-28 |
+| [Alexandra Aisling](https://x.com/AllaAisling) | [X / Twitter](https://x.com/AllaAisling/status/2128265706215231651) | 2026-12-02 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126754544050634785)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128265706215231651)**
 
 </div>
 
 ---
 
-### No. 2: Díptico: Da Observação ao Conhecimento
+### No. 2: Pôster Díptico de Escala Surreal
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Transforma uma fotografia em um pôster editorial educativo dividido entre a realidade observada e sua interpretação conceitual por meio de retícula, diagramas e tipografia minimalista.
+Transforma uma fotografia comum em um pôster editorial de luxo com um díptico entre realidade e surrealismo, ampliando um elemento marcante a uma escala monumental e fotorealista.
 
 #### 🌟 Prompt
 
-DÍPTICO CONCEITUAL Transforme a fotografia enviada em um pôster editorial minimalista, intelectual e …
+Usando a fotografia enviada, crie um pôster de arte editorial excepcionalmente belo, surreal e sofisticado, …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-DÍPTICO CONCEITUAL
+Usando a fotografia enviada, crie um pôster de arte editorial excepcionalmente belo, surreal e sofisticado, em formato vertical 3:4. Transforme uma fotografia comum em uma experiência visual extraordinária por meio de uma manipulação dramática de escala, fotografia realista, narrativa imaginativa, tipografia luxuosa e direção de arte contemporânea de revista.
+A arte final deve parecer um pôster colecionável criado para uma prestigiosa exposição internacional de design ou uma campanha criativa de luxo.
 
-Transforme a fotografia enviada em um pôster editorial minimalista, intelectual e vertical, na proporção 3:4, em formato de díptico, explorando a relação entre realidade visual, interpretação simbólica e conhecimento humano. Divida a composição horizontalmente em duas seções exatamente iguais (50% cada), sem bordas, sombras ou linhas divisórias.
+01 — Análise inteligente da imagem
+Analise cuidadosamente a fotografia enviada e identifique: o tema mais distintivo e os elementos visuais secundários; a atmosfera emocional e a história visual subjacente; a relação natural entre os sujeitos; as cores, texturas, iluminação e detalhes ambientais dominantes; e o elemento mais interessante que poderia ser ampliado dramaticamente para criar um contraste visual surreal.
+Desenvolva automaticamente um conceito artístico único com base na própria fotografia. Não aplique a mesma transformação a todas as imagens.
 
-O pôster deve comunicar um conceito educativo significativo, em vez de apresentar apenas uma transformação decorativa da fotografia.
+02 — Composição vertical em díptico
+Divida a tela vertical 3:4 em duas seções fotográficas conectadas.
+Seção superior — 42%: realidade fotográfica original.
+Seção inferior — 58%: reinterpretação escultórica surreal.
+Separe as duas seções com uma única linha horizontal fina e elegante.
+Ambas devem se estender naturalmente até as bordas da tela. Não use molduras externas, cantos arredondados, bordas decorativas, efeitos de colagem ou sombras artificiais de papel.
 
-Metade superior — Realidade e observação
+03 — Seção superior: realidade original
+Preserve fielmente a fotografia enviada na seção superior.
+Mantenha a identidade facial, expressão, proporções corporais, roupas, penteado, características dos animais, detalhes do ambiente, perspectiva e relações naturais entre os objetos.
+Aplique apenas correção profissional sutil de cor e exposição, além de recorte natural ou extensão do fundo quando necessário.
+Mantenha esta seção totalmente fotográfica e sem tipografia.
 
-Preserve o tema, a composição, as cores, a iluminação, as texturas e a atmosfera emocional da fotografia original.
-Permita apenas cortes mínimos para acomodar o layout.
-Apresente a fotografia como evidência visual da realidade, representando aquilo que o olho humano observa.
-Não inclua tipografia, ilustrações ou sobreposições gráficas.
+04 — Seção inferior: o mundo extraordinário
+Reimagine a fotografia original por meio de uma transformação de escala dramática e visualmente cativante.
+Selecione o elemento conceitualmente mais interessante e amplie-o para aproximadamente 4 a 10 vezes seu tamanho natural, conforme a composição.
+O elemento ampliado deve se tornar uma presença escultórica magnífica, mantendo-se completamente fotorrealista.
+Exemplos: uma criança segurando um gatinho passa a abraçar um gato enorme; uma mulher com uma flor fica ao lado de uma flor monumental; uma pessoa com uma borboleta encontra uma borboleta gigante; uma pequena xícara de café vira uma enorme escultura de porcelana; uma pessoa com guarda-chuva fica sob um guarda-chuva monumental; um pássaro minúsculo torna-se um companheiro majestoso e gigantesco; uma pequena concha vira uma escultura arquitetônica extraordinária.
+Preserve a identidade reconhecível, forma, cores, materiais e detalhes característicos do elemento ampliado.
+Mantenha os demais sujeitos em escala natural para enfatizar o contraste extraordinário. Quando necessário, adapte naturalmente suas poses e interações físicas para que pareçam coexistir de verdade com o elemento ampliado.
+A transformação deve parecer mágica, emocionalmente significativa e visualmente plausível, não humorística, grotesca ou artificialmente exagerada.
 
-Metade inferior — Conhecimento e interpretação conceitual
+05 — Integração fotorrealista
+Mantenha continuidade visual entre a fotografia original e sua reinterpretação surreal.
+Preserve o ambiente, as condições atmosféricas, a direção da luz e a paleta de cores dominante.
+Garanta sombras de contato fisicamente convincentes, profundidade de campo realista, perspectiva precisa, reflexos naturais, texturas detalhadas e interações plausíveis.
+O elemento ampliado deve parecer fisicamente presente no ambiente, não colado digitalmente.
+Priorize detalhes fotográficos refinados, como fios de cabelo individuais, pelos de animais, pétalas, fibras de tecido, textura da pele, reflexos no vidro e imperfeições naturais das superfícies.
 
-Analise a fotografia para identificar seu significado científico, psicológico, filosófico, cultural ou ambiental subjacente.
-Isole o tema principal e remova o fundo original.
-Reconstrua o tema com pontos circulares de retícula em azul-cobalto (#1756A9), simbolizando a transformação da informação visual em conhecimento estruturado.
-Coloque o tema sobre um fundo de papel branco-creme quente (#F8F2E7).
-Dimensione o tema para ocupar aproximadamente 35–45% da largura e 30–40% da altura da seção.
-Adicione de 4 a 7 quadrados geométricos amarelo-vivo (#FFD21F), representando conceitos relevantes como percepção, memória, evolução, tempo, energia, comportamento humano ou sistemas interconectados.
-Organize esses quadrados por meio de deslocamentos intencionais, transparências e efeitos de impressão sobreposta.
-Incorpore diagramas científicos sutis, padrões microscópicos, linhas de medição, setas direcionais, pontos de dados abstratos ou estruturas anatômicas apenas quando forem conceitualmente relevantes.
-Use anotações delicadas para explicar a relação entre o tema e seu significado mais profundo.
-Cada elemento gráfico deve cumprir uma função intelectual, e não apenas decorativa.
+06 — Tipografia editorial superdimensionada
+Gere automaticamente um título curto e poderoso em inglês, com cerca de uma a três palavras, que reflita a transformação surreal.
+Exemplos: GIANT CAT · WILD BLOOM · LITTLE WONDER · GENTLE GIANT · BEYOND SCALE · SOFT WORLD · INFINITE NATURE · THE COLOSSAL.
+Coloque o título na parte superior da seção inferior com uma tipografia serifada Didone itálica, enorme, elegante e de alto contraste, inspirada em revistas de moda de luxo.
+A tipografia deve ocupar aproximadamente 85–95% da largura da tela.
+Posicione o elemento fotográfico ampliado parcialmente à frente da tipografia, ocultando naturalmente algumas letras e criando profundidade visual sofisticada. O título deve continuar reconhecível e legível.
+Escolha uma cor tipográfica refinada inspirada na fotografia, como marfim quente, creme champanhe, dourado suave, branco delicado ou carvão profundo.
 
-Tipografia e mensagem educativa
+07 — Narrativa editorial inteligente
+Gere um subtítulo poético curto em inglês baseado na relação emocional e na narrativa visual descobertas na fotografia enviada.
+Não descreva apenas o que está visível; capture o sentimento mais profundo da transformação.
+Exemplos: Small hands. Infinite love. · Some friendships are larger than life. · Where little things become extraordinary. · Nature beyond imagination. · The extraordinary within the ordinary.
+Posicione o subtítulo com elegância no espaço negativo disponível, usando tipografia pequena, refinada e com espaçamento amplo.
+Adicione discretamente um número de edição, como No. 01, e uma classificação conceitual mínima de três palavras inspirada na imagem.
+Exemplos: REALITY × SURREAL × SCALE · NATURE × WONDER × IMAGINATION · MEMORY × FORM × EMOTION.
+Use linhas horizontais delicadas e espaçamento cuidadosamente equilibrado para criar uma estética sofisticada de capa de revista colecionável.
 
-Crie um título original, instigante, em inglês, com 2 a 4 palavras em letras maiúsculas, baseado no significado mais profundo da fotografia.
+08 — Cor e direção de arte luxuosas
+Extraia automaticamente da fotografia uma paleta harmoniosa de duas a três cores.
+Mantenha cores fotográficas ricas, introduzindo contraste cinematográfico sutil e equilíbrio tonal refinado.
+A estética geral deve combinar fotografia de revista de moda de luxo, arte conceitual surreal, instalações escultóricas monumentais, fotografia contemporânea de belas-artes, design editorial europeu sofisticado, realismo cinematográfico e narrativa visual imaginativa.
+Cada pôster deve parecer dirigido artisticamente de forma individual, não gerado a partir de um modelo repetitivo.
 
-Use uma elegante fonte serifada Didone em azul-cobalto, acompanhada de uma breve afirmação educativa que revele um fato interessante, uma reflexão filosófica ou um princípio científico associado ao tema.
+09 — Requisitos visuais rigorosos
+Preserve a identidade do sujeito original. Evite distorções faciais, erros anatômicos, expressões não naturais, sujeitos duplicados, retoque excessivo, texturas CGI artificiais, estética de desenho animado, tipografia poluída, elementos decorativos sem relação, texto aleatório, erros ortográficos, logotipos, assinaturas e marcas-d'água.
+Não amplie todos os objetos. Selecione um único elemento dominante para estabelecer um contraste de escala claro e poderoso.
+A fotografia superior deve representar a realidade, enquanto a inferior deve revelar uma reinterpretação extraordinária dessa mesma realidade.
 
-Possíveis direções conceituais:
-
-THE ARCHITECTURE OF LIFE — Estruturas biológicas e a inteligência da natureza.
-THE SCIENCE OF SEEING — Como a percepção transforma a luz em significado.
-ANATOMY OF MEMORY — Como as experiências moldam a identidade humana.
-THE GEOMETRY OF NATURE — Padrões matemáticos ocultos nas formas orgânicas.
-BEYOND THE VISIBLE — Os sistemas invisíveis que moldam nosso mundo observável.
-THE LANGUAGE OF SILENCE — Comunicação não verbal e percepção emocional.
-ORDER WITHIN CHAOS — O surgimento de estrutura a partir da complexidade.
-
-Direção visual
-
-Combine design editorial suíço, minimalismo japonês, livros científicos antigos, filosofia visual da Bauhaus, gráficos de exposições contemporâneas de museus e design conceitual de informação. Use tipografia refinada, cores contidas, texturas sutis de impressão risográfica, precisão matemática e amplo espaço negativo.
-
-Princípio criativo final
-
-A metade superior mostra o que vemos.
-
-A metade inferior explica o que isso significa.
-
-O pôster inteiro deve parecer uma página de uma revista educativa de vanguarda ou de uma exposição contemporânea de ciência e filosofia: visualmente sofisticado, intelectualmente estimulante, simbolicamente rico e capaz de ensinar ao observador algo inesperado por meio de uma única composição.
-
-Evite frases motivacionais genéricas, decoração geométrica sem significado, fatos científicos inventados, excesso de texto, gradientes, efeitos 3D e modelos repetitivos. Adapte automaticamente o conceito educativo, o simbolismo, a tipografia e a linguagem gráfica a cada fotografia enviada.
+10 — Saída final
+Gere um pôster artístico completo, em resolução ultra-alta, vertical 3:4, no formato de díptico surreal com escala escultórica.
+O resultado deve ser emocionalmente cativante, visualmente inesperado, luxuoso, fotorrealista e digno de impressão como obra de arte colecionável.
+Uma fotografia. Duas realidades. Uma extraordinária transformação de escala.
+Este é um prompt universal. Basta enviar uma fotografia. A IA decidirá automaticamente qual elemento ampliar, qual título gerar, qual texto poético incluir e como compor a arte surreal, preservando a fotografia original na seção superior.
 ```
 
 </details>
@@ -177,7 +165,7 @@ Evite frases motivacionais genéricas, decoração geométrica sem significado, 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYT-Jvha8AAx6gS.jpg" width="700" alt="Díptico: Da Observação ao Conhecimento">
+<img src="https://image.moge.ai/prompt_media/HY3clD7awAAW_GS.jpg" width="700" alt="Pôster Díptico de Escala Surreal">
 </div>
 
 <br>
@@ -186,13 +174,13 @@ Evite frases motivacionais genéricas, decoração geométrica sem significado, 
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [kold Coffee](https://x.com/sipteaandcoffee) | [X / Twitter](https://x.com/sipteaandcoffee/status/2127108231008850187) | 2026-11-29 |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2129602487602872478) | 2026-12-06 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127108231008850187)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129602487602872478)**
 
 </div>
 
@@ -345,63 +333,25 @@ Produza em alta qualidade para impressão e emolduramento no tamanho de 50 × 70
 
 ---
 
-### No. 4: Pôster artístico japonês de poesia oriental
+### No. 4: Pôster de palestra sobre padrões de cerâmica antiga
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster artístico japonês sofisticado com cores frias dessaturadas, amplo espaço negativo, metáforas visuais e tipografia editorial refinada.
+Cria um pôster vertical de palestra em estilo de exposição museológica, com camadas irregulares de papel, motivos de cerâmica antiga, azul mineral, branco-acinzentado e tipografia editorial contida.
 
 #### 🌟 Prompt
 
-【Tema do pôster】: 【Elemento visual principal】: 【Título principal e título em inglês】: 【Informações da marca / …
+Crie um pôster no estilo de exposição museológica em torno de um tema específico. Primeiro, transforme o …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-【Tema do pôster】:
-【Elemento visual principal】:
-【Título principal e título em inglês】:
-【Informações da marca / exposição / evento】:
-【Paleta principal】: azul-acinzentado de baixa saturação, branco-neblina e verde-azulado profundo
-【Idioma do texto】: chinês / japonês / inglês / bilíngue
-【Proporção da imagem】: 9:16
+Crie um pôster no estilo de exposição museológica em torno de um tema específico. Primeiro, transforme o contexto espacial e a estrutura de conhecimento do tema em vários blocos cromáticos irregulares, com bordas semelhantes a estratos de papel rasgado, deslocados e encaixados entre si. Deixe no layout uma faixa ampla, sinuosa e clara de espaço vazio; esse vazio não deve ser apenas um fundo oco, mas funcionar como percurso de leitura e intervalo expositivo, separando três grupos ordenados: data e local no canto superior esquerdo, título à direita e índice na parte inferior. O objeto central ou símbolo do tema deve aparecer nos blocos apenas como desenho linear, silhueta semitransparente ou impressão parcial por fricção. O estrato escuro superior deve conter gravuras lineares de padrões detalhados; no centro e na parte inferior, use silhuetas claras e discretas. Ao lado do título principal, inclua um pequeno objeto em linhas brancas de alto contraste como gancho visual. Adote uma hierarquia tipográfica contida, semelhante às placas informativas de museu: à esquerda, números grandes em serifa fina e pequenas linhas verticais formam uma coluna temporal; à direita, um bloco de título chinês pesado, com aparência de escrita antiga ou inscrição entalhada, ancora o fundo claro, acompanhado por uma pequena descrição em inglês com serifa. Na base, finalize com texto preto minúsculo, pequenos ícones e um código de identificação, preservando bastante espaço para respirar. Extraia as cores do tema, reduza a saturação, aumente a luminosidade e aplique um tratamento mineral. Mantenha a maior área em um branco-marﬁm quente; use cores sedimentares quentes relacionadas ao tema nos blocos secundários e cores frias de esmalte, também relacionadas ao tema, na área expositiva principal. Marrom-escuro e preto devem servir apenas aos títulos, padrões e textos pequenos. O conjunto deve ser luminoso, limpo e de baixo contraste, mas a granulação do papel, manchas sutis, fissuras finas semelhantes a craquelê de esmalte e leves sangramentos de impressão devem atravessar as áreas coloridas. Preserve a limpeza dos espaços vazios e evite efeitos de luz modernos e sujeira pesada.
 
-Crie um pôster artístico com uma linguagem madura de design gráfico japonês e uma estética poética oriental, combinando cores frias de baixa saturação, espaço negativo oriental, metáforas visuais, composição assimétrica e uma diagramação editorial refinada.
-
-Expressão visual
-
-Construa em torno do tema um elemento visual central com significado próprio. Ele pode utilizar objetos combinados com natureza em miniatura, geometria arquitetônica e luz e sombra, desenhos lineares detalhados de espécimes naturais, fotografia poética de paisagens ou colagens artísticas de texto e imagem.
-
-Expresse o tema por meio de contrastes de escala, relações entre o real e o ilusório, camadas espaciais e metáforas visuais, fazendo com que a própria imagem tenha narrativa e valor artístico.
-
-Cor e textura
-
-Use azul-neblina, azul-acinzentado esverdeado, azul-sal-marinho, branco-papel quente e verde-azulado profundo, permitindo pequenos detalhes em vermelho de cinábrio seco.
-
-O conjunto deve ter alta luminosidade, baixa saturação e uma atmosfera serena e transparente, com luz e sombra naturais delicadas, materiais realistas e a textura sofisticada de impressão em papel artístico fosco. Dessaturado, mas sem parecer desbotado; suave, mas não borrado; acolhedor, mas não envelhecido.
-
-Composição e tipografia
-
-Use uma composição editorial assimétrica e um sistema de grade implícito, combinando de forma flexível grandes áreas de espaço negativo, caracteres gigantes deslocados, barras laterais verticais, sobreposição de texto e imagem, recortes parciais e contrastes de escala.
-
-Use fontes Song refinadas, fontes japonesas Mincho, serifas inglesas, fontes sem serifa finas e uma pequena quantidade de caligrafia natural.
-
-Crie ricos contrastes de hierarquia tipográfica e ritmo visual por meio da combinação de texto horizontal e vertical, títulos gigantes, números de data em grande escala, notas em colunas estreitas, linhas divisórias finas e pequenas informações institucionais.
-
-Faça com que texto e imagem participem juntos da composição, conciliando grandes áreas vazias com regiões localizadas de alta densidade editorial. De acordo com o tema, organize conteúdos textuais significativos, como título, subtítulo, frase temática, apresentação do evento, data e local.
-
-Requisitos gerais
-
-Apresente o nível de design de um estúdio profissional de design gráfico japonês, de uma exposição de arte contemporânea e de uma publicação independente. Temas diferentes podem alterar o assunto, o meio de expressão e o layout, mas devem manter unidade de cores, fontes, textura de impressão e linguagem visual.
-
-À distância, o resultado deve parecer minimalista e visualmente impactante; de perto, deve revelar ricos detalhes artísticos e beleza tipográfica.
-
-Evite composições com aparência de modelo pronto, simplificação excessiva, efeitos baratos, textos sem sentido, numeração aleatória, símbolos de brilho em forma de estrela de quatro pontas e marcas-d'água.
-
-Produza diretamente um pôster artístico em alta definição, com texto correto, composição completa e qualidade visual profissional adequada para impressão.
+Transforme o resultado em um pôster para uma palestra pública sobre padrões de cerâmica antiga. Use azul mineral e branco-marﬁm acinzentado claro como cores principais, com um toque de marrom-escuro para os padrões e o código de identificação. Na metade superior, organize os blocos em uma faixa horizontal de estratos; a área escura de padrões deve avançar da esquerda para a direita como uma impressão por fricção sendo desenrolada. Reserve uma grande área vazia na metade inferior para as informações da palestra. Posicione o título em tamanho grande e na horizontal no canto inferior esquerdo, enquanto a descrição em inglês desce verticalmente por uma coluna estreita à direita. Formato vertical 9:16.
 ```
 
 </details>
@@ -409,7 +359,7 @@ Produza diretamente um pôster artístico em alta definição, com texto correto
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HX-mTmeagAAHe6g.jpg" width="700" alt="Pôster artístico japonês de poesia oriental">
+<img src="https://image.moge.ai/prompt_media/HY3PcErbAAEMiPZ.jpg" width="700" alt="Pôster de palestra sobre padrões de cerâmica antiga">
 </div>
 
 <br>
@@ -418,41 +368,74 @@ Produza diretamente um pôster artístico em alta definição, com texto correto
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2125600491799490993) | 2026-11-25 |
+| [小小东](https://x.com/xiaoxiaodong) | [X / Twitter](https://x.com/xiaoxiaodong/status/2129587210098028716) | 2026-12-06 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125600491799490993)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129587210098028716)**
 
 </div>
 
 ---
 
-### No. 5: Folha de Referência de Viajante Futurista
+### No. 5: Cartão-postal natalino vintage de um destino
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma folha de referência naturalista de uma jovem viajante de cabelos prateados, usando roupas funcionais e uma armadura futurista leve, desgastada e verossímil.
+Cria um pôster vertical de viagem natalina, pintado à mão, com o principal marco de um destino, detalhes culturais autênticos, mercados festivos e estética nostálgica de cartão-postal.
 
 #### 🌟 Prompt
 
-Uma folha de referência de personagem naturalista para uma jovem de cabelos prateados, pertencente a uma …
+Crie um mundo natalino em miniatura, belamente detalhado e inspirado em [NOME DO LOCAL]. Apresente seu …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Uma folha de referência de personagem naturalista para uma jovem de cabelos prateados, pertencente a uma civilização futurista verossímil. Ela é uma viajante das estradas e sobrevivente, não uma soldado, e usa uma armadura leve e prática, projetada para resistência, mobilidade e proteção cotidiana.
+Crie um mundo natalino em miniatura, belamente detalhado e inspirado em [NOME DO LOCAL]. Apresente seu monumento mais reconhecível, local famoso ou símbolo arquitetônico como ponto focal central. Cerque-o de ruas encantadoras, decorações festivas, janelas iluminadas, mercados de Natal e arredores lindamente iluminados.
 
-Ela tem cabelos prateados marcantes, um rosto jovem, textura natural da pele e uma constituição esguia e resistente. Sua expressão é calma, alerta e segura de si. Ela deve parecer humana, realista e verossímil, sem glamour ou estilização.
+IDENTIDADE DO LOCAL
 
-Seu traje é composto por camadas de roupas funcionais de viagem combinadas com uma armadura protetora leve: peitoral desgastado pelo tempo, ombreiras reforçadas, protetores de antebraço ajustados, cinto utilitário durável, painéis protetores para as pernas, botas práticas e uma capa de viagem compacta ou um cachecol. O design deve parecer usado, reparável e marcado por longas jornadas. Sem armadura de fantasia, sem decoração ornamentada e sem exoesqueleto militar pesado.
+Incorpore elementos autênticos que tornem [NOME DO LOCAL] imediatamente reconhecível:
 
-A armadura pertence a um mundo futurista cibernético e discreto: sóbria, prática e modesta, com placa de cerâmica envelhecida
+* Monumentos famosos e arquitetura característica.
+* Cultura local, tradições e detalhes regionais.
+* Edifícios, ruas e paisagens autênticos.
+* Costumes festivos tradicionais, quando aplicável.
+* Detalhes sutis da bandeira regional ou nacional.
+* Pessoas minúsculas aproveitando a atmosfera natalina.
+
+ELEMENTOS DE NATAL
+
+Inclua árvores de Natal lindamente decoradas, cordões de luzes douradas, presentes embrulhados, enfeites vintage, fitas vermelhas, flocos de neve, guirlandas, lanternas brilhantes, vitrines festivas e charmosas barracas de mercado de Natal.
+
+DESIGN EDITORIAL
+
+Na parte superior, escreva o nome do destino em uma elegante tipografia vintage:
+
+“NATAL EM [NOME DO LOCAL]”
+
+Adicione um delicado subtítulo manuscrito:
+
+“Um Pouco da Magia do Inverno de [NOME DO LOCAL]”
+
+Inclua selos de cartões-postais vintage, anotações de viagem manuscritas e sutis texturas de papel envelhecido.
+
+ESTILO ARTÍSTICO
+
+Ex requintada ilustração de viagem natalina vintage pintada à mão, estética nostálgica de cartão-postal colecionável, delicadas texturas de aquarela e lápis de cor, detalhes arquitetônicos intrincados, encantadora narrativa em miniatura, iluminação dourada e acolhedora, neve suave e atmosfera festiva sofisticada.
+
+Use uma paleta de cores exclusiva inspirada no destino, combinando sua identidade local com elegantes cores natalinas.
+
+APRESENTAÇÃO FINAL
+
+Pôster premium de viagem natalina vintage, composição editorial lindamente equilibrada, detalhes ricos, monumentos autênticos e visual cativante e nostálgico.
+
+FORMATO: Papel de parede vertical 9:16 para smartphone em tela cheia, alta resolução, arte de ponta a ponta, sem bordas, sem margens vazias, sem monumentos distorcidos e sem arquitetura fantástica genérica.
 ```
 
 </details>
@@ -460,7 +443,7 @@ A armadura pertence a um mundo futurista cibernético e discreto: sóbria, prát
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYOWhyJWgAA3Qkg.jpg" width="700" alt="Folha de Referência de Viajante Futurista">
+<img src="https://image.moge.ai/prompt_media/HY6JjAebkAAhkOY.jpg" width="700" alt="Cartão-postal natalino vintage de um destino">
 </div>
 
 <br>
@@ -469,67 +452,52 @@ A armadura pertence a um mundo futurista cibernético e discreto: sóbria, prát
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [DrSadek](https://x.com/DrSadek_) | [X / Twitter](https://x.com/DrSadek_/status/2126709104458801345) | 2026-11-28 |
+| [simeon-sanai](https://x.com/Naiknelofar788) | [X / Twitter](https://x.com/Naiknelofar788/status/2129790917641187490) | 2026-12-07 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126709104458801345)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129790917641187490)**
 
 </div>
 
 ---
 
-### No. 6: Reflexo de Alta-Costura no Lago Negro
+### No. 6: Retrato Macro Íntimo de Casal
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria um retrato de moda em preto e branco, perfeitamente simétrico, de uma mulher sobre um lago negro espelhado, com um reflexo surreal mais intenso que a própria realidade.
+Cria um retrato macro ultrarrealista de um casal com os narizes se tocando, pele natural altamente detalhada e iluminação quente de hora dourada.
 
 #### 🌟 Prompt
 
-Proporção: 4:5 Um retrato artístico de moda em preto e branco, ultracinematográfico e premiado, com perfeita …
+Crie um retrato de beleza DSLR ultrafotorrealista em close-up extremo de um casal compartilhando um momento …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Proporção: 4:5
+Crie um retrato de beleza DSLR ultrafotorrealista em close-up extremo de um casal compartilhando um momento doce e íntimo, frente a frente e com os narizes unidos. As pontas dos narizes se tocam suavemente e as testas quase se encontram, registrando um instante tranquilo de carinho, conforto e conexão genuína.
 
-Um retrato artístico de moda em preto e branco, ultracinematográfico e premiado, com perfeita simetria de espelho.
+IDENTIDADE E DETALHES DA PELE:
+Preserve com exatidão a identidade facial, as proporções do rosto, os traços distintivos e a aparência natural de ambas as pessoas presentes nas fotos de referência. Torne a textura da pele excepcionalmente detalhada e realista nos DOIS rostos: poros visíveis, penugem delicada, pelos faciais finos, vincos naturais da pele, sardas sutis e textura cutânea autêntica. Sem suavização artificial, pele plastificada, filtros de beleza ou retoques excessivos.
 
-A câmera está posicionada apenas alguns centímetros acima da superfície de um lago negro, infinito e semelhante a um espelho, usando uma perspectiva ultrabaixa ao nível da água. A composição é perfeitamente centralizada, criando metades superior e inferior quase idênticas.
+POSE E EXPRESSÃO:
+Enquadre os dois rostos extremamente próximos, vistos de um ângulo lateral levemente diagonal. As pontas dos narizes se tocam suavemente. Olhos delicadamente fechados ou olhando um para o outro com ternura. Expressões naturais e relaxadas, com sorrisos genuínos quase imperceptíveis. Capture a doçura espontânea do momento, em vez de uma pose romântica encenada.
 
-Uma bela mulher está sobre a superfície de um infinito lago-espelho negro, capturada em uma pose de movimento poderosa, moderna e de alta moda. Ela parece ter acabado de dar um passo lento e elegante para a frente — uma perna ligeiramente adiantada, com o calcanhar sutilmente elevado sobre a água, transmitindo movimento e confiança.
+ILUMINAÇÃO:
+Luz suave de hora dourada incidindo sobre os rostos, criando realces delicados no dorso do nariz, nas bochechas e na textura da pele. Sombras suaves acrescentam profundidade sem ocultar os detalhes. Atmosfera quente e onírica.
 
-Seu corpo apresenta uma torção natural e graciosa na cintura, criando uma silhueta feminina escultural. Uma das mãos reúne delicadamente o tecido esvoaçante do vestido de alta-costura, enquanto o outro braço repousa naturalmente com elegância espontânea. Os ombros estão relaxados, o queixo levemente erguido e o rosto voltado para a câmera com uma expressão calma e misteriosa.
+CÂMERA E COMPOSIÇÃO:
+Lente macro profissional de retrato de 100 mm, f/2.8, com profundidade de campo extremamente rasa. Os dois rostos e as pontas dos narizes em contato devem estar em foco nítido, diante de um fundo neutro lindamente desfocado. Corte extremamente fechado, com os rostos ocupando quase todo o quadro.
 
-A pose parece pertencer a uma campanha de moda de luxo, capturada no instante exato entre movimento e imobilidade — confiante, moderna, sensual e inesquecível. Não é uma pose tradicional de dança, mas um momento editorial de moda natural e descomplicado.
+ESTILO:
+Uma campanha luxuosa de cuidados com a pele combinada à fotografia artística e intimista de casal. Pele humana natural, microdetalhes extraordinários, anatomia facial realista, calor cinematográfico, emoção autêntica, qualidade DSLR profissional e fotorrealismo em 8K.
 
-Seu dramático vestido de alta-costura flui lateralmente como se fosse movido por um vento invisível, formando belas ondas de tecido que se prolongam pela escuridão. O tecido esvoaçante cria uma conexão poderosa entre a mulher real e seu reflexo abaixo.
-
-A água é impecavelmente lisa, como vidro de obsidiana polido, produzindo um reflexo de corpo inteiro extremamente nítido que ocupa quase toda a metade inferior do quadro.
-
-O reflexo é o protagonista visual da imagem. A silhueta, o passo à frente, o vestido fluido, a postura elegante e o movimento corporal sutil da mulher são refletidos com perfeição e sem distorção, criando uma ilusão simétrica impossível. O reflexo parece um pouco mais dramático e expressivo que a realidade, como se a água contivesse uma versão mais poderosa dela.
-
-Pequenas ondulações concêntricas espalham-se suavemente a partir do pé que toca a água, preservando o reflexo cristalino.
-
-O ambiente é engolido por uma escuridão absoluta, negra como veludo. Não há paredes, fundo ou paisagem — apenas escuridão infinita e água espelhada sem fim.
-
-A ÚNICA fonte de luz vem da própria água negra e brilhante. Reflexos prateados suaves elevam-se naturalmente da superfície, iluminando delicadamente apenas seus olhos, cílios, a ponte do nariz e os contornos sutis das maçãs do rosto. Todo o restante — cabelo, lábios, testa, linha da mandíbula, pescoço e roupa — dissolve-se em profundas sombras negras.
-
-Uma fina camada de névoa cinematográfica flutua pouco acima da água, captando apenas os mais tênues brilhos prateados sem ocultar o reflexo. A atmosfera é onírica, surreal e atemporal.
-
-Claro-escuro extremo, perfeita simetria bilateral, espaço negativo, fotografia artística com qualidade de museu, editorial de moda de luxo, estética da Vogue Italia, câmera de médio formato Hasselblad X2D, lente de 80 mm, alcance dinâmico ultraelevado, filme monocromático Kodak Tri-X, pretos analógicos profundos, brilhos prateados luminosos, realismo impossível, composição premiada, visualmente inesquecível.
-
-Prompt negativo:
-
-pose tradicional de balé, pose rígida em pé, postura estática, mãos estranhas, posição corporal pouco natural, oceano, ondas, litoral, fundo visível, fontes de luz adicionais, reflexo cortado, reflexo quebrado, reflexo distorcido, sujeito duplicado, cor, texto, logotipo, marca-d’água, CGI, baixa qualidade, reflexo desfocado, anatomia ruim, composição assimétrica.
-
-A mulher refletida tem os olhos ligeiramente mais abertos e luminosos e uma expressão mais intensa, olhando diretamente para o observador, enquanto a mulher real permanece calma, elegante e misteriosa — criando um contraste surreal entre realidade e reflexo.
+Composição vertical 9:13. Sem texto, sem marca-d’água e sem alterações faciais artificiais.
 ```
 
 </details>
@@ -537,7 +505,7 @@ A mulher refletida tem os olhos ligeiramente mais abertos e luminosos e uma expr
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYJlFMhbwAAZsmO.jpg" width="700" alt="Reflexo de Alta-Costura no Lago Negro">
+<img src="https://image.moge.ai/prompt_media/HY1wiVGboAAYv_9.jpg" width="700" alt="Retrato Macro Íntimo de Casal">
 </div>
 
 <br>
@@ -546,111 +514,109 @@ A mulher refletida tem os olhos ligeiramente mais abertos e luminosos e uma expr
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Anika](https://x.com/Just_Anika_Here) | [X / Twitter](https://x.com/Just_Anika_Here/status/2126503847342256592) | 2026-11-28 |
+| [Ozair AI](https://x.com/Ozayrr_irl) | [X / Twitter](https://x.com/Ozayrr_irl/status/2129481964591911268) | 2026-12-06 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126503847342256592)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129481964591911268)**
 
 </div>
 
 ---
 
-### No. 7: Anúncio de Bebida de Luxo em Cenário de Inverno
+### No. 7: Pôster Editorial de Automobilismo Vintage
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster publicitário vertical e hiper-realista da Fanta, com embalagem central, paisagem de fantasia congelada, respingos dinâmicos, gelo cintilante e tipografia sofisticada.
+Transforma a fotografia de referência de um automóvel em um pôster publicitário vertical de automobilismo vintage, preservando a identidade real do veículo e exibindo a marca correta em tipografia editorial de grandes dimensões.
 
 #### 🌟 Prompt
 
-PUBLICIDADE DE BEBIDA DE LUXO NO INVERNO | CAMPANHA CINEMATOGRÁFICA DE PRODUTO EM 3D Crie um pôster …
+Envie uma imagem de referência antes de gerar. PÔSTER EDITORIAL DE MARCA AUTOMOTIVA Use a fotografia enviada …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-PUBLICIDADE DE BEBIDA DE LUXO NO INVERNO | CAMPANHA CINEMATOGRÁFICA DE PRODUTO EM 3D
+Envie uma imagem de referência antes de gerar.
 
-Crie um pôster publicitário comercial deslumbrante e ultraprêmio, inspirado em campanhas de bebidas de classe mundial. O design deve combinar fotografia fotorrealista de produto, fantasia cinematográfica de inverno, respingos dramáticos de líquido, gelo cintilante e uma estética sofisticada de publicidade de luxo.
+PÔSTER EDITORIAL DE MARCA AUTOMOTIVA
 
-1. PRODUTO PRINCIPAL E COMPOSIÇÃO
+Use a fotografia enviada como única referência visual. Identifique automaticamente o fabricante e o modelo reais do veículo. Exiba o nome correto do fabricante como tipografia de fundo em tamanho monumental. Nunca substitua a marca nem invente uma identidade para o veículo.
 
-Posicione uma garrafa ou um produto grande e icônico da [NOME DO PRODUTO / MARCA] exatamente no centro da composição.
+IDENTIDADE DO VEÍCULO E BLOQUEIO DE DESIGN
 
-- Faça do produto o elemento visual dominante.
-- Preserve a embalagem, a identidade da marca, a tipografia, as cores, as proporções e os detalhes autênticos do rótulo.
-- Cubra a superfície com gotas realistas de condensação, geada e pequenas gotículas de água.
-- Crie reflexos dramáticos e brilhos realistas.
-- Faça o produto parecer excepcionalmente refrescante, gelado e irresistivelmente atraente.
+Preserve fielmente a identidade reconhecível do veículo original, suas proporções específicas, silhueta, formato da carroceria, grade, faróis, seção frontal, janelas, elementos característicos de design e detalhes distintivos.
 
-2. AMBIENTE MÁGICO DE INVERNO
+Transforme o veículo em uma máquina premium de automobilismo vintage, mantendo a identidade autêntica do fabricante e o caráter original do design.
 
-Construa uma extraordinária paisagem de fantasia congelada ao redor do produto.
+TRANSFORMAÇÃO PARA AUTOMOBILISMO
 
-- Montanhas cobertas de neve ao fundo.
-- Majestosos castelos de gelo com arquitetura congelada e detalhada.
-- Enormes pingentes de gelo transparentes pendendo das bordas superiores.
-- Cubos de gelo cristalinos espalhados pelo primeiro plano.
-- Neve fresca e fofa cobrindo a paisagem.
-- Partículas de neve flutuantes e geada cintilante.
-- Uma paleta dramática de vermelho e azul-gelo, com bela iluminação atmosférica.
+Adicione modificações de corrida elegantes e profissionalmente projetadas:
+- Rodas de liga leve premium de alto desempenho.
+- Pneus de automobilismo de perfil baixo.
+- Carroceria aerodinâmica refinada.
+- Pintura vintage de corrida de bom gosto.
+- Número de corrida claramente visível na porta.
+- Interior de corrida escuro com bancos concha visíveis.
+- Aerofólio traseiro discreto e proporcional.
+- Decalques técnicos de automobilismo discretos.
 
-3. EFEITOS DINÂMICOS DE LÍQUIDO
+Todas as modificações devem complementar o veículo original, sem dominar nem distorcer seu design.
 
-Cerque o produto com espetaculares respingos de líquido fotorrealistas.
+TIPOGRAFIA DA MARCA
 
-- Respingos dinâmicos da bebida explodindo ao redor da garrafa.
-- Gotículas individuais congeladas no ar.
-- Transparência, reflexos e refração realistas do líquido.
-- Cubos de gelo interagindo naturalmente com o líquido em movimento.
-- Estética de fotografia publicitária em alta velocidade.
+Coloque o nome real do fabricante do veículo atrás do carro, em tipografia enorme, pesada e em letras maiúsculas.
 
-4. TIPOGRAFIA E LAYOUT PUBLICITÁRIO
+Determine automaticamente a marca correta pela fotografia de referência, seja BMW, JAGUAR, MERCEDES-BENZ, PORSCHE ou outro fabricante.
 
-Desenvolva o pôster como uma campanha premium de uma marca internacional.
+Use letras editoriais sofisticadas e superdimensionadas, com proporções geométricas limpas. Garanta que o nome da marca esteja escrito corretamente e integrado visualmente à composição.
 
-Seção superior:
+Não use nomes de fabricantes sem relação, marcas substitutas ou logotipos automotivos aleatórios.
 
-- Logotipo da marca grande e elegante.
-- Uma manchete publicitária sofisticada logo abaixo.
-- Belas tipografias serifadas e manuscritas personalizadas.
+COMPOSIÇÃO E DIREÇÃO DE ARTE
 
-Seção esquerda: inclua quatro painéis promocionais visualmente distintos, com ícones circulares, bordas metálicas, fundos vermelhos brilhantes e tipografia branca.
+Pôster editorial automotivo de luxo, vertical, proporção 3:4.
 
-Cada painel deve conter:
+Posicione o veículo completo em destaque, em uma vista frontal dramática de três quartos, ligeiramente voltado para o observador. Mantenha o veículo inteiro visível, incluindo rodas, para-choques e componentes aerodinâmicos.
 
-- Um título curto de benefício em letras maiúsculas.
-- Uma frase de apoio concisa.
-- Um ícone minimalista relevante.
+Coloque a tipografia superdimensionada do fabricante atrás do veículo, permitindo que o carro se sobreponha naturalmente às letras.
 
-Seção inferior: adicione uma faixa curva de fita vermelha brilhante e dramática, com um slogan publicitário marcante em tipografia branca elegante.
+Use espaço negativo equilibrado, alinhamento preciso, hierarquia visual forte e um layout sofisticado de pôster colecionável.
 
-5. ILUMINAÇÃO E QUALIDADE VISUAL
+FUNDO E AMBIENTE
 
-- Iluminação profissional de estúdio comercial.
-- Iluminação volumétrica cinematográfica.
-- Brilhos intensos e contraste profundo.
-- Materiais fotorrealistas e reflexos fisicamente precisos.
-- Detalhes ambientais complexos.
-- Renderização 3D premium combinada com fotografia real de produto.
-- Nitidez excepcional e tratamento de cor sofisticado.
+Crie um estúdio escuro premium com gradiente sofisticado em azul-marinho profundo ou carvão, piso refletivo contínuo e sombras de contato sutis.
 
-6. DIREÇÃO FINAL DO DESIGN
+Mantenha o ambiente minimalista, organizado e inteiramente focado no veículo.
 
-A arte final deve parecer uma verdadeira campanha publicitária global criada por uma agência criativa de elite, e não um pôster genérico gerado por IA.
+ILUMINAÇÃO E MATERIAIS
 
-Estilo: fotografia comercial hiper-realista, publicidade de produto de luxo, fantasia cinematográfica de inverno, CGI 3D premium, fotografia de líquidos em alta velocidade e narrativa ambiental elaborada.
+Use iluminação automotiva premium de estúdio, com realces elegantes sobre o capô, o teto e os painéis laterais. Crie reflexos realistas na pintura, vidros detalhados, superfícies metálicas refinadas, pneus texturizados e resposta precisa dos materiais.
 
-Proporção: pôster vertical 4:5.
+Use iluminação direcional suave, contraste controlado, reflexos sutis e sombras naturais de apoio.
 
-Qualidade: ultradetalhada, qualidade visual 8K, tipografia nítida e direção de arte publicitária profissional.
+ESTILO VISUAL
 
-Importante: mantenha uma hierarquia visual clara. O produto deve continuar sendo o protagonista, todo o texto deve estar escrito corretamente e ser legível, e cada elemento visual deve contribuir para o conceito publicitário geral. Gere para a Fanta.
+Publicidade automotiva de luxo, herança do automobilismo vintage, design editorial suíço minimalista, fotografia premium de campanha, renderização automotiva 3D fotorrealista, tipografia sofisticada, direção de arte profissional de estúdio e pôster automotivo colecionável.
+
+PROMPT NEGATIVO
+
+Fabricante errado, modelo incorreto, marca substituída, design genérico de veículo, grade alterada, faróis incorretos, proporções distorcidas, rodas deformadas, pneus assimétricos, modificações de corrida excessivas, veículo cortado, rodas fora do enquadramento, pessoas, pilotos, veículos adicionais, paisagem externa, estradas, edifícios, aparência de desenho animado, ilustração, reflexos excessivos, tipografia confusa, nome da marca escrito incorretamente, logotipos aleatórios, texto desnecessário, marca-d'água.
+
+BLOQUEIO DE FORMATO
+
+Proporção vertical 3:4. Veículo completo totalmente visível. Arte publicitária automotiva em alta resolução, ultradetalhada e fotorrealista.
+
+REQUISITO FINAL
+
+Identifique automaticamente o fabricante e o modelo reais a partir da fotografia enviada. Preserve a identidade original e o design reconhecível do veículo ao transformá-lo em uma máquina premium de automobilismo vintage.
+
+Exiba o nome correto do fabricante em destaque atrás do veículo. O resultado final deve parecer um pôster de campanha automotiva de luxo com direção de arte profissional, identidade de marca precisa, apresentação dramática em estúdio e execução visual excepcional.
 ```
 
 </details>
@@ -658,7 +624,7 @@ Importante: mantenha uma hierarquia visual clara. O produto deve continuar sendo
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HX_G-CfbIAAkeu3.jpg" width="700" alt="Anúncio de Bebida de Luxo em Cenário de Inverno">
+<img src="https://image.moge.ai/prompt_media/HYjBJhzXAAArIE5.jpg" width="700" alt="Pôster Editorial de Automobilismo Vintage">
 </div>
 
 <br>
@@ -667,55 +633,147 @@ Importante: mantenha uma hierarquia visual clara. O produto deve continuar sendo
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2125636346048053529) | 2026-11-25 |
+| [Visual AI Club](https://x.com/visualaiclub) | [X / Twitter](https://x.com/visualaiclub/status/2128163221638934650) | 2026-12-02 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125636346048053529)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128163221638934650)**
 
 </div>
 
 ---
 
-### No. 8: Pôster de um Mundo Costeiro em Frutas
+### No. 8: Foto como Ensaio Editorial
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster poético de mídia mista no qual uma fruta gigante se transforma em um mundo costeiro em miniatura, combinando texturas fotorrealistas com personagens delicadamente desenhados à mão.
+Transforma qualquer fotografia enviada em um pôster editorial sofisticado, combinando análise visual, tipografia contextual, anotações, geometria sutil e narrativa poética.
 
 #### 🌟 Prompt
 
-Fruta: {Melancia / Kiwi / Laranja / Toranja / Outra} Paisagem: {Praia / Ilha / Porto / Refúgio costeiro} …
+Usando a fotografia enviada, crie um pôster de arte editorial excepcionalmente sofisticado, intelectualmente …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Fruta: {Melancia / Kiwi / Laranja / Toranja / Outra}
-Paisagem: {Praia / Ilha / Porto / Refúgio costeiro}
-Atividade da personagem: {Caminhando / Lendo / Remando / Relaxando}
-Título: {Uma frase curta e poética em inglês}
-Proporção: 9:16
+Usando a fotografia enviada, crie um pôster de arte editorial excepcionalmente sofisticado, intelectualmente envolvente e esteticamente refinado, em formato vertical 3:4.
 
-Crie um pôster elegante, reconfortante e de mídia mista no qual uma fruta real gigante se transforma em um mundo costeiro de férias em miniatura, combinando macrofotografia fotorrealista com personagens delicadamente desenhados à mão.
+A própria fotografia deve se tornar uma tela visual para uma narrativa significativa por meio de tipografia inteligente, anotações conceituais, ilustrações sutis e design gráfico artístico.
 
-Conceito visual: Transforme a estrutura natural da fruta em uma paisagem em miniatura convincente. A polpa se torna o terreno, as sementes viram rochas ou assentos, a casca forma falésias costeiras e os gomos criam baías ou portos abrigados. Permita que a anatomia singular de cada fruta determine a composição, em vez de simplesmente substituir o fundo.
+01 — Análise inteligente da imagem
+Antes de criar o pôster, analise profundamente a fotografia enviada e identifique:
+O tema principal e suas características distintivas.
+A atmosfera emocional e o simbolismo visual.
+A relação entre o tema e o ambiente ao redor.
+Associações científicas, culturais, filosóficas ou artísticas interessantes.
+Detalhes sutis que um observador comum poderia não perceber.
+As cores, texturas, iluminação e direção compositiva dominantes.
+Determine o que torna essa fotografia específica significativa, bela ou intelectualmente interessante.
+Nunca use frases motivacionais genéricas ou textos sem relação. Todo elemento escrito deve ter uma conexão significativa com a fotografia.
 
-Ambiente fotorrealista: Renderize a fruta, o oceano, a espuma, a luz solar e os objetos físicos com excepcional realismo fotográfico. Capture a polpa suculenta e translúcida, fibras delicadas, sementes naturais, umidade, texturas da casca e reflexos de luz realistas. A água do mar turquesa deve apresentar áreas rasas transparentes, ondulações naturais, padrões complexos de luz subaquática, espuma delicada e reflexos convincentes. As ondas interagem suavemente com a fruta, criando uma costa orgânica.
+02 — A fotografia como tela
+Use a fotografia original como fundo sangrado, cobrindo todo o pôster.
+Preserve o tema original, a identidade facial quando aplicável, as proporções naturais, as relações ambientais, as texturas autênticas e o realismo fotográfico.
+Aplique uma gradação de cor cinematográfica sutil, inspirada em revistas de arte independentes premium e publicações contemporâneas de museus.
+Não coloque a fotografia dentro de uma moldura retangular nem a separe da tipografia.
+O texto e os elementos gráficos devem existir diretamente no ambiente fotográfico.
 
-Personagens desenhados à mão: Introduza uma jovem em miniatura e um gato laranja e branco, ilustrados inteiramente com grafite delicado e lápis de cor. Use contornos expressivos a lápis, traços sutis e repetidos, textura visível de lápis de cor, coloração suavemente irregular e proporções naturais. Vista a mulher com roupas de verão elegantes e leves e um penteado descontraído. Seus gestos devem parecer espontâneos, tranquilos e cheios de personalidade, nunca posados ou excessivamente caricatos.
+03 — Geração inteligente de título
+Gere automaticamente um título original e impactante em inglês, com aproximadamente três a sete palavras, inspirado no significado mais profundo da fotografia.
+O título deve incentivar o observador a enxergar o tema de uma perspectiva totalmente diferente.
+Exemplos:
+Borboleta: BECOMING IS A BEAUTIFUL PROCESS
+Oceano: THE ARCHITECTURE OF ENDLESS MOTION
+Árvore antiga: TIME WRITES WITHOUT WORDS
+Flor: THE GEOMETRY OF GROWTH
+Montanha: THE SILENCE THAT OUTLIVES US
+Arquitetura: SPACE IS A FORM OF LANGUAGE
+Retrato humano: A THOUSAND UNWRITTEN STORIES
+Estes são apenas exemplos conceituais. Gere uma formulação completamente original para cada fotografia enviada.
+Use uma combinação sofisticada de tipografia serifada grande e de alto contraste com letras itálicas delicadas.
+Permita que algumas letras passem naturalmente por trás do tema fotográfico enquanto outras permaneçam à frente, criando uma sensação imersiva de profundidade visual.
 
-Detalhes de estilo de vida: Adicione uma seleção cuidadosamente curada de objetos fotorrealistas em miniatura adequados à atividade, como cestas trançadas, mantas de linho, chapéus de palha, livros abertos, barcos de madeira, redes, flores frescas ou bebidas geladas de frutas. Destaque os detalhes refinados dos materiais, as disposições naturais e um ritmo visual bem pensado. Torne a cena rica e gratificante de explorar sem deixá-la poluída.
+04 — A linguagem dos detalhes
+Identifique de três a cinco detalhes visualmente interessantes na fotografia.
+Conecte-os a pequenas anotações editoriais elegantemente organizadas usando linhas extremamente finas, círculos em miniatura, setas delicadas e números de referência discretos.
+Cada anotação deve revelar algo significativo sobre o detalhe selecionado.
+Dependendo da fotografia, elas podem incluir:
+Observações científicas.
+Padrões e geometrias naturais.
+Características materiais.
+Interpretações artísticas.
+Relações ambientais.
+Simbolismo filosófico.
+Mantenha as informações factuais corretas. Não invente medições científicas, identificações de espécies, datas históricas ou afirmações técnicas.
+Use interpretações poéticas quando a identificação factual for incerta.
 
-Interação física: Faça com que os personagens ilustrados interajam de maneira autêntica com o mundo fotográfico. Seus pés criam ondulações na água real, membros submersos apresentam refração natural, mãos seguram objetos reais, redes cedem sob seu peso e remos de madeira movimentam a água. Mantenha sombras de contato, reflexos, oclusão e iluminação consistentes e convincentes, preservando a aparência ilustrada bidimensional característica dos personagens.
+05 — Tipografia que acompanha a natureza
+Não organize todo o texto em blocos horizontais convencionais.
+Permita que palavras e frases curtas selecionadas acompanhem os contornos naturais, o movimento e a direção estrutural do tema fotográfico.
+Por exemplo, a tipografia pode curvar-se ao redor das pétalas, seguir as ondas do oceano, traçar a silhueta de uma montanha, percorrer curvas arquitetônicas ou acompanhar o movimento gracioso de um tecido.
+A tipografia deve parecer parte da fotografia, em vez de ter sido adicionada posteriormente sobre ela.
+Mantenha legibilidade excepcional e espaçamento elegante.
 
-Composição e iluminação: Use uma perspectiva aérea imersiva ou oblíqua elevada, linhas costeiras orgânicas, equilíbrio visual assimétrico e contraste dramático de escala. Deixe a vasta paisagem de frutas dominar enquanto os personagens em miniatura contam uma história intimista. Use luz solar natural e luminosa de verão, cores intensas de frutas, água turquesa cristalina e detalhes quentes e refinados. Preserve a nitidez fotográfica sem efeitos excessivos de foco suave.
+06 — A geometria invisível
+Extraia os padrões visuais ocultos da fotografia original e revele-os seletivamente por meio de delicadas sobreposições gráficas.
+Dependendo do tema, incorpore linhas orgânicas de crescimento, ritmos circulares, estruturas botânicas, eixos arquitetônicos, trajetórias fluidas de movimento ou relações geométricas naturais.
+Use linhas extremamente finas, tinta translúcida, padrões pontilhados sutis e contornos delicados desenhados à mão.
+Essas sobreposições devem ajudar o observador a compreender a fotografia sob uma nova perspectiva.
+Nunca adicione diagramas matemáticos arbitrários ou geometria decorativa sem uma conexão visual significativa.
 
-Tipografia: Integre um título manuscrito elegante em inglês ao espaço negativo natural, acompanhado de um subtítulo poético menor. Use letras fluidas e sofisticadas em tom creme e uma curva sutil desenhada à mão. Mantenha a tipografia correta, legível e harmoniosa com a paisagem.
+07 — A história editorial
+Gere um parágrafo curto e original em inglês, com aproximadamente 25 a 40 palavras, que capture o significado mais profundo da fotografia.
+Combine observação inteligente com narrativa poética.
+Posicione o parágrafo diretamente sobre uma área visualmente tranquila da fotografia, usando uma fonte serifada pequena e refinada ou monoespaçada.
+O texto deve parecer um trecho de um belo livro de arte, ensaio filosófico ou publicação de história natural.
+Evite clichês, linguagem repetitiva e frases inspiracionais genéricas.
+
+08 — Um toque humano manuscrito
+Inclua uma frase manuscrita curta, com aproximadamente quatro a oito palavras.
+A frase deve expressar a interpretação mais íntima ou inesperada da fotografia.
+Use uma escrita elegante e naturalmente imperfeita, como se um artista tivesse anotado pessoalmente a fotografia em um diário visual particular.
+Posicione-a organicamente perto de um detalhe fotográfico significativo.
+Mantenha esse elemento manuscrito sutil e emocionalmente expressivo.
+
+09 — Cor e tipografia adaptativas
+Extraia de três a cinco cores dominantes diretamente da fotografia enviada.
+Selecione automaticamente cores tipográficas que criem um belo contraste e permaneçam harmoniosas com a cena original.
+Use combinações de marfim quente, dourado suave, carvão profundo, creme desbotado ou cores de destaque inspiradas na fotografia, conforme apropriado.
+Em fotografias escuras, use tipografia em marfim luminoso e anotações claras e delicadas.
+Em fotografias claras, use tipografia escura e intensa com acentos coloridos contidos.
+Adapte toda a composição gráfica à fotografia, em vez de forçar todas as imagens a seguirem o mesmo modelo.
+
+10 — Arquivo editorial de paleta de cores
+Próximo a um dos cantos do pôster, insira uma pequena disposição horizontal com quatro amostras de cores extraídas diretamente da fotografia.
+Dê a cada cor um nome original e poético, inspirado em sua aparência e atmosfera emocional.
+Exemplo:
+Morning Mist · Silent Moss · Faded Sun · Earth Memory
+Use tipografia extremamente pequena e refinada sob as amostras.
+A paleta deve parecer uma sofisticada nota de pesquisa visual, não uma tabela de cores convencional.
+
+11 — Estética autêntica de impressão
+Introduza qualidades táteis sutis de impressão em toda a composição:
+Granulação fotográfica fina.
+Textura delicada de papel.
+Absorção de tinta vintage.
+Padrões de meio-tom extremamente sutis.
+Marcações editoriais suavemente desbotadas.
+Detalhes finos de ilustração gravada.
+Preserve a nitidez fotográfica e o realismo do tema original.
+Evite filtros vintage excessivos, desgaste artificial, texturas pesadas ou efeitos que ocultem detalhes importantes.
+
+12 — Direção de arte final
+Combine a estética do design editorial suíço, revistas de arte japonesas, pôsteres contemporâneos de exposições de museus, antigos periódicos científicos, publicações de moda de luxo e narrativa fotográfica conceitual.
+O pôster final deve parecer um ensaio visual inteligente em que fotografia, tipografia, conhecimento, emoção e interpretação artística coexistem perfeitamente.
+Estabeleça uma hierarquia visual clara entre o título principal, o tema fotográfico, as anotações educativas, o parágrafo poético e os detalhes manuscritos.
+Toda palavra escrita deve estar corretamente grafada, ser significativa e ter sido gerada especificamente para a fotografia enviada.
+Não use citações genéricas, modelos fixos, texto sem sentido, ilustrações aleatórias, decoração excessiva, marcas-d'água, bordas ou mockups de apresentação.
+Produza apenas um pôster de arte editorial excepcionalmente refinado e em alta resolução, no formato vertical 3:4.
 ```
 
 </details>
@@ -723,7 +781,7 @@ Tipografia: Integre um título manuscrito elegante em inglês ao espaço negativ
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYTfFWSaIAAgjlV.jpg" width="700" alt="Pôster de um Mundo Costeiro em Frutas">
+<img src="https://image.moge.ai/prompt_media/HY1YxHCbAAE5xir.jpg" width="700" alt="Foto como Ensaio Editorial">
 </div>
 
 <br>
@@ -732,13 +790,13 @@ Tipografia: Integre um título manuscrito elegante em inglês ao espaço negativ
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2127070430540476529) | 2026-11-29 |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2129456256448692273) | 2026-12-06 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127070430540476529)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129456256448692273)**
 
 </div>
 
@@ -935,23 +993,49 @@ O objetivo final é extrair um DNA visual único da fotografia e transformá-lo 
 
 ---
 
-### No. 10: Pôster Botânico Editorial Vintage
+### No. 10: Pôster Fotográfico Editorial em Meio-Tom Vintage
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Transforma uma imagem enviada em um pôster botânico editorial dos anos 1970, com tema fotorrealista, tipografia serifada monumental, papel texturizado e aparência de impressão analógica.
+Transforma uma foto enviada em um pôster editorial vertical, poético e vintage, com o tema fotográfico atravessando uma tipografia serifada de grande escala, impressão em meio-tom colorido e uma miniatura da imagem original.
 
 #### 🌟 Prompt
 
-Tarefa: transforme a imagem enviada em um pôster botânico editorial vintage, preservando a identidade do tema …
+Usando a foto enviada, crie um pôster poético em estilo de impressão vintage, no formato vertical 3:4. …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Tarefa: transforme a imagem enviada em um pôster botânico editorial vintage, preservando a identidade do tema original. Use a imagem como fonte principal e mantenha o sujeito, objeto, flor, fruta, planta ou cena, redesenhando completamente sua apresentação. Estilo: pôster de revista botânica retrô, impressão vintage e direção de arte inspirada nos anos 1970; papel creme quente com granulação fina, pontos de meio-tom, pequenas imperfeições de tinta e ruído de impressão analógica. O tema deve parecer uma fotografia altamente realista, com texturas naturais, imperfeições detalhadas, iluminação autêntica e sem aparência de CGI. Paleta: marfim quente, ameixa profunda ou bordô, azul suave, verdes naturais e cores que harmonizem com o tema. Composição: proporção 3:4, pôster editorial vertical. Use papel creme texturizado na área superior, fazendo transição para uma cor contrastante suavemente texturizada atrás do tema. Coloque uma versão grande e realista do tema nos dois terços inferiores. Atrás dele, na região central-superior, insira uma palavra serifada em caixa alta, enorme, elegante, de alto contraste, com espaçamento apertado e parcialmente ocultada pelo tema. Use roxo profundo, bordô ou uma cor contrastante complementar. Adicione uma frase poética curta no canto superior esquerdo e outra no superior direito. Inclua no canto superior direito uma pequena fotografia retangular do tema original, em composição simples, com borda fina da cor do título e o rótulo “ORIGINAL”. O tema deve sobrepor a tipografia para criar profundidade editorial realista. Tipografia: serifada Didone vintage de alto contraste, semelhante a Bodoni ou a revistas de moda; título grande, em caixa alta, elegante, forte e levemente desgastado por meio-tom. Para textos pequenos, use uma serifada de máquina de escrever ou monoespaçada vintage, em minúsculas, discreta e bem espaçada. Use uma cor complementar profunda e saturada; todo texto deve estar correto, limpo, legível e integrado. Iluminação: luz solar direta natural, sombras direcionais sutis e brilhos realistas que valorizem as texturas. Clima quente, nostálgico, artístico, silencioso e tátil. Qualidade: alto fotorrealismo, texturas extremamente detalhadas, grão fino de filme analógico, meio-tom vintage visível, tema nítido e fundo sutilmente texturizado. Identifique automaticamente o tema e crie um título adequado de uma única palavra, duas frases poéticas discretas, uma cor de fundo complementar e a paleta do pôster. Não altere a identidade, a forma ou os detalhes reconhecíveis do tema. Preserve bastante espaço negativo na área creme superior, permitindo que o tema e o título dominem. Evite design minimalista moderno, vetor plano, desenho animado, renderização 3D, plástico, gráficos digitais limpos demais, fotografia de banco genérica, anatomia incorreta, objetos distorcidos ou extras, composição poluída, título pequeno, texto ilegível ou incorreto, marcas-d’água, logotipos, baixa resolução, nitidez excessiva, HDR exagerado, CGI brilhante, suavidade artificial e saturação excessiva.
+Usando a foto enviada, crie um pôster poético em estilo de impressão vintage, no formato vertical 3:4.
+
+Primeiro, analise cuidadosamente a foto e escolha o tema mais distinto e que se preste naturalmente a uma extensão para cima. Preserve a cena principal, o ponto de vista, a pose e as relações entre os temas da foto original, sem adicionar objetos desnecessários.
+
+Transforme o terço superior da imagem em uma área limpa de espaço negativo, na cor quente de papel branco-creme. Insira um poema curto em inglês, com duas linhas que reflitam o clima da foto, usando uma fonte pequena e discreta de máquina de escrever.
+
+No centro da imagem, escolha uma palavra curta em inglês que combine com o tema da foto e componha-a em grandes letras serifadas maiúsculas, com forte contraste entre traços grossos e finos, em tamanho suficiente para atravessar toda a imagem.
+
+Faça o tema fotográfico realista se estender naturalmente para cima a partir da cena original na parte inferior, atravessando as letras grandes e ocultando parcialmente alguns de seus traços. Em seguida, faça-o ultrapassar claramente o topo das letras e entrar no espaço negativo branco-creme.
+
+O tema deve permanecer conectado à cena original e conservar proporções naturais. Priorize o ajuste da posição das letras e do enquadramento. Não alongue de maneira artificial a cabeça ou o pescoço, não distorça o corpo nem crie objetos flutuantes. Mantenha as letras apenas parcialmente encobertas para que a palavra continue legível.
+
+Finalize todo o pôster como uma única composição visual contínua. Use os contornos do tema, a iluminação, as cores de fundo e a densidade dos pontos de meio-tom para criar uma transição natural entre a foto e o espaço negativo situado entre as letras e ao redor do tema. Evite uma montagem que pareça um retângulo dividido em seções superior e inferior, limites retos, bordas brancas de recorte e gradientes artificiais.
+
+Escolha a cor das letras grandes entre as cores presentes na foto original, como as de pétalas de flores, frutas, galhos e folhas, paredes, penas ou água. Harmonize-a com as cores dominantes de toda a imagem, garantindo legibilidade e contraste suficientes. A cor não precisa ser azul. Use um tom mais escuro da mesma família cromática no poema curto e nos rótulos de detalhes.
+
+Ao enfatizar o clima criado pela iluminação e pelas cores, em sintonia com a foto original, preserve suas características distintivas e seu reconhecimento.
+
+Adicione pontos circulares finos, densamente agrupados e claramente visíveis de impressão colorida em meio-tom dentro das letras grandes e da foto estilizada. Você pode introduzir um leve desalinhamento de registro nos pontos de tinta ciano, magenta, amarela e de outras cores. Deixe os pontos densos nas áreas escuras e esparsos nas áreas claras.
+
+Finalize a imagem inteira para que se pareça com uma impressão colorida em meio-tom de revista vintage, em vez de simplesmente parecer ruído ou arranhões. Preserve a textura fotográfica realista do tema e mantenha relativamente limpo o espaço negativo branco-creme na parte superior.
+
+No canto superior direito, coloque uma miniatura da foto original com aproximadamente 15–18% da largura da imagem. Exiba a foto original inteira, sem cortes ou correção de cor, mantendo sua proporção. Adicione uma borda fina e o rótulo correto “ORIGINAL”, posicionando-o de modo que não se sobreponha ao poema nem ao tema.
+
+Finalize o design geral com uma aparência discreta, refinada e poética. Certifique-se de que o texto em inglês esteja correto e não adicione títulos desnecessários, novas marcas-d'água ou decorações sem relação com a composição.
+
+Produza somente um pôster finalizado. Não o apresente como colagem ou mockup.
 ```
 
 </details>
@@ -959,7 +1043,7 @@ Tarefa: transforme a imagem enviada em um pôster botânico editorial vintage, p
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HX-UFQ_aYAAfusK.jpg" width="700" alt="Pôster Botânico Editorial Vintage">
+<img src="https://image.moge.ai/prompt_media/HYxPWlrWYAA9vR-.jpg" width="700" alt="Pôster Fotográfico Editorial em Meio-Tom Vintage">
 </div>
 
 <br>
@@ -968,51 +1052,47 @@ Tarefa: transforme a imagem enviada em um pôster botânico editorial vintage, p
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Maercih](https://x.com/Maercihh) | [X / Twitter](https://x.com/Maercihh/status/2125580413108371664) | 2026-11-25 |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2129176345209123215) | 2026-12-05 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125580413108371664)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129176345209123215)**
 
 </div>
 
 ---
 
-### No. 11: Pôsteres de Personagens sob uma Fenda de Luz Azul
+### No. 11: Ilustração Botânica Linear de Viagem
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma série de pôsteres verticais minimalistas com personagens femininas adultas de anime ou jogos parcialmente reveladas por uma fenda de luz azul, névoa e resíduos de pastel.
+Cria uma ilustração botânica vertical e refinada de um destino reconhecível, emoldurado pela vegetação local, com traços precisos, cores chapadas e tipografia urbana discreta.
 
 #### 🌟 Prompt
 
-Personagem feminina de anime ou jogo × luz atravessando névoa azul × resíduos de giz pastel × instante de …
+Crie uma ilustração botânica linear e refinada de viagem de [Place], em [City]. Formato vertical 4:5 sobre …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Personagem feminina de anime ou jogo × luz atravessando névoa azul × resíduos de giz pastel × instante de fechamento
+Crie uma ilustração botânica linear e refinada de viagem de [Place], em [City]. Formato vertical 4:5 sobre papel branco puro.
 
-Para cada imagem, selecione aleatoriamente uma personagem feminina adulta, popular e diferente de anime ou jogo, preservando seu penteado característico, expressão, silhueta da roupa, acessórios e cores representativas.
+Escolha um ambiente ajardinado autêntico com uma ponte, um pavilhão ou um portal reconhecível. Mostre-o à altura dos olhos, através da vegetação próxima e característica do destino.
 
-Sobre um fundo cinza-escuro, mostre uma fenda fina e irregular de uma porta prestes a se fechar. Uma leve névoa azul torna claramente visível o feixe de luz que atravessa a abertura; pequenos resíduos de pastel azul-esverdeado entram gradualmente em foco no centro do feixe, enquanto a linha luminosa se estreita junto com a fenda.
+Use caules alongados, flores pendentes ou galhos esguios para emoldurar uma abertura ampla em direção à estrutura principal. Preserve os suportes autênticos das plantas, as proporções arquitetônicas e os caminhos interligados.
 
-A personagem permanece próxima ao feixe. Sua identidade é revelada por mechas de cabelo, sobrancelhas e olhos, roupas ou acessórios emblemáticos parcialmente iluminados, enquanto o restante da silhueta desaparece naturalmente em cinza fosco. Com base na personalidade, nas habilidades e na história da personagem, crie livremente a relação entre ela, o feixe de luz, a fenda da porta e o instante de fechamento.
+Use contornos escuros e finos, cores chapadas definidas com precisão e ritmos vegetais graciosos e irregulares. Mantenha a profundidade rasa e alterne trechos detalhados no primeiro plano com grandes áreas tranquilas.
 
-Componha o nome da personagem e o título de sua obra correspondente em uma fonte fina branco-neblina. Ajuste naturalmente a posição, o tamanho, a direção e a disposição do texto à composição, criando um equilíbrio visual refinado com a luz, a silhueta da personagem e o espaço negativo.
+Dê à arquitetura uma única cor de contraste marcante. Inclua um pequeno visitante apenas onde isso parecer natural.
 
-Mantenha uma linguagem artística consistente, variando livremente a pose, o ângulo de visão, o formato da fenda, a direção do feixe, a distribuição dos resíduos de pastel e a composição geral. Textura delicada de pastel, amplas áreas de espaço vazio, atmosfera silenciosa e contida, com mistério e a beleza de um pôster artístico colecionável.
+Coloque “[City]” no canto superior esquerdo, em uma fonte sem serifa no estilo SUIT, com letras maiúsculas muito pequenas, peso Regular ou Medium, espaçamento discreto entre letras e bastante espaço livre ao redor.
 
-No canto inferior esquerdo, um ponto circular sólido azul-escuro seguido de “DeepBlue” em uma fonte ultrafina.
-
-Formato vertical 9:16; gere cada imagem separadamente.
-
-n=9
+Mantenha as inscrições em branco. Não inclua nenhum outro texto, logotipo, borda, assinatura ou marca-d’água. Não use plantas fantásticas, maquetes ou dioramas.
 ```
 
 </details>
@@ -1020,7 +1100,7 @@ n=9
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYN2zZ9bwAAs_-a.jpg" width="700" alt="Pôsteres de Personagens sob uma Fenda de Luz Azul">
+<img src="https://image.moge.ai/prompt_media/HY1ixPybgAA57QC.jpg" width="700" alt="Ilustração Botânica Linear de Viagem">
 </div>
 
 <br>
@@ -1029,41 +1109,35 @@ n=9
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [DeepBlue深藍](https://x.com/DeepBlueX0) | [X / Twitter](https://x.com/DeepBlueX0/status/2126689067295473930) | 2026-11-28 |
+| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2129466819824202110) | 2026-12-06 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126689067295473930)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129466819824202110)**
 
 </div>
 
 ---
 
-### No. 12: Retrato com Sombra de Janela na Hora Dourada
+### No. 12: Retrato Fashion com Máscara de Gato
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria um retrato feminino acolhedor e realista contra uma parede bege, com luz dourada atravessando a janela, sombras suaves de cortina e uma paleta em marfim, mel e bege.
+Cria um retrato editorial em preto e branco de uma mulher usando uma máscara de gato brilhante, uma gargantilha de diamantes e uma luva de renda sob iluminação suave de estúdio.
 
 #### 🌟 Prompt
 
-Estilo: Sombra de janela na hora dourada Enquadramento: Plano médio, lente de 85 mm, sol baixo e quente, …
+Um retrato de estúdio em preto e branco de uma mulher usando uma máscara de gato preta e brilhante, com …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Estilo: Sombra de janela na hora dourada
-Enquadramento: Plano médio, lente de 85 mm, sol baixo e quente, longas e suaves sombras de cortina na parede
-Cabelo/roupa: Mulher jovem de cerca de 25 anos, cabelo loiro em um penteado meio preso e solto, com mechas ao vento; vestido midi de malha marfim, sem mangas e com decote canoa, sob uma camisa oversized aberta de linho creme caindo dos ombros; um pequeno pingente dourado
-Pose/expressão facial: Reclinada contra uma parede, com os ombros relaxados e o cabelo erguido pela brisa (pose 5). Olhar suave e distante, lábios levemente entreabertos
-Cenário/luz: Parede bege com faixas de luz solar dourada e uma sombra nítida de sua silhueta
-Paleta/formato: Marfim, dourado-mel e bege quente. Vertical 3:4.
-Negativo: sem texto, sem marca-d’água, sem assinatura, sem dedos extras, sem aparência de desenho animado.
+Um retrato de estúdio em preto e branco de uma mulher usando uma máscara de gato preta e brilhante, com orelhas proeminentes, e uma gargantilha de diamantes cintilante. Sujeito: Uma jovem mulher com cabelos longos e escuros, pele clara e um olhar direto e confiante. Roupa: Ela usa uma luva de renda preta na mão esquerda e uma gargantilha de várias fileiras de diamantes ou cristais ao redor do pescoço; o restante do visual deixa os ombros à mostra. Ação: Sua cabeça está levemente inclinada para o lado, e a mão enluvada repousa suavemente sobre a clavícula em um gesto elegante. Ambiente: Um fundo de estúdio cinza neutro e simples, sem objetos ou cenários distintos. Câmera: Enquadramento em close com foco no rosto e na parte superior do peito, usando uma profundidade de campo rasa que mantém os olhos nítidos enquanto suaviza as bordas do cabelo. Iluminação: Uma iluminação de estúdio suave e difusa cria sombras delicadas e realça o brilho da máscara e das joias sem contraste agressivo. Detalhes de estilo: Fotografia em preto e branco de alto contraste, com uma estética refinada de alta moda.
 ```
 
 </details>
@@ -1071,7 +1145,7 @@ Negativo: sem texto, sem marca-d’água, sem assinatura, sem dedos extras, sem 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYHwe_3agAAWdq4.jpg" width="700" alt="Retrato com Sombra de Janela na Hora Dourada">
+<img src="https://image.moge.ai/prompt_media/HYbxnaua4AAtx7v.jpg" width="700" alt="Retrato Fashion com Máscara de Gato">
 </div>
 
 <br>
@@ -1080,63 +1154,35 @@ Negativo: sem texto, sem marca-d’água, sem assinatura, sem dedos extras, sem 
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Antrospike](https://x.com/antrospike) | [X / Twitter](https://x.com/antrospike/status/2126247159922405496) | 2026-11-27 |
+| [dreamy digital arts](https://x.com/dreamydigiarts) | [X / Twitter](https://x.com/dreamydigiarts/status/2128149694182572079) | 2026-12-02 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126247159922405496)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128149694182572079)**
 
 </div>
 
 ---
 
-### No. 13: Campanha Avant-Garde de Moda para Badminton
+### No. 13: Campanha Publicitária Premium de Bebidas
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma campanha publicitária esportiva de luxo com uma atleta profissional reclinada sobre uma gigantesca escultura de peteca em um estúdio verde-escuro com tipografia editorial marcante.
+Cria um pôster publicitário vertical e fotorrealista para uma bebida premium, combinando modelo, produto em destaque, ingredientes, identidade de marca e tipografia editorial.
 
 #### 🌟 Prompt
 
-BADMINTON | CAMPANHA PUBLICITÁRIA DE MODA ESPORTIVA AVANT-GARDE Crie um anúncio extraordinário e sofisticado …
+Tarefa: crie um pôster publicitário comercial premium e fotorrealista para uma bebida usando as entradas …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-BADMINTON | CAMPANHA PUBLICITÁRIA DE MODA ESPORTIVA AVANT-GARDE
-
-Crie um anúncio extraordinário e sofisticado de moda esportiva avant-garde que combine badminton profissional, escultura surrealista e fotografia editorial de luxo. O elemento central é uma gigantesca peteca de badminton, dramaticamente ampliada e concebida como uma instalação escultórica monumental, semelhante a uma peça superdimensionada de mobiliário contemporâneo de design.
-
-1. ATLETA E POSE
-
-Apresente uma atleta profissional de badminton casualmente reclinada sobre a superfície curva da enorme peteca. Sua pose deve parecer natural, confiante e vanguardista, com um braço sustentando naturalmente a parte superior do corpo e as pernas posicionadas com elegância sobre a escultura. Mantenha proporções humanas realistas, posicionamento corporal natural e postura atlética autêntica. Ela veste um elegante uniforme profissional de badminton composto por uma camisa esportiva moderna, shorts esportivos pretos, meias esportivas brancas e calçados premium para quadra de badminton. Sua aparência geral deve transmitir a confiança e a elegância de uma campanha de moda esportiva de luxo.
-
-2. ESCULTURA DE PETECA
-
-Faça da peteca de badminton superdimensionada o elemento arquitetônico dominante da composição. Sua cabeça arredondada de cortiça deve ter uma superfície refinada e levemente texturizada, enquanto sua grande estrutura de penas brancas deve se projetar para fora em um arranjo dramático e escultórico. Incorpore detalhes realistas nas penas, sombras sutis e proporções cuidadosamente elaboradas. A atleta deve parecer naturalmente integrada à escultura, como se estivesse reclinada sobre uma extraordinária peça de mobiliário contemporâneo.
-
-3. TIPOGRAFIA E DESIGN GRÁFICO
-
-Posicione a enorme palavra "BADMINTON" com destaque na parte superior do fundo, usando tipografia condensada, maiúscula, ousada e superdimensionada. Use uma cor marfim quente ou branco-creme com forte presença editorial. As letras devem ser limpas, nítidas e altamente legíveis, criando uma identidade visual marcante sem competir com a atleta. Inclua um pequeno e sutil gráfico de uma peteca próximo à tipografia como detalhe complementar de design.
-
-4. AMBIENTE E FUNDO
-
-Posicione toda a composição em um sofisticado estúdio verde queimado profundo, com um rico fundo verde-floresta. O ambiente deve parecer um estúdio premium de fotografia publicitária, e não uma quadra convencional de badminton. Use um piso espelhado, brilhante e altamente polido que produza belos reflexos da atleta, da escultura de peteca e da iluminação do estúdio. Mantenha o fundo minimalista e sem elementos desnecessários para enfatizar a instalação monumental.
-
-5. ILUMINAÇÃO E ESTÉTICA VISUAL
-
-Use iluminação cinematográfica de estúdio com realces cuidadosamente controlados, sombras direcionais suaves e reflexos sutis. Ilumine a escultura branca de peteca para enfatizar suas texturas e estrutura tridimensional, preservando belos tons de pele e detalhes realistas dos tecidos. Introduza profundidade atmosférica sutil e uma gradação de cores sofisticada para obter a aparência refinada de uma campanha de luxo.
-
-6. DIREÇÃO DE ARTE FINAL
-
-A imagem final deve se assemelhar a uma campanha publicitária de moda esportiva de luxo reconhecida internacionalmente, combinando fotografia de moda avant-garde, escultura monumental de produto, direção criativa surrealista e design gráfico contemporâneo. Mantenha fotorrealismo excepcional, anatomia precisa, materiais realistas, composição sofisticada e qualidade de fotografia comercial profissional.
-
-SAÍDA: Proporção quadrada 1:1, atleta de corpo inteiro, peteca escultórica superdimensionada, tipografia BADMINTON dominante, composição editorial equilibrada, texturas ultradetalhadas, iluminação cinematográfica e acabamento publicitário premium. Sem marca-d'água, sem objetos desnecessários, sem anatomia distorcida ou detalhes de aparência artificial.
+Tarefa: crie um pôster publicitário comercial premium e fotorrealista para uma bebida usando as entradas personalizadas do usuário. Formato: proporção 3:4, orientação vertical, resolução ultra-alta e estilo de campanha de bebida de luxo com fotografia lifestyle cinematográfica e direção de arte editorial premium. Entradas: nome e slogan da marca; imagem ou descrição do protagonista; gênero, roupa e pose; nome e sabor da bebida; frutas ou ingredientes; ambiente; título; paleta opcional. Direção criativa: produza uma campanha marcante com estética lifestyle; combine protagonista, bebida hero, tipografia em grande escala e ingredientes cuidadosamente organizados. Crie uma identidade própria em torno do nome informado, incluindo logotipo botânico minimalista ou personalizado aplicado de modo consistente no pôster e na embalagem. Use tipografia sofisticada, styling realista do produto, fotografia premium e elementos gráficos equilibrados. Protagonista: quando houver referência, preserve os traços faciais reconhecíveis e a aparência natural. Siga exatamente a pose solicitada; sem pose definida, invente uma pose editorial natural e totalmente diferente. Possibilidades: em pé segurando a bebida; caminhando ao ar livre; sentado em cadeira moderna de café; apoiado em varanda ou estrutura arquitetônica; bebendo enquanto olha para longe; oferecendo a bebida à câmera; pose relaxada por cima do ombro; sentado em degraus externos; movimento dinâmico no meio do passo; olhando para a câmera com a bebida na cintura. Expressão natural, confiante e relaxada; moda contemporânea premium adequada ao ambiente. Produto: copo ou taça transparente bem desenhado com a bebida especificada e o nome exato da marca impresso claramente. Inclua condensação realista, gelo visível, cor natural, guarnição fresca, transparência convincente do líquido, fotografia comercial premium e proporções corretas entre mão e copo. Faça da bebida um foco visual sem ocultar a pessoa. Ingredientes e ambiente: use somente frutas, ervas e ingredientes solicitados, organizados naturalmente; construa um cenário visualmente rico baseado no local informado, com elementos realistas, folhagem, profundidade atmosférica, reflexos sutis e decoração complementar. Não repita arranjos, fundos ou composições entre versões. Layout: topo com logotipo e slogan; título grande e expressivo; área do produto com selo de novidade, nome, sabor e ingredientes; quatro ou cinco cartões compactos de benefícios com ícones mínimos; foto lifestyle ampla; letras gigantes da marca integradas discretamente ao fundo; rodapé mínimo. Não inclua QR codes, códigos de barras nem gráficos falsamente escaneáveis. Tipografia: serifada editorial ousada ou manuscrita expressiva no título; sans-serif moderna em caixa alta no produto; lettering premium distinto para a marca; textos auxiliares limpos, legíveis e alinhados. Preserve exatamente os nomes fornecidos e evite caracteres aleatórios e texto desnecessário. Fotografia: luxo comercial fotorrealista, aparência de lente 35 mm ou 50 mm, luz solar natural, realces cinematográficos suaves, sombras realistas, textura e tom de pele naturais sem aparência plástica ou retoque excessivo, profundidade de campo controlada e gradação natural premium. Evite: pose repetida, foto de banco genérica, pele plástica, rosto excessivamente processado, mãos deformadas, dedos extras, grafia incorreta, tipografia aleatória, QR falso, ingredientes não solicitados, objetos flutuantes, proporções ruins, iluminação plana, composição poluída, marcas-d'água, gráficos decorativos desnecessários e baixa resolução. Instrução final: gere um pôster completo com direção de arte profissional; trate cada campo do usuário como restrição importante, invente detalhes complementares com inteligência e, a cada variação, priorize pose, posição, câmera, ambiente e composição realmente diferentes. Não apenas recolora ou reorganize um pôster existente. Mantenha realismo comercial premium, branding sofisticado e excelente hierarquia visual.
 ```
 
 </details>
@@ -1144,7 +1190,7 @@ SAÍDA: Proporção quadrada 1:1, atleta de corpo inteiro, peteca escultórica s
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXynCLFbYAEgWKv.jpg" width="700" alt="Campanha Avant-Garde de Moda para Badminton">
+<img src="https://image.moge.ai/prompt_media/HYiXca9bgAAYENn.jpg" width="700" alt="Campanha Publicitária Premium de Bebidas">
 </div>
 
 <br>
@@ -1153,55 +1199,104 @@ SAÍDA: Proporção quadrada 1:1, atleta de corpo inteiro, peteca escultórica s
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2124756790143488011) | 2026-11-23 |
+| [Maercih](https://x.com/Maercihh) | [X / Twitter](https://x.com/Maercihh/status/2128117483643252890) | 2026-12-02 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124756790143488011)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128117483643252890)**
 
 </div>
 
 ---
 
-### No. 14: Retratos de Anime Esculpidos por Sombras de Papel
+### No. 14: O Mundo Interior
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Cria pôsteres verticais experimentais de personagens femininas de anime e jogos, usando papel translúcido em relevo, perspectivas de dois eixos, dobras e sombras retroinclinadas para construir retratos reconhecíveis.
+Transforma uma fotografia comum em um pôster editorial vertical colecionável, combinando tipografia monumental, portais fotográficos, gravuras delicadas e impressão vintage.
 
 #### 🌟 Prompt
 
-Personagens femininas de anime e jogos × troca de perspectiva em dois eixos × papel vegetal em relevo × …
+O Mundo Interior Usando a fotografia enviada, crie um pôster editorial vintage excepcionalmente artístico e …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Personagens femininas de anime e jogos × troca de perspectiva em dois eixos × papel vegetal em relevo × complementação de formas por inclinação inversa.
+O Mundo Interior
 
-Gere cada imagem de forma independente como um pôster artístico vertical na proporção 2:3, adequado para visualização em dispositivos móveis. Selecione aleatoriamente diferentes personagens femininas de anime e jogos, sem repetições no mesmo conjunto. Preserve o penteado característico, as feições e expressões, as roupas e os acessórios de cada personagem.
+Usando a fotografia enviada, crie um pôster editorial vintage excepcionalmente artístico e conceitual, em formato vertical 3:4. Combine fotografia realista, tipografia superdimensionada, ilustrações delicadas em estilo botânico e impressão colorida vintage sofisticada em uma única composição visual contínua.
 
-Construa a composição com papel translúcido. Escolha como material principal papel vegetal, papel translúcido tipo glassine, papel de algodão tingido ou papel de fibras, combinando-o com um segundo material quando necessário. Defina as cores de acordo com a paleta representativa e a personalidade da personagem.
+01 — Interpretação conceitual
+Analise cuidadosamente a fotografia enviada e identifique seu tema mais marcante, atmosfera emocional, simbolismo visual e detalhes ambientais.
+Escolha uma palavra significativa em inglês com aproximadamente 3–7 letras que represente a essência mais profunda da fotografia, em vez de apenas descrever seu tema.
+Exemplos: BLOOM, STILL, ESCAPE, WONDER, ROOTS, DRIFT ou ECHO.
 
-Crie uma dobra rasa ou um degrau estreito na superfície do papel. Em cada lado, adicione um conjunto de linhas de perspectiva em relevo que desapareçam em direções opostas e troquem de posição no mesmo degrau estreito, formando um deslocamento de perspectiva em dois eixos. A dobra pode atravessar a imagem na diagonal ou na vertical, variando livremente conforme a composição vertical.
+02 — Tipografia como portal fotográfico
+Posicione a palavra escolhida na área central do pôster usando uma enorme tipografia serifada Didone, em caixa alta e de alto contraste, ocupando aproximadamente 85–90% da largura da tela.
+Em vez de preencher as letras com cores sólidas, transforme seus interiores em janelas fotográficas que revelem o ambiente original.
+A fotografia deve permanecer espacialmente contínua entre as letras, como se a tipografia fosse uma série de aberturas para outro mundo.
+Use os espaços negativos entre as letras para criar um contraste elegante com o fundo de papel marfim quente.
 
-Modele a personagem por meio do claro-escuro produzido pelo relevo, pelas dobras e pela luz que atravessa o papel. As áreas elevadas recebem luz e as rebaixadas criam sombras. O lado do degrau oposto à luz projeta uma sombra de inclinação inversa, cujas bordas completam gradualmente o perfil, as sobrancelhas e os olhos, a ponte do nariz, o contorno dos lábios e as mechas de cabelo. Faça com que o relevo das camadas de papel e as sombras construam juntas o retrato, mantendo as feições claramente reconhecíveis.
+03 — Rompendo os limites
+Permita que o elemento mais reconhecível da fotografia emerja naturalmente do interior da tipografia e ultrapasse os limites das letras, alcançando o espaço negativo ao redor.
+Crie uma transformação visual gradual entre três estados artísticos:
+Dentro das letras: fotografia autêntica e realista, com ricos detalhes ambientais.
+Ao atravessar os limites das letras: texturas fotográficas realistas combinadas com uma fina impressão vintage em meio-tom.
+Além da tipografia: delicadas ilustrações gravadas à mão, contornos intrincados em tinta e pontilhismo sutil.
+A transformação deve acompanhar a anatomia, os contornos, a estrutura e a direção naturais do tema. Nunca estique, distorça, duplique ou reposicione o tema de forma artificial.
+Por exemplo, uma flor real pode se transformar gradualmente em uma antiga gravura botânica, as penas de uma ave podem se tornar delicadas ilustrações em tinta, ou uma estrutura arquitetônica pode se dissolver em desenhos lineares arquitetônicos precisos.
 
-Use iluminação lateral ou luz transmitida para revelar as fibras, a espessura e as camadas translúcidas do papel. Apresente a personagem em close ou em meio-corpo, escolhendo o ponto de vista e o corte de acordo com suas características, para que ela continue reconhecível mesmo em uma miniatura no celular.
+04 — O mundo invisível
+Introduza detalhes ilustrados sutis inspirados exclusivamente na fotografia original, revelando sua linguagem visual oculta.
+Eles podem incluir estruturas botânicas delicadas, padrões de penas, ondulações na água, contornos arquitetônicos, linhas orgânicas de crescimento ou texturas ambientais.
+Distribua essas ilustrações assimetricamente ao redor da tipografia, permitindo que alguns detalhes desapareçam naturalmente no papel ao redor.
+Não introduza objetos ou elementos decorativos sem relação com a imagem.
 
-Varie em cada imagem o tipo de papel, as cores, a direção das dobras e os detalhes que completam as formas. Mantenha a troca de perspectiva em dois eixos e a complementação por inclinação inversa, evitando composições repetidas.
+05 — Microtipografia poética
+No canto superior esquerdo, insira um poema curto, original e em inglês, com duas linhas, inspirado na atmosfera emocional da fotografia.
+Use uma pequena fonte vintage de máquina de escrever com espaçamento generoso entre linhas.
+Exemplo:
+Some worlds are never seen,
+until we look beyond the surface.
+Próximo à parte inferior, adicione uma anotação editorial discreta formada por três palavras significativas separadas por pequenos pontos, refletindo as qualidades conceituais da fotografia.
+Exemplo: MEMORY · NATURE · TIME
+Mantenha todo o texto minimalista, correto e visualmente subordinado à composição principal.
 
-Mantenha na superfície apenas uma pequena quantidade de grafismos em relevo na cor cobre ou em tons metálicos relacionados à personagem; deixe o restante em branco.
+06 — Arquivo da fotografia original
+Coloque no canto inferior direito uma pequena miniatura da fotografia original completa, com aproximadamente 14–16% da largura da tela.
+Preserve sua proporção, cores e composição originais, sem recortes.
+Circunde-a com uma fina borda de arquivo e acrescente uma pequena legenda monoespaçada:
+“FIG. 01 — ORIGINAL”
+Faça com que pareça uma referência cuidadosamente catalogada de um antigo diário visual de artista.
 
-Apresente o nome da personagem e o título da obra com tipografia refinada. Organize livremente a fonte, o tamanho, a direção, as quebras de linha e a posição de acordo com a composição, integrando o texto às bordas do papel, às dobras e aos espaços em branco, sem uma posição fixa. Dê destaque principal ao nome da personagem e importância secundária ao título da obra, mantendo ambos claros e legíveis.
+07 — Paleta de cores inteligente
+Extraia três ou quatro cores dominantes diretamente da fotografia original.
+Use essas cores nos interiores fotográficos, nas ilustrações gravadas, nos pontos de meio-tom e na tipografia editorial.
+Mantenha um fundo de papel marfim quente, aproximadamente #F5EFE3.
+Evite cores arbitrárias, saturação excessiva, efeitos neon artificiais e gradientes digitais modernos.
 
-O resultado geral deve ser um pôster artístico experimental com textura realista de arte em papel, enfatizando a troca de perspectiva e o efeito visual de um retrato gerado pelas sombras da superfície.
+08 — Impressão vintage autêntica
+Reproduza a aparência tátil de uma publicação de arte vintage lindamente preservada.
+Inclua:
+Pontos circulares finos de meio-tom CMYK.
+Gravuras delicadas em estilo de chapa de cobre.
+Hachuras cruzadas intrincadas e pontilhismo.
+Leve desalinhamento de tinta.
+Absorção natural da tinta em papel não revestido.
+Pontos de impressão densos nas sombras e esparsos nas áreas iluminadas.
+Preserve a qualidade fotográfica realista do tema original, tornando visualmente convincente sua transformação em ilustração.
 
-No canto inferior esquerdo, coloque um pequeno ponto azul-escuro seguido da palavra DeepBlue em branco, com uma fonte ultrafina.
+09 — Direção de arte geral
+Combine a estética do design editorial suíço, de antigos periódicos científicos, publicações botânicas vintage, tipografia fotográfica surrealista e pôsteres contemporâneos de exposições de museus.
+A composição deve parecer intelectual, poética, misteriosa, minimalista e colecionável.
+Mantenha aproximadamente 35–40% de espaço negativo limpo. Estabeleça uma hierarquia visual forte e uma relação contínua entre fotografia, tipografia e ilustração.
+Sem limites retangulares de colagem, bordas artificiais de recorte, decorações desnecessárias, excesso de texto, marcas-d’água, mockups ou múltiplas variações do pôster.
+Produza apenas um pôster final excepcionalmente refinado, em alta resolução e no formato vertical 3:4.
 ```
 
 </details>
@@ -1209,7 +1304,7 @@ No canto inferior esquerdo, coloque um pequeno ponto azul-escuro seguido da pala
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYTOPWoaEAAiMlu.jpg" width="700" alt="Retratos de Anime Esculpidos por Sombras de Papel">
+<img src="https://image.moge.ai/prompt_media/HYyZBl1WMAAz4e2.jpg" width="700" alt="O Mundo Interior">
 </div>
 
 <br>
@@ -1218,13 +1313,13 @@ No canto inferior esquerdo, coloque um pequeno ponto azul-escuro seguido da pala
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [DeepBlue深藍](https://x.com/DeepBlueX0) | [X / Twitter](https://x.com/DeepBlueX0/status/2127053406519128261) | 2026-11-29 |
+| [kold Coffee](https://x.com/sipteaandcoffee) | [X / Twitter](https://x.com/sipteaandcoffee/status/2129245249939611938) | 2026-12-05 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127053406519128261)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129245249939611938)**
 
 </div>
 
@@ -1276,71 +1371,68 @@ Antes de começar a desenhar, liste os componentes de cada caractere e indique o
 
 ---
 
-### No. 16: Pôster de Exposição de Arte Japonesa
+### No. 16: Série de pôsteres de exposição de arte japonesa
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria um sofisticado pôster de exposição que combina pintura tradicional japonesa, Kanji em grande escala, tipografia editorial contemporânea e informações museológicas completas.
+Cria quatro pôsteres verticais e coesos para exposições de arte japonesa, combinando artes tradicionais, fotografia de materiais, tipografia editorial bilíngue e composição contemporânea.
 
 #### 🌟 Prompt
 
-【Tema da Exposição】: 【Título em Japonês】: 【Título em Inglês】: 【Obra Principal】: 【Paleta de Cores】: 【Detalhes …
+Crie uma série coesa de quatro pôsteres para uma exposição de arte japonesa. Série: 造物の美 / THE ART OF MAKING …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-【Tema da Exposição】:
-【Título em Japonês】:
-【Título em Inglês】:
-【Obra Principal】:
-【Paleta de Cores】:
-【Detalhes da Exposição】:
-【Proporção】: 9:16
+Crie uma série coesa de quatro pôsteres para uma exposição de arte japonesa.
 
-Crie um sofisticado pôster de exposição de arte japonesa que combine pintura tradicional japonesa com design gráfico editorial contemporâneo.
+Série: 造物の美 / THE ART OF MAKING
+Idioma: japonês e inglês
+Proporção: 9:16 vertical
 
-Direção de Arte
+Direção visual
 
-Inspire-se nas xilogravuras ukiyo-e, nas pinturas decorativas da escola Rinpa, nos pergaminhos japoneses clássicos e na caligrafia tradicional. Selecione a técnica artística mais adequada ao tema da exposição.
+Combine o design de exposições de museus japoneses, artes tradicionais, tipografia editorial contemporânea e uma estética de impressão refinada.
 
-Combine obras clássicas detalhadas com tipografia ousada, composição assimétrica, contrastes dramáticos de escala e layouts refinados de exposições museológicas.
+Use caracteres japoneses Mincho em tamanho extragrande, elegantes fontes serifadas em inglês, composições assimétricas, recortes ousados, composição tipográfica vertical e horizontal, contrastes dramáticos de escala e densidade equilibrada de informações.
 
-Composição e Tipografia
+Permita que a forma, a estrutura e o material únicos de cada tema determinem a composição, integrando naturalmente a tipografia às imagens.
 
-Use Kanji japoneses em tamanho ampliado como elemento visual dominante, com caligrafia expressiva a pincel ou tipografia elegante no estilo Mincho.
+Quatro conceitos de pôster
 
-Integre a obra diretamente à tipografia por meio de sobreposições, máscaras, molduras, espaço negativo e composição em camadas. Permita que alguns caracteres ultrapassem as bordas do pôster, preservando a legibilidade.
+1. 水なき庭 | PAISAGENS SEM ÁGUA
 
-Combine tipografia japonesa vertical com elegantes letras serifadas em inglês, linhas divisórias finas e grades editoriais estruturadas.
+Jardim seco japonês com rochas naturais, musgo verde e padrões fluidos de cascalho rastelado que se prolongam em delicadas linhas gráficas. Paleta em branco-pedra, carvão e verde-musgo.
 
-Arte Tradicional
+2. 木版の色 | CAMADAS DE COR
 
-Crie ilustrações tradicionais ricamente detalhadas, com linhas finas e contínuas, padrões decorativos autênticos, formas coerentes e cores chapadas em camadas.
+Blocos de madeira entalhados sobrepostos, provas parciais de cor e uma impressão finalizada de um martim-pescador, revelando o processo artístico de impressão. Texturas autênticas de madeira e papel, azul de martim-pescador, laranja queimado e marfim quente.
 
-Mantenha uma hierarquia visual clara entre os temas dominantes, as ilustrações de apoio e os detalhes do fundo.
+3. 笙の響き | UM SOPRO DE HARMONIA
 
-Cor e Textura
+Shō tradicional japonês com tubos graduados de bambu e câmara de ar em laca escura. Prolongue a estrutura dos tubos em delicadas linhas douradas que representem a harmonia. Fundo ameixa profundo com tipografia monumental em marfim.
 
-Use uma paleta refinada inspirada em pigmentos japoneses tradicionais, incluindo índigo, vermelhão, preto de tinta, ouro antigo, verde suave e marfim.
+4. 時の機構 | A ANATOMIA DO TEMPO
 
-Mantenha contrastes de cor intensos, fibras sutis de papel washi, texturas de impressão fosca e delicados detalhes de tinta de xilogravura. Evite envelhecimento excessivo, manchas ou desgaste artificial.
+Mecanismo de relógio mecânico em escala ampliada e mostrador de esmalte recortado, com engrenagens intrincadas de latão, pontes de prata, rubis de apoio e ponteiros de aço azul. Use estruturas circulares para organizar a tipografia japonesa distribuída.
 
-Informações da Exposição
+Design e qualidade
 
-Inclua um sistema completo de informações no estilo museológico: título da exposição em japonês, título em inglês, subtítulo, descrição curatorial, datas da exposição, local e organizador.
+Mantenha fotografia de obras com qualidade de museu, materiais autênticos, texturas sutis de papel, layouts editoriais bilíngues sofisticados, textos curatoriais significativos e caracteres japoneses precisos.
 
-Organize as informações com densidade rica, porém controlada, espaçamento preciso e hierarquia tipográfica clara. Todo o texto deve ser significativo e correto. Não invente vínculos com instituições reais.
+Inclua a assinatura compartilhada da série:
 
-Resultado Final
+造物の美
+THE ART OF MAKING
 
-Um pôster de exposição de arte japonesa visualmente marcante e profissionalmente projetado, equilibrando a riqueza da arte clássica com tipografia contemporânea e sofisticação editorial.
+Cada pôster deve ter uma composição distinta, determinada pelo tema, mantendo ao mesmo tempo uma forte coerência visual.
 
-Forte impacto em miniatura, detalhes complexos quando observado de perto, estética autêntica de impressão e informações completas da exposição.
+Evite modelos genéricos, grades rígidas, textos sem sentido, CGI excessivo, envelhecimento artificial, detalhes fictícios da exposição e marcas-d’água.
 
-Sem textos sem sentido, numeração aleatória, marcas-d’água, mockups ou efeitos de CGI.
+Gere quatro pôsteres separados, independentes e em alta resolução, no formato 9:16. Não crie colagens nem mockups.
 ```
 
 </details>
@@ -1348,7 +1440,7 @@ Sem textos sem sentido, numeração aleatória, marcas-d’água, mockups ou efe
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HX5fjDpbsAAAKNe.jpg" width="700" alt="Pôster de Exposição de Arte Japonesa">
+<img src="https://image.moge.ai/prompt_media/HYtOjyLb0AAMea3.jpg" width="700" alt="Série de pôsteres de exposição de arte japonesa">
 </div>
 
 <br>
@@ -1357,51 +1449,104 @@ Sem textos sem sentido, numeração aleatória, marcas-d’água, mockups ou efe
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2125241180086763976) | 2026-11-24 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2128881860638036263) | 2026-12-04 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125241180086763976)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128881860638036263)**
 
 </div>
 
 ---
 
-### No. 17: Retrato Parisiense Pop Art Vintage em Dois Painéis
+### No. 17: Nova York como um País das Maravilhas de Inverno
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma ilustração editorial de moda parisiense dos anos 1960 em dois painéis, mostrando a mesma mulher misteriosa com poses, penteados, expressões e paletas geométricas contrastantes.
+Cria uma ilustração vertical e detalhada de Nova York como um encantador país das maravilhas coberto de neve, com marcos famosos, ruas acolhedoras e pequenas cenas festivas em estilo de livro infantil vintage.
 
 #### 🌟 Prompt
 
-Crie uma elegante ilustração de moda parisiense vintage em pop art com DOIS PAINÉIS, em uma tela vertical de …
+PROMPT UNIVERSAL — UM PAÍS DAS MARAVILHAS DE INVERNO MÁGICO | PAISAGEM URBANA LÚDICA ILUSTRADA COMO UM LIVRO …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie uma elegante ilustração de moda parisiense vintage em pop art com DOIS PAINÉIS, em uma tela vertical de proporção 3:4, dividida em dois painéis verticais iguais, lado a lado.
+PROMPT UNIVERSAL — UM PAÍS DAS MARAVILHAS DE INVERNO MÁGICO | PAISAGEM URBANA LÚDICA ILUSTRADA COMO UM LIVRO DE HISTÓRIAS
 
-PAINEL ESQUERDO: Uma misteriosa mulher francesa com um corte bob curto, liso e preto-azeviche, além de uma franja suavemente curvada. Seu rosto aparece em um dramático perfil lateral de três quartos, com os olhos delicadamente fechados e o queixo levemente erguido. Ela usa batom marcante vermelho-cereja, sombra sutil em laranja queimado, delicados brincos dourados pendentes e uma roupa preta de gola alta. Uma das mãos segura uma longa e elegante piteira próxima aos lábios. Sua expressão transmite um ar sonhador, sofisticado e distante.
+Crie uma ilustração de inverno deslumbrante, extremamente detalhada e lúdica, como a de um livro de histórias, mostrando [NOVA YORK] transformada em um país das maravilhas mágico e coberto de neve. A obra deve lembrar um livro ilustrado de Natal premium pintado à mão, combinando ilustração europeia vintage, arte popular e encantadores detalhes arquitetônicos em miniatura.
 
-PAINEL DIREITO: A mesma mulher com um penteado diferente, agora com cabelos pretos, ondulados e volumosos, presos atrás de uma das orelhas. Mostre-a de um ângulo frontal ligeiramente mais baixo, olhando de lado com uma expressão incisiva, confiante e enigmática. Seus lábios estão ligeiramente entreabertos, e uma das mãos repousa graciosamente próxima à bochecha. Ela usa brincos dourados geométricos grandes e uma roupa em bordô profundo.
+1. PAISAGEM URBANA E PONTOS TURÍSTICOS
 
-Os dois painéis devem apresentar ângulos faciais, posições das mãos, penteados, expressões e atmosferas emocionais claramente diferentes, mantendo a mesma identidade facial reconhecível.
+Apresente uma vista panorâmica encantadora de [NOVA YORK], incluindo:
 
-FUNDO ESQUERDO: Blocos geométricos marcantes em azul-turquesa, amarelo-mostarda, marfim quente e laranja queimado.
+- Seus pontos turísticos, monumentos e elementos arquitetônicos mais icônicos e reconhecíveis.
+- Pontes, torres, cúpulas, edifícios históricos e elementos marcantes do horizonte urbano.
+- Belas casas tradicionais, lojas charmosas, livrarias, confeitarias e cafés acolhedores.
+- Estilos arquitetônicos locais e ruas reconhecíveis.
+- Transportes públicos ou veículos característicos associados ao local.
 
-FUNDO DIREITO: Formas geométricas em bordô profundo, vermelho-coral, rosa empoeirado e verde-azulado suave.
+2. ATMOSFERA DE INVERNO
 
-Autêntico editorial de moda francesa dos anos 1960, estética parisiense sofisticada, ilustração pop art vintage de meados do século, formas vetoriais planas, contornos nítidos, blocos de cor intensos, textura sutil de papel serigrafado, sombreamento mínimo, detalhes femininos elegantes e arte atemporal de revista de luxo.
+Transforme todo o local em uma paisagem nevada mágica:
 
-Exatamente DOIS painéis verticais iguais, lado a lado. Composição completa visível. Sem painéis extras, sem texto, sem tipografia, sem logotipos e sem marca-d'água.
+- Neve espessa e macia cobrindo telhados, árvores, ruas e calçadas.
+- Milhares de delicados flocos de neve caindo por toda a composição.
+- Luzes douradas e brilhantes atravessando as janelas de lojas e casas.
+- Árvores cobertas de neve decoradas com pequenos detalhes cintilantes.
+- Um céu onírico azul-gelo repleto de pequenas estrelas e flocos de neve elaborados.
+- Postes de luz quentes criando um contraste acolhedor com o ambiente azul e frio.
 
-Estilo: Pop Art Parisiense Vintage de Meados do Século.
+3. NARRATIVA E DETALHES HUMANOS
+
+Preencha as ruas com encantadores personagens ilustrados em miniatura:
+
+- Crianças construindo bonecos de neve e participando de guerras de bolas de neve.
+- Famílias caminhando juntas com roupas de inverno coloridas.
+- Crianças patinando em uma pista de gelo externa congelada.
+- Pessoas andando de bicicleta por ruas cobertas de neve.
+- Cães brincando na neve.
+- Pessoas descendo pequenas colinas nevadas de trenó.
+- Pedestres carregando sacolas de compras e aproveitando a atmosfera de inverno.
+
+Inclua detalhes culturais sutis, roupas locais, tradições e atividades cotidianas que tornem o local imediatamente reconhecível.
+
+4. ESTILO ARTÍSTICO
+
+Use uma combinação sofisticada de:
+
+- Ilustração de arte popular escandinava.
+- Estética de livro de histórias natalino vintage.
+- Texturas de guache e aquarela pintadas à mão.
+- Contornos delicados em tinta e padrões decorativos intrincados.
+- Detalhes arquitetônicos desenhados à mão e levemente imperfeitos.
+- Narrativas em miniatura ricamente sobrepostas.
+- Neve com belas texturas e profundidade atmosférica.
+
+5. PALETA DE CORES
+
+Use uma paleta de inverno harmoniosa dominada por azul-gelo, azul-pó, turquesa, azul-marinho, branco-neve e verde-azulado suave. Adicione luzes de janela em amarelo-dourado quente e detalhes coloridos cuidadosamente selecionados para criar contraste.
+
+6. COMPOSIÇÃO E QUALIDADE
+
+Crie uma ilustração vertical, densamente detalhada e com uma forte sensação de profundidade.
+
+- Primeiro plano: atividades lúdicas de inverno e personagens em miniatura.
+- Plano intermediário: ruas charmosas, edifícios, lojas e detalhes locais.
+- Plano de fundo: pontos turísticos reconhecíveis e o horizonte icônico de NOVA YORK.
+
+Torne cada área visualmente interessante, com inúmeros pequenos detalhes que recompensem uma observação mais atenta. Mantenha técnicas de ilustração consistentes, proporções encantadoras e uma atmosfera artística coesa.
+
+RESULTADO FINAL: Um país das maravilhas de inverno encantador e nostálgico de NOVA YORK, semelhante a uma página lindamente ilustrada de um caro livro de histórias de Natal vintage.
+
+Proporção: 9:16 vertical.
+
+Importante: sem fotografia, sem renderização 3D, sem fotorrealismo, sem logotipos, sem marcas-d'água, sem interface de redes sociais, sem bordas ou elementos de captura de tela.
 ```
 
 </details>
@@ -1409,7 +1554,7 @@ Estilo: Pop Art Parisiense Vintage de Meados do Século.
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYL7k9MaMAAsauz.jpg" width="700" alt="Retrato Parisiense Pop Art Vintage em Dois Painéis">
+<img src="https://image.moge.ai/prompt_media/HYzgpCOWwAADegZ.jpg" width="700" alt="Nova York como um País das Maravilhas de Inverno">
 </div>
 
 <br>
@@ -1418,47 +1563,67 @@ Estilo: Pop Art Parisiense Vintage de Meados do Século.
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Anika](https://x.com/Just_Anika_Here) | [X / Twitter](https://x.com/Just_Anika_Here/status/2126556701075841108) | 2026-11-28 |
+| [Kris Kashtanova](https://x.com/icreatelife) | [X / Twitter](https://x.com/icreatelife/status/2129323835140747314) | 2026-12-05 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126556701075841108)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129323835140747314)**
 
 </div>
 
 ---
 
-### No. 18: Retrato de Beleza Minimalista e Melancólico
+### No. 18: Reflexo de Alta-Costura no Lago Negro
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria um retrato editorial intimista de uma jovem loira, com luz lateral natural, sombras profundas e uma atmosfera cinematográfica minimalista.
+Cria um retrato de moda em preto e branco, perfeitamente simétrico, de uma mulher sobre um lago negro espelhado, com um reflexo surreal mais intenso que a própria realidade.
 
 #### 🌟 Prompt
 
-Estilo: Editorial minimalista e melancólico, retrato de beleza cinematográfico Enquadramento: Retrato em …
+Proporção: 4:5 Um retrato artístico de moda em preto e branco, ultracinematográfico e premiado, com perfeita …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Estilo: Editorial minimalista e melancólico, retrato de beleza cinematográfico
+Proporção: 4:5
 
-Enquadramento: Retrato em close, lente de 85 mm, ao nível dos olhos, profundidade de campo rasa, textura de pele realista, granulação de filme sutil
+Um retrato artístico de moda em preto e branco, ultracinematográfico e premiado, com perfeita simetria de espelho.
 
-Cabelo/roupa: Jovem de aproximadamente 25 anos, cabelo curto em corte bob loiro-champanhe despenteado, com raízes escuras e mechas finas e bagunçadas caindo sobre o rosto; top preto estruturado sem alças, com decote suavemente curvado
+A câmera está posicionada apenas alguns centímetros acima da superfície de um lago negro, infinito e semelhante a um espelho, usando uma perspectiva ultrabaixa ao nível da água. A composição é perfeitamente centralizada, criando metades superior e inferior quase idênticas.
 
-Pose/expressão facial: Cabeça levemente inclinada, queixo abaixado, olhando diretamente para a câmera através das mechas soltas. Lábios relaxados e expressão calma e misteriosa
+Uma bela mulher está sobre a superfície de um infinito lago-espelho negro, capturada em uma pose de movimento poderosa, moderna e de alta moda. Ela parece ter acabado de dar um passo lento e elegante para a frente — uma perna ligeiramente adiantada, com o calcanhar sutilmente elevado sobre a água, transmitindo movimento e confiança.
 
-Ambiente/iluminação: Interior minimalista com uma parede cinza suave e uma faixa estreita de luz branca e fria vinda de uma janela à direita. Luz lateral natural e suave, com sombras profundas no lado oposto
+Seu corpo apresenta uma torção natural e graciosa na cintura, criando uma silhueta feminina escultural. Uma das mãos reúne delicadamente o tecido esvoaçante do vestido de alta-costura, enquanto o outro braço repousa naturalmente com elegância espontânea. Os ombros estão relaxados, o queixo levemente erguido e o rosto voltado para a câmera com uma expressão calma e misteriosa.
 
-Paleta/enquadramento: Carvão suave, cinza frio, tons de pele naturais e quentes e loiro-champanhe. Composição editorial intimista, vertical 3:4
+A pose parece pertencer a uma campanha de moda de luxo, capturada no instante exato entre movimento e imobilidade — confiante, moderna, sensual e inesquecível. Não é uma pose tradicional de dança, mas um momento editorial de moda natural e descomplicado.
 
-Negativo: Sem pessoas adicionais, sem retoques excessivos, sem pele com aparência plástica, sem anatomia distorcida, sem texto e sem marca-d'água.
+Seu dramático vestido de alta-costura flui lateralmente como se fosse movido por um vento invisível, formando belas ondas de tecido que se prolongam pela escuridão. O tecido esvoaçante cria uma conexão poderosa entre a mulher real e seu reflexo abaixo.
+
+A água é impecavelmente lisa, como vidro de obsidiana polido, produzindo um reflexo de corpo inteiro extremamente nítido que ocupa quase toda a metade inferior do quadro.
+
+O reflexo é o protagonista visual da imagem. A silhueta, o passo à frente, o vestido fluido, a postura elegante e o movimento corporal sutil da mulher são refletidos com perfeição e sem distorção, criando uma ilusão simétrica impossível. O reflexo parece um pouco mais dramático e expressivo que a realidade, como se a água contivesse uma versão mais poderosa dela.
+
+Pequenas ondulações concêntricas espalham-se suavemente a partir do pé que toca a água, preservando o reflexo cristalino.
+
+O ambiente é engolido por uma escuridão absoluta, negra como veludo. Não há paredes, fundo ou paisagem — apenas escuridão infinita e água espelhada sem fim.
+
+A ÚNICA fonte de luz vem da própria água negra e brilhante. Reflexos prateados suaves elevam-se naturalmente da superfície, iluminando delicadamente apenas seus olhos, cílios, a ponte do nariz e os contornos sutis das maçãs do rosto. Todo o restante — cabelo, lábios, testa, linha da mandíbula, pescoço e roupa — dissolve-se em profundas sombras negras.
+
+Uma fina camada de névoa cinematográfica flutua pouco acima da água, captando apenas os mais tênues brilhos prateados sem ocultar o reflexo. A atmosfera é onírica, surreal e atemporal.
+
+Claro-escuro extremo, perfeita simetria bilateral, espaço negativo, fotografia artística com qualidade de museu, editorial de moda de luxo, estética da Vogue Italia, câmera de médio formato Hasselblad X2D, lente de 80 mm, alcance dinâmico ultraelevado, filme monocromático Kodak Tri-X, pretos analógicos profundos, brilhos prateados luminosos, realismo impossível, composição premiada, visualmente inesquecível.
+
+Prompt negativo:
+
+pose tradicional de balé, pose rígida em pé, postura estática, mãos estranhas, posição corporal pouco natural, oceano, ondas, litoral, fundo visível, fontes de luz adicionais, reflexo cortado, reflexo quebrado, reflexo distorcido, sujeito duplicado, cor, texto, logotipo, marca-d’água, CGI, baixa qualidade, reflexo desfocado, anatomia ruim, composição assimétrica.
+
+A mulher refletida tem os olhos ligeiramente mais abertos e luminosos e uma expressão mais intensa, olhando diretamente para o observador, enquanto a mulher real permanece calma, elegante e misteriosa — criando um contraste surreal entre realidade e reflexo.
 ```
 
 </details>
@@ -1466,7 +1631,7 @@ Negativo: Sem pessoas adicionais, sem retoques excessivos, sem pele com aparênc
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYEuKGOaAAA1BeV.jpg" width="700" alt="Retrato de Beleza Minimalista e Melancólico">
+<img src="https://image.moge.ai/prompt_media/HYJlFMhbwAAZsmO.jpg" width="700" alt="Reflexo de Alta-Costura no Lago Negro">
 </div>
 
 <br>
@@ -1475,69 +1640,35 @@ Negativo: Sem pessoas adicionais, sem retoques excessivos, sem pele com aparênc
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Antrospike](https://x.com/antrospike) | [X / Twitter](https://x.com/antrospike/status/2126141461850653032) | 2026-11-27 |
+| [Anika](https://x.com/Just_Anika_Here) | [X / Twitter](https://x.com/Just_Anika_Here/status/2126503847342256592) | 2026-11-28 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126141461850653032)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126503847342256592)**
 
 </div>
 
 ---
 
-### No. 19: Pôster publicitário de café 5AM
+### No. 19: Campanha de moda com lente de câmera de luxo
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster publicitário premium e fotorrealista no qual um copo de café futurista se transforma em um foguete impulsionado por uma explosão dinâmica de pó e grãos de café.
+Cria uma campanha editorial sofisticada com uma modelo posando sobre uma lente teleobjetiva gigante, tipografia marcante e iluminação cinematográfica.
 
 #### 🌟 Prompt
 
-Crie um pôster publicitário de café premium e fotorrealista para uma marca futurista de café chamada "5AM". …
+Uma campanha de moda tecnológica de luxo, com uma lente teleobjetiva profissional de tamanho exagerado …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie um pôster publicitário de café premium e fotorrealista para uma marca futurista de café chamada "5AM".
-
-Assunto principal: Um grande copo de café para viagem na cor creme, com uma elegante tampa preta, flutuando diagonalmente na área superior direita da composição. O copo apresenta um rótulo retangular preto marcante com o nome da marca "5AM" em uma tipografia contornada, moderna e futurista. Adicione duas pequenas aletas pretas de foguete presas às laterais do copo, transformando-o em um foguete movido a café.
-
-Efeito visual dinâmico: Mostre um fluxo explosivo de pó de café marrom-escuro e intenso irrompendo para baixo pela abertura inferior do copo, criando a ilusão de um foguete decolando. Milhares de minúsculas partículas de café, nuvens de pó fino e grãos de café torrados realistas devem se espalhar dinamicamente pelo ar. Crie um poderoso rastro espiralado de café moído que se estenda em direção ao canto inferior esquerdo. Adicione movimento dramático às partículas, profundidade realista e grãos de café suspensos a diferentes distâncias.
-
-Tipografia do título: No canto superior esquerdo, adicione uma tipografia preta, grande, limpa e em letras maiúsculas:
-
-"ABASTEÇA SEU
-PRÓXIMO PASSO"
-
-Abaixo, adicione um texto de apoio menor:
-
-"Ótimo café.
-Energia de verdade."
-
-Use uma tipografia sem serifa moderna e elegante, com amplo espaçamento entre letras e uma diagramação editorial limpa.
-
-Seção de benefícios: No lado inferior direito, organize três ícones circulares minimalistas, empilhados verticalmente, com contornos pretos finos e pequenos textos em letras maiúsculas:
-
-1. Ícone de raio: "ENERGIA INSTANTÂNEA"
-2. Ícone de cérebro: "FOCO MAIS AGUÇADO"
-3. Ícone de folha natural: "100% NATURAL"
-
-Mantenha os ícones e textos sutis, uniformemente espaçados e alinhados.
-
-Fundo: Fundo minimalista em bege quente e creme suave, com uma textura sutil semelhante a papel. Use uma paleta monocromática sofisticada com detalhes em marrom-café. Preserve bastante espaço negativo ao redor do título e do produto.
-
-Iluminação e renderização: Fotografia comercial de estúdio premium, iluminação cinematográfica quente, sombras realistas, partículas detalhadas de pó de café, grãos de café brilhantes, texturas nítidas do produto, efeito de fotografia em alta velocidade, movimento dramático e publicidade profissional de produto.
-
-Direção de arte: Campanha para uma marca de café de luxo, publicidade conceitual criativa, design gráfico editorial minimalista, fotografia surreal de produto, anúncio premium de bebida e composição visualmente impactante.
-
-Qualidade da imagem: Ultr fotorrealista, detalhes em 8K, campanha publicitária profissional, tipografia precisa, física realista das partículas e acabamento comercial refinado.
-
-Proporção: Retrato vertical 4:5.
+Uma campanha de moda tecnológica de luxo, com uma lente teleobjetiva profissional de tamanho exagerado posicionada horizontalmente como um objeto escultural; uma modelo usando shorts brancos e um top cropped justo senta-se com confiança sobre a lente, com uma perna dobrada e a outra estendida para baixo; rabo de cavalo elegante, pose atlética e ao mesmo tempo refinada, fundo minimalista de estúdio escuro, tipografia grande e marcante com a palavra “FOCUS” atrás da modelo em uma fonte condensada moderna, piso brilhante e reflexivo, iluminação cinematográfica com realces suaves e sombras profundas, composição extremamente limpa, estética editorial sofisticada, produto integrado naturalmente à pose da modelo, detalhes nítidos.
 ```
 
 </details>
@@ -1545,7 +1676,7 @@ Proporção: Retrato vertical 4:5.
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXOhlm7bIAA1FwJ.jpg" width="700" alt="Pôster publicitário de café 5AM">
+<img src="https://image.moge.ai/prompt_media/HYgUfeAawAEsWHg.jpg" width="700" alt="Campanha de moda com lente de câmera de luxo">
 </div>
 
 <br>
@@ -1554,44 +1685,46 @@ Proporção: Retrato vertical 4:5.
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2122217585588752443) | 2026-11-16 |
+| [Aniya](https://x.com/aniyaintel) | [X / Twitter](https://x.com/aniyaintel/status/2127973365331980596) | 2026-12-02 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2122217585588752443)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127973365331980596)**
 
 </div>
 
 ---
 
-### No. 20: Desastre de Ação de Graças de uma Boneca dos Anos 90
+### No. 20: Pôster de Memórias em Bordado
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma série vertical de oito fotogramas cinematográficos em que uma boneca de plástico viva enfrenta um desastre culinário crescente em uma cozinha suburbana dos anos 1990.
+Transforma cada imagem enviada em um pôster vertical dividido entre a obra original e uma interpretação minimalista em apliquê bordado sobre linho.
 
 #### 🌟 Prompt
 
-Uma série vertical de 8 fotogramas em 9:16, com aparência de autênticos quadros pausados de uma hilária …
+Crie um pôster separado para cada uma das imagens originais que enviei — um pôster por imagem. Use uma …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Uma série vertical de 8 fotogramas em 9:16, com aparência de autênticos quadros pausados de uma hilária comédia live-action de 1994, filmada em película cinematográfica Kodak 500T de 35 mm com lentes esféricas Panavision vintage (28 mm, 35 mm e 50 mm). Cada quadro é composto nativamente para o formato vertical alto 9:16 e apresenta efeitos práticos teatrais genuínos dos anos 1990 — nuvens reais de farinha, fogo prático real no fogão, fumaça subindo até o teto e uma bagunça real de espuma — registrados sob iluminação quente de tungstênio no teto da cozinha e luz fluorescente sob os armários, com granulação natural de filme 35 mm, halation quente nos realces ao redor das chamas, leve desfoque espontâneo de movimento e nenhum brilho moderno de CGI.
-TRAVA GLOBAL DE PERSONAGEM E CENÁRIO: mantenha exatamente a mesma protagonista e exatamente a mesma cozinha suburbana americana, desorganizada e típica dos anos 1990, em todos os oito quadros verticais. A protagonista é uma boneca fashion loira de plástico dos anos 1990, viva e em movimento — visivelmente feita de vinil/plástico moldado liso com acabamento acetinado, com discretas articulações de boneca nos ombros, cotovelos e pulsos; cabelo loiro volumoso de náilon, cacheado ao estilo dos anos 1990 e preso pela metade com um scrunchie de veludo rosa; olhos azuis brilhantes pintados; batom rosa-vivo; e um sorriso plástico pintado, alegre, fixo e permanente, que nunca desaparece nem durante o desastre total. Ela usa um suéter de malha rosa-pastel dos anos 1990, um avental floral xadrez rosa e branco e luvas de forno amarelas acolchoadas. A cozinha possui armários superiores e inferiores altos de carvalho cor de mel com puxadores de latão, papel de parede floral claro dos anos 1990, bancadas laminadas verde-petróleo, cortinas xadrez, um telefone de disco bege fixado na parede, um relógio de parede redondo e um fogão a gás branco. Evitar: CGI 3D, animação no estilo Toy Story, renderização Pixar, aparência de desenho animado, iluminação digital moderna e brilhante, logotipos de marcas, marcas-d’água e textos sobrepostos.
-01 | Preparação confiante para o Dia de Ação de Graças · Plano vertical médio de corpo inteiro, 35 mm, f/2.8. Centralizada no quadro alto junto à ilha de carvalho, a boneca fashion loira de plástico viva apoia orgulhosamente suas mãos rígidas de plástico moldado ao lado de um peru cru gigante em uma assadeira de alumínio, cercado por sacos de farinha abertos, tigelas amarelas de Pyrex e um livro de receitas dos anos 1990 apoiado e aberto, irradiando seu sereno sorriso pintado sob a luminária suspensa de latão.
-02 | A batedeira e a explosão de farinha · Fotograma vertical de ação congelada, 50 mm, f/2.2, obturador a 1/250 s. Sua batedeira elétrica vintage perdeu o controle dentro de uma tigela de massa no primeiro plano inferior, lançando uma alta e volumosa nuvem de farinha branca real diretamente para cima, sobre seu rosto, seus cabelos de náilon frisados e os armários superiores de carvalho, enquanto massa com ovos espirra no ar — seu rosto plástico coberto de farinha continua sorrindo calmamente.
-03 | Erupção no fogão · Plano médio vertical, 35 mm, f/2.4. Ela permanece rigidamente ao lado do fogão a gás branco enquanto várias panelas transbordam ao mesmo tempo: purê de batatas espumoso escorre em cascata pela frente do fogão, molho de cranberry vermelho-vivo espirra no alto do backsplash de azulejos e vapor espesso sobe em direção à coifa de latão no topo do quadro, enquanto ela cutuca tudo desajeitadamente com uma colher de pau presa ao braço rígido e articulado de plástico.
-04 | O inferno do forno · Plano vertical dramático em ângulo baixo, 28 mm, f/2.0. Ao abrir a porta inferior do forno com as luvas amarelas acolchoadas, uma alta língua rugidora de fogo prático laranja dispara para cima da cavidade do forno ao redor de um peru carbonizado, iluminando seu rosto plástico coberto de farinha e sua franja brilhante de náilon com intensa halation quente de filme, enquanto fumaça cinza sobe em direção ao teto da cozinha.
-05 | Caos total na cozinha · Plano alto e caótico de todo o ambiente, 28 mm, f/2.8. Fumaça cinza e espessa se acumula pesadamente junto ao teto e à luminária suspensa, chamas brilhantes saem do forno aberto atrás dela, uma torta de abóbora virada de cabeça para baixo está espatifada no piso de linóleo no primeiro plano inferior ao lado de um banquinho tombado, e a boneca de plástico manchada de fuligem gira rigidamente no centro do quadro segurando uma panela fumegante, com o cabelo de náilon chamuscado e armado e o mesmo sorriso alegre e fixo.
-06 | Nevasca de extintor de incêndio · Plano médio vertical de ação frenética, 35 mm, f/2.0, obturador a 1/200 s. Segurando desajeitadamente um pesado extintor vintage de metal vermelho contra seu torso rígido de plástico, ela libera um potente jato diagonal de espuma química branca sobre o fogão em chamas, o relógio de parede e os armários de carvalho; a espuma branca, borrada pelo movimento, cobre metade de seu rosto e do avental.
-07 | Consequências enfumaçadas · Plano geral vertical alto, 35 mm, f/3.2. Devastação silenciosa e cômica do chão ao teto dentro da cozinha destruída dos anos 1990: um raio inclinado de sol da tarde atravessa a névoa persistente de fumaça azul-acinzentada; espuma branca do extintor pinga dos armários superiores de carvalho; o molho de cranberry deixa rastros no papel de parede floral; e a boneca de plástico, coberta de fuligem e com o cabelo desgrenhado, permanece imóvel no centro do quadro segurando uma espátula de metal torta.
-08 | Orgulhosa apresentação do Dia de Ação de Graças · Plano médio fechado vertical de encerramento, típico de uma comédia dos anos 1990, 50 mm, f/2.0. Em pé na passagem para a sala de jantar, com a cozinha alta, fumegante e coberta de espuma suavemente desfocada atrás dela, a boneca fashion viva, manchada de fuligem e coberta de farinha, ergue orgulhosamente uma bandeja de prata com um peru comicamente preto como carvão, cuidadosamente decorado com dois ramos frescos de salsa verde — seu sorriso plástico pintado irradia triunfo diretamente para a câmera.
+Crie um pôster separado para cada uma das imagens originais que enviei — um pôster por imagem. Use uma proporção vertical de 3:4 e divida horizontalmente a composição em duas metades iguais (50% superior e 50% inferior). Caso seja fornecida uma imagem de referência de estilo, use-a somente como guia para o layout e a textura do bordado.
+
+Metade superior | Manter a imagem original
+Preserve a identidade, as proporções, a pose, a expressão e o posicionamento relativo do sujeito. Em fotografias, mantenha a textura autêntica, a iluminação natural e a paleta de cores original; em ilustrações, preserve os traços, os blocos de cor e o design dos personagens. Faça apenas ajustes sutis de cor para evocar a qualidade de impressão de uma revista independente. Se necessário para adaptar ao formato vertical, o ambiente de fundo pode ser estendido naturalmente nas laterais, mantendo as proporções originais do sujeito.
+
+Metade inferior | Bordar os detalhes mais memoráveis
+Usando apliquê sobre linho branco-quente ou bege-claro, recrie os contornos, ações ou interações mais reconhecíveis da imagem original. Selecione um ou dois detalhes que tornem a imagem imediatamente identificável — como os perfis de dois personagens olhando na mesma direção, uma cauda anelada levantada ou o punho de um casaco apanhado pelo vento. Recorte as formas de pedaços maiores de tecido, deixando as bordas levemente irregulares para revelar a trama, as extremidades desfiadas e alguns fios soltos. Prenda as bordas com linha grossa de algodão, usando pontos como alinhavo, pesponto, ponto corrente ou ponto cruz. Garanta que os pontos sejam distintos o bastante para permanecerem visíveis mesmo à distância.
+
+Posicione o elemento bordado fora do centro, deixando uma grande área de tecido liso ao redor. O fundo deve conter, no máximo, um pequeno elemento relacionado ao sujeito. Use apenas duas ou três das cores mais representativas e pouco saturadas da imagem original no bordado, com detalhes em linha cinza-escura ou preta. Se for necessário incluir texto, uma pequena etiqueta de tecido pode ser costurada no espaço negativo, apresentando uma data, um número de série ou uma frase curta. A estética geral deve ser serena e rústica, com o aconchego de uma peça colecionável feita à mão.
+
+Prompts negativos
+Pintura digital detalhada, estética de livro infantil, gradientes suaves, gráficos vetoriais elegantes, excesso de ornamentos de renda, pontos excessivamente finos ou densos, textura do tecido invisível, reprodução exata do fundo, sujeito ocupando todo o quadro, paleta multicolorida de alta saturação, renderização 3D, modelo comercial, textura semelhante a plástico.
 ```
 
 </details>
@@ -1599,7 +1732,7 @@ TRAVA GLOBAL DE PERSONAGEM E CENÁRIO: mantenha exatamente a mesma protagonista 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYMHKGcWgAAFq8I.jpg" width="700" alt="Desastre de Ação de Graças de uma Boneca dos Anos 90">
+<img src="https://image.moge.ai/prompt_media/HYsH8BcbcAA5y92.jpg" width="700" alt="Pôster de Memórias em Bordado">
 </div>
 
 <br>
@@ -1608,13 +1741,13 @@ TRAVA GLOBAL DE PERSONAGEM E CENÁRIO: mantenha exatamente a mesma protagonista 
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Glitter Gal](https://x.com/GlitterPixely) | [X / Twitter](https://x.com/GlitterPixely/status/2126551969862910400) | 2026-11-28 |
+| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2128804061277474959) | 2026-12-04 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126551969862910400)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128804061277474959)**
 
 </div>
 
@@ -1720,70 +1853,29 @@ A imagem final deve se parecer com uma sofisticada página de exploração de lo
 
 ---
 
-### No. 22: Pôster Experimental de Exposição de Cultura Oriental
+### No. 22: Colagem de Moda de Tênis de Luxo
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster vertical sofisticado para uma exposição de arte e cultura oriental, combinando objetos históricos, tipografia chinesa monumental, composição editorial densa e texturas realistas.
+Cria uma campanha cinematográfica de tênis em três painéis, com uma atleta, cenário verde-escuro, poses editoriais e tipografia marcante.
 
 #### 🌟 Prompt
 
-Crie um pôster vertical 9:16 para uma exposição contemporânea de arte e cultura oriental, com qualidade de um …
+Colagem cinematográfica de moda esportiva, layout de 3 painéis; no painel superior, uma grande imagem …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie um pôster vertical 9:16 para uma exposição contemporânea de arte e cultura oriental, com qualidade de um estúdio profissional de design.
+Colagem cinematográfica de moda esportiva, layout de 3 painéis; no painel superior, uma grande imagem principal de uma tenista sentada com confiança sobre uma raquete de tênis inclinada e superdimensionada, cenário luxuoso de quadra em verde profundo, piso brilhante e reflexivo, tipografia grande e marcante com a palavra “PRECISÃO” ao fundo, iluminação editorial dramática, composição extremamente limpa e estética atlética de alta moda.
 
-【Tema da exposição】: insira o tema
-【Título principal em chinês】: insira o título
-【Título principal em inglês】: insira o título em inglês
-【Objeto artístico central】: escultura, peça de bronze, cerâmica, paisagem em tinta chinesa etc.
-【Tratamento tipográfico】: caracteres geométricos gigantes, caligrafia, fonte Song em negrito, composição vertical etc.
-【Cor principal】: insira a cor
-【Cor de apoio】: insira a cor
-【Data da exposição】: insira a data
-【Instituição curatorial】: insira o nome
-【Descrição da exposição】: insira um texto breve
+Painel inferior esquerdo: retrato em close da atleta com pele luminosa, maquiagem minimalista, luz suave e os textos “FOCO” e “ENERGIA” posicionados de forma sutil.
 
-1. Estilo visual geral
+Painel inferior direito: pose agachada de corpo inteiro segurando a raquete, postura forte, texto “A DISCIPLINA IMPULSIONA O DOMÍNIO”, linhas de layout baseadas em grade e atmosfera de branding esportivo premium.
 
-Combine tipografia chinesa experimental, identidade visual de exposições de museu e design gráfico editorial, inspirando-se na linguagem visual de exposições contemporâneas de arte e cultura, identidades de museus e catálogos de arte sofisticados.
-
-O conjunto deve apresentar uma identidade cultural oriental marcante, experimentação contemporânea, diagramação editorial precisa e alta densidade de informação. Não deve ser apenas uma imagem comum com um título; tipografia, imagem, materiais e informações devem formar juntos um pôster profissional completo.
-
-2. Visual central e design tipográfico
-
-Escolha objetos artísticos culturalmente significativos de acordo com o tema e represente-os por meio de fotografia com qualidade de museu ou pintura artística realista, destacando materiais, estrutura, luz, sombra e detalhes. Permita ampliações localizadas, cortes e elementos que ultrapassem os limites do quadro para criar forte tensão visual.
-
-Use tipografia experimental em escala monumental no título principal em chinês. É possível empregar uma fonte Song moderna de alto contraste, uma fonte geométrica sem serifa ou caligrafia autêntica com pincel, criando impacto visual por meio de composição vertical, cortes parciais, deslocamentos e sobreposições.
-
-Estabeleça relações espaciais convincentes entre a tipografia e os objetos artísticos: por exemplo, esculturas e caracteres gigantes ocultando-se mutuamente em primeiro e segundo plano, padrões de bronze correspondendo à estrutura dos caracteres, cerâmicas entrelaçadas com texto vertical ou pinceladas caligráficas fundindo-se à paisagem. Combine isso com um elegante título em inglês com serifa para criar uma rica hierarquia tipográfica bilíngue.
-
-3. Diagramação editorial de alta densidade
-
-Utilize um sistema rigoroso de grade assimétrica, combinando textos em chinês e inglês nas orientações horizontal e vertical, alinhamento preciso, divisórias finas, barras laterais estreitas e organização de informações em vários níveis.
-
-Na parte superior, posicione a instituição curatorial, o título em inglês e a categoria da exposição. No centro, use o gigantesco título em chinês e o objeto artístico como foco visual. Na parte inferior, inclua a data, a descrição temática, as notas sobre a obra e o texto curatorial em duas ou três colunas.
-
-O pôster deve ter a densidade informacional de uma exposição de arte madura, com conteúdo abundante e uma hierarquia de leitura clara. Todo texto secundário deve ter significado real; não use caracteres aleatórios nem informações de preenchimento sem sentido.
-
-4. Cores e materiais
-
-Adote uma paleta sofisticada, contida e culturalmente expressiva, como verde bronze com ouro envelhecido, preto-tinta com branco calcário, marrom terracota profundo com esmalte azul-claro e branco, ou branco quente de papel xuan com azul-pedra e verde-pedra.
-
-Destaque os poros da pedra natural, os padrões de fundição do bronze, as camadas de esmalte da cerâmica, as pinceladas autênticas e a textura delicada do papel. Preserve luz e sombra naturais, bordas de impressão nítidas e a sensação tátil de uma publicação de arte sofisticada. Evite CG barato, brilho excessivo e envelhecimento aleatório.
-
-5. Consistência da série e requisitos de saída
-
-Ao criar uma série, mantenha consistentes a tipografia chinesa experimental, a composição profissional bilíngue, a grade editorial, as informações completas da exposição e o nível de direção de arte, permitindo ao mesmo tempo que cada tema tenha composição, cores e ideias visuais próprias.
-
-Entregue um pôster vertical 9:16 completo e em alta resolução. Ele deve causar forte impacto visual em miniatura e revelar materiais ricos e diagramação precisa quando ampliado.
-
-Evite minimalismo excessivo, imagens comuns acompanhadas apenas por títulos, caracteres chineses incorretos, texto em inglês corrompido, ornamentos sem sentido, números de modelo e acúmulo desorganizado de informações. Garanta um acabamento profissional digno da identidade visual principal de uma exposição cultural e artística madura.
+Colorização consistente, paleta verde-escura e branca, detalhes nítidos, sombras cinematográficas, estilo de campanha de luxo, proporção 1:1. Faça algo assim, mas com textos diferentes.
 ```
 
 </details>
@@ -1791,7 +1883,7 @@ Evite minimalismo excessivo, imagens comuns acompanhadas apenas por títulos, ca
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXuqiNyaAAAjlKt.jpg" width="700" alt="Pôster Experimental de Exposição de Cultura Oriental">
+<img src="https://image.moge.ai/prompt_media/HYqwCYcawAA8fJw.jpg" width="700" alt="Colagem de Moda de Tênis de Luxo">
 </div>
 
 <br>
@@ -1800,47 +1892,53 @@ Evite minimalismo excessivo, imagens comuns acompanhadas apenas por títulos, ca
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2124480097961091211) | 2026-11-22 |
+| [Aniya](https://x.com/aniyaintel) | [X / Twitter](https://x.com/aniyaintel/status/2128707338840498346) | 2026-12-04 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124480097961091211)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128707338840498346)**
 
 </div>
 
 ---
 
-### No. 23: Pôster de Viagem Outonal em Três Tintas
+### No. 23: Retrato Editorial em Aquarela Japonesa
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster de viagem outonal em serigrafia de três tintas, com uma cena local autêntica, composição diagonal arejada, figuras discretas e tipografia urbana minimalista.
+Cria um retrato elegante pintado à mão, baseado em uma imagem de referência, com aquarelas pastel, traços delicados e a estética minimalista de uma revista japonesa.
 
 #### 🌟 Prompt
 
-Crie um pôster de viagem outonal arejado, em serigrafia de três tintas, de [Place] em [City]. Formato …
+Crie uma ilustração em aquarela delicada, elegante e pintada à mão, inspirada na imagem de referência …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie um pôster de viagem outonal arejado, em serigrafia de três tintas, de [Place] em [City]. Formato vertical 4:5 sobre papel branco puro.
+Crie uma ilustração em aquarela delicada, elegante e pintada à mão, inspirada na imagem de referência fornecida.
 
-Escolha automaticamente uma cena autêntica que melhor expresse o caráter outonal do destino: uma avenida arborizada, um caminho de jardim, um calçadão à beira do rio, o acesso a um templo ou um canto tranquilo de bairro. Preserve a vegetação, a arquitetura e as relações espaciais características do local. Evite uma paisagem de outono genérica.
+Use a imagem de referência como principal guia visual para a aparência, os traços faciais, o penteado, as roupas, os acessórios, as cores e a estética geral da pessoa retratada. Recrie-a naturalmente em uma nova e bela obra em aquarela, em vez de simplesmente aplicar um filtro de aquarela à fotografia original. Preserve a identidade reconhecível e as características marcantes da pessoa enquanto interpreta a cena por meio de um estilo de ilustração artística.
 
-Escolha um ponto de vista oblíquo e elevado, adequado ao ambiente. Faça com que um caminho, a margem da água ou um padrão de pavimentação conduza o olhar diagonalmente pela composição. Mantenha o horizonte e o céu reduzidos ao mínimo.
+Use uma estética editorial minimalista de aquarela inspirada no Japão, combinando aguadas translúcidas, contornos delicados desenhados à mão com tinta, detalhes sutis a lápis, suaves dispersões de pigmento, variações naturais de cor, pinceladas em camadas e granulação autêntica de aquarela.
 
-Transforme uma característica local marcante no ponto focal. Inclua algumas pequenas figuras contemporâneas aproveitando a estação em poses naturais. Recorte um galho de outono próximo atravessando um dos cantos, equilibrando a folhagem marcante com uma generosa área de respiro.
+Use uma paleta pastel suave com marfim quente, rosa antigo, lavanda suave, verde-sálvia, azul-pó, bege quente, marrom terroso e carvão suave. Preserve a harmonia geral de cores da imagem de referência, dando à obra uma aparência delicada de aquarela naturalmente desbotada.
 
-Escolha três tintas opacas inspiradas no destino, com forte separação tonal, adaptando as cores do outono à vegetação local. Use massas de estêncil nítidas, sobreimpressões seletivas, uma granulação sutil de tela serigráfica e marcas de folhas esparsas e ritmadas. Preserve áreas de branco não impresso para realces luminosos e espaços abertos.
+Posicione a pessoa sobre um fundo de papel artesanal para aquarela em tom branco quente, com fibras de algodão visíveis, granulação natural sutil e bastante espaço negativo limpo. Adicione, quando apropriado, alguns respingos discretos de aquarela, pequenas marcas de pigmento, folhas delicadas, pétalas ou detalhes decorativos abstratos.
 
-Posicione “[City]” no canto superior esquerdo em uma fonte sem serifa estilo SUIT, pequena e em caixa alta, com peso Regular ou Medium, espaçamento discreto entre letras e espaço livre ao redor.
+Represente a pele com tons naturais e quentes de aquarela e um rubor sutil. Ilustre as roupas com pinceladas suaves, dobras delicadas e texturas de tecido. Dê a toda a composição uma aparência artesanal autêntica, com contornos finos e levemente imperfeitos em tinta e bordas orgânicas de aquarela.
 
-Não inclua nenhum outro texto, logotipo, borda, assinatura ou marca-d'água. Não use maquetes nem dioramas.
+Use iluminação natural suave, sombras translúcidas sutis e transições tonais delicadas. Mantenha a obra geral leve, sofisticada, discreta e atemporal.
+
+O resultado final deve se parecer com uma ilustração profissionalmente pintada à mão para uma refinada revista japonesa de arte e estilo de vida, com belas texturas de aquarela, elegantes cores pastel, detalhes delicados e uma apresentação artística limpa.
+
+Arte em alta resolução, orientação vertical e proporção 3:4. Sem texto, legendas, logotipos, assinaturas, marcas-d’água, bordas ou molduras.
+
+Evite fotorrealismo, renderização 3D, estilo anime, proporções caricaturais, contornos grossos de quadrinhos, gráficos vetoriais, aerografia digital, superfícies brilhantes, saturação excessiva e texturas com aparência artificial.
 ```
 
 </details>
@@ -1848,7 +1946,7 @@ Não inclua nenhum outro texto, logotipo, borda, assinatura ou marca-d'água. N�
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYMKq2dacAAUJNJ.jpg" width="700" alt="Pôster de Viagem Outonal em Três Tintas">
+<img src="https://image.moge.ai/prompt_media/HYyPhJKbcAA9zY5.jpg" width="700" alt="Retrato Editorial em Aquarela Japonesa">
 </div>
 
 <br>
@@ -1857,87 +1955,41 @@ Não inclua nenhum outro texto, logotipo, borda, assinatura ou marca-d'água. N�
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Simply Ray](https://x.com/kingofdairyque) | [X / Twitter](https://x.com/kingofdairyque/status/2126555220906062282) | 2026-11-28 |
+| [Meem](https://x.com/mehvishs25) | [X / Twitter](https://x.com/mehvishs25/status/2129234535674191932) | 2026-12-05 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126555220906062282)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2129234535674191932)**
 
 </div>
 
 ---
 
-### No. 24: Capa de Revista de Moda Coreana Premium
+### No. 24: Retrato com Sombra de Janela na Hora Dourada
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma capa fotorealista de revista de moda coreana com uma modelo feminina, cenário sazonal cinematográfico, styling sofisticado e tipografia editorial de luxo.
+Cria um retrato feminino acolhedor e realista contra uma parede bege, com luz dourada atravessando a janela, sombras suaves de cortina e uma paleta em marfim, mel e bege.
 
 #### 🌟 Prompt
 
-CAPA PREMIUM DE REVISTA DE MODA COREANA | FOTOGRAFIA EDITORIAL CINEMATOGRÁFICA Crie uma capa deslumbrante e …
+Estilo: Sombra de janela na hora dourada Enquadramento: Plano médio, lente de 85 mm, sol baixo e quente, …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-CAPA PREMIUM DE REVISTA DE MODA COREANA | FOTOGRAFIA EDITORIAL CINEMATOGRÁFICA
-
-Crie uma capa deslumbrante e ultrarrealista de uma revista de moda de luxo, inspirada nos editoriais contemporâneos de moda coreana. O design deve combinar fotografia de moda profissional, tipografia elegante de revista, belos ambientes sazonais e direção de arte editorial sofisticada.
-
-1. MODELO PRINCIPAL E STYLING DE MODA
-
-Apresente como tema principal uma jovem modelo adulta, bonita e fotogênica. Dê a ela uma pose naturalmente confiante, uma expressão facial marcante, porém espontânea, textura de pele realista e cabelo produzido profissionalmente.
-
-Vista-a com um look elegante e cuidadosamente coordenado que reflita a estação escolhida e o conceito editorial. Preste muita atenção às texturas dos tecidos, à estrutura das peças, aos acessórios, às cores e aos detalhes de styling.
-
-A modelo deve atrair a atenção, mantendo ao mesmo tempo uma presença editorial natural e descontraída.
-
-2. AMBIENTE E CONCEITO SAZONAL
-
-Posicione a modelo em um ambiente real visualmente cativante que complemente a narrativa de moda.
-
-Escolha um cenário apropriado, como um romântico jardim de inverno repleto de rosas vermelho-escuras, uma charmosa feira de frutas de verão com produtos coloridos ou o terraço iluminado de uma escola sob um belo céu azul.
-
-Construa o ambiente com detalhes arquitetônicos realistas, vegetação natural, profundidade atmosférica e elementos de fundo cuidadosamente controlados. O cenário deve parecer uma campanha de moda fotografada profissionalmente, e não um fundo construído digitalmente.
-
-3. CABEÇALHO DA REVISTA E TIPOGRAFIA
-
-Coloque um título grande e superdimensionado de revista de luxo na parte superior da capa. Use uma tipografia serifada elegante e de alto contraste, com proporções refinadas, espaçamento sofisticado e aparência editorial premium.
-
-Permita que a modelo se sobreponha naturalmente a partes do título da revista, criando profundidade e a aparência autêntica de uma publicação de moda projetada profissionalmente.
-
-Use cores tipográficas complementares, como vermelho carmesim, branco marfim, bordô ou tons neutros elegantes.
-
-4. MANCHETES EDITORIAIS E DETALHES DA CAPA
-
-Adicione ao redor da modelo uma seleção de manchetes de revista organizadas com elegância.
-
-Inclua uma manchete sazonal de destaque, descrições editoriais menores de apoio e uma indicação discreta da edição, como EDIÇÃO DE VERÃO, EDIÇÃO DE INVERNO ou EDIÇÃO ESCOLAR.
-
-Combine manchetes serifadas sofisticadas com tipografia sem serifa limpa em letras maiúsculas. Mantenha o texto equilibrado e legível, sem desviar a atenção do tema principal.
-
-Todo o texto deve estar escrito corretamente, alinhado de forma profissional e integrado naturalmente à composição.
-
-5. ILUMINAÇÃO E QUALIDADE FOTOGRÁFICA
-
-Use fotografia editorial de moda profissional com iluminação cinematográfica natural, sombras realistas, realces belamente controlados e uma sutil gradação de cores inspirada em filme.
-
-Capture detalhes finos no cabelo, na pele, nas roupas, nos acessórios e no ambiente ao redor da modelo. Mantenha proporções realistas, traços faciais naturais e profundidade fotográfica autêntica.
-
-A imagem final deve ter a qualidade visual de uma revista internacional de moda de alto padrão fotografada por um fotógrafo editorial profissional.
-
-6. DIREÇÃO DE ARTE FINAL
-
-Crie uma capa de revista visualmente impactante, porém sofisticada, com uma hierarquia editorial forte. Equilibre o cabeçalho superdimensionado, a modelo, o ambiente sazonal e as manchetes de apoio para obter uma estética de revista refinada e colecionável.
-
-Estilo visual: editoriais contemporâneos de moda coreana, capas de revistas de luxo, fotografia sazonal cinematográfica, tipografia sofisticada e campanhas de moda fotorrealistas.
-
-Saída: composição vertical 9:16, fotografia em sangria total, acabamento editorial premium, detalhes ultrarrealistas, sem marca-d'água, sem bordas e sem elementos de interface de redes sociais.
+Estilo: Sombra de janela na hora dourada
+Enquadramento: Plano médio, lente de 85 mm, sol baixo e quente, longas e suaves sombras de cortina na parede
+Cabelo/roupa: Mulher jovem de cerca de 25 anos, cabelo loiro em um penteado meio preso e solto, com mechas ao vento; vestido midi de malha marfim, sem mangas e com decote canoa, sob uma camisa oversized aberta de linho creme caindo dos ombros; um pequeno pingente dourado
+Pose/expressão facial: Reclinada contra uma parede, com os ombros relaxados e o cabelo erguido pela brisa (pose 5). Olhar suave e distante, lábios levemente entreabertos
+Cenário/luz: Parede bege com faixas de luz solar dourada e uma sombra nítida de sua silhueta
+Paleta/formato: Marfim, dourado-mel e bege quente. Vertical 3:4.
+Negativo: sem texto, sem marca-d’água, sem assinatura, sem dedos extras, sem aparência de desenho animado.
 ```
 
 </details>
@@ -1945,7 +1997,7 @@ Saída: composição vertical 9:16, fotografia em sangria total, acabamento edit
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYBzMiqa4AAM0yx.jpg" width="700" alt="Capa de Revista de Moda Coreana Premium">
+<img src="https://image.moge.ai/prompt_media/HYHwe_3agAAWdq4.jpg" width="700" alt="Retrato com Sombra de Janela na Hora Dourada">
 </div>
 
 <br>
@@ -1954,41 +2006,35 @@ Saída: composição vertical 9:16, fotografia em sangria total, acabamento edit
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2125825694693564441) | 2026-11-26 |
+| [Antrospike](https://x.com/antrospike) | [X / Twitter](https://x.com/antrospike/status/2126247159922405496) | 2026-11-27 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125825694693564441)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126247159922405496)**
 
 </div>
 
 ---
 
-### No. 25: Pôster 3D de moda streetwear com efeito pop-out
+### No. 25: Campanha Surreal de Universo de Marca
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma campanha de moda Y2K fotorrealista com uma modelo de cabelo violeta saindo de uma moldura de revista, perspectiva 3D dramática e tipografia publicitária marcante.
+Transforma um produto ou uma marca em uma campanha publicitária conceitual e fotorrealista, construída em torno de um único fenômeno surreal, com integração elegante do produto, logotipo autêntico e slogan provocativo.
 
 #### 🌟 Prompt
 
-Crie um pôster de moda 3D hiper-realista com efeito pop-out, apresentando a mesma personagem feminina jovem …
+Transforme a ENTRADA: [PRODUTO/MARCA] em uma obra-prima icônica de publicidade conceitual. Decodifique sua …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie um pôster de moda 3D hiper-realista com efeito pop-out, apresentando a mesma personagem feminina jovem adulta da imagem de referência. Preserve seu característico corte bob violeta-púrpura intenso na altura do queixo, com franja reta e suave, pele clara de porcelana, sardas naturais sobre o nariz e as bochechas, olhos amendoados cor de avelã ou castanho-claro, traços faciais delicados, lábios brilhantes e corpo esguio.
-
-Mostre-a rompendo a moldura de um pôster de revista em uma pose dinâmica de corpo inteiro vista de um ângulo baixo. Um braço se estende em direção à câmera com a mão aberta, enquanto uma perna é levantada de forma proeminente em direção ao observador, criando um impressionante efeito de perspectiva 3D. Ela usa um top cropped branco, uma camisa branca oversized caindo folgadamente dos ombros, calça esportiva verde-azulada de cintura alta com faixas laterais brancas largas, tênis plataforma brancos robustos, óculos retrô estreitos com armação branca e pequenas argolas.
-
-O fundo apresenta um design de pôster texturizado em verde-oliva vivo, com bordas de papel rasgado e tipografia ousada exibindo "STEP OUT" em grandes letras brancas e verdes. Adicione um balão de fala manuscrito dizendo "not your basic track pants." com uma seta, uma etiqueta de marca presa por clipe com o texto "WEARDUDS" e o slogan "made to stand out.", acompanhado de um código de barras e do texto "comfort | style | you".
-
-Use iluminação de estúdio intensa e vibrante, alto contraste, sombras realistas, perspectiva dramática, texturas detalhadas das roupas, renderização natural da pele, profundidade cinematográfica, estética publicitária premium de streetwear esportivo Y2K, fotorrealismo, nível de detalhe ultraelevado em 8K e qualidade de campanha de moda profissional.
+Transforme a ENTRADA: [PRODUTO/MARCA] em uma obra-prima icônica de publicidade conceitual. Decodifique sua identidade, seus valores e sua estética característica e, em seguida, expresse sua essência por meio de um fenômeno físico surreal e inesperado. Crie uma única cena impossível, porém verossímil, com simplicidade visual monumental, integração precisa do produto, contraste dramático de escala e realismo extraordinário dos materiais. Apresente o logotipo oficial autêntico da marca, reproduzido com precisão e elegantemente integrado à composição. Use direção de arte refinada, iluminação escultural, superfícies táteis, tratamento de cor sofisticado e espaço negativo intencional. Adicione um slogan curto e provocativo que pareça natural à marca. Cada detalhe deve servir a uma única ideia visual poderosa. Sem modelos prontos, sem layouts genéricos, sem poluição visual, sem textos extras e sem marca-d’água. Qualidade premium de campanha global, fotorrealista, 8K. Proporção 1:1.
 ```
 
 </details>
@@ -1996,7 +2042,7 @@ Use iluminação de estúdio intensa e vibrante, alto contraste, sombras realist
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXDmfeuaEAAxVge.jpg" width="700" alt="Pôster 3D de moda streetwear com efeito pop-out">
+<img src="https://image.moge.ai/prompt_media/HYTcCcnW4AAWzk7.jpg" width="700" alt="Campanha Surreal de Universo de Marca">
 </div>
 
 <br>
@@ -2005,45 +2051,51 @@ Use iluminação de estúdio intensa e vibrante, alto contraste, sombras realist
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Wareen AI 💟](https://x.com/Wareenaa) | [X / Twitter](https://x.com/Wareenaa/status/2121448867476676692) | 2026-11-14 |
+| [AZIZ \| AI 🇸🇦](https://x.com/aziz4ai) | [X / Twitter](https://x.com/aziz4ai/status/2127066869102219498) | 2026-11-29 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2121448867476676692)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127066869102219498)**
 
 </div>
 
 ---
 
-### No. 26: Díptico Fotográfico com Ilustrações Japonesas Retrô
+### No. 26: Retrato Cinematográfico com Glitch
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Transforma uma fotografia em um pôster díptico editorial, combinando a imagem original com uma grade de nove ilustrações japonesas vintage desenhadas à mão.
+Transforma uma imagem enviada em um pôster vertical de retrato cinematográfico escuro, com silhueta lateral, rasgos digitais azul-gelo e tipografia editorial elegante.
 
 #### 🌟 Prompt
 
-Transforme a fotografia enviada em um pôster artístico díptico vertical na proporção 3:4, composto por duas …
+Use estritamente a imagem enviada como referência. Preserve a identidade, proporções faciais, penteado e cor …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Transforme a fotografia enviada em um pôster artístico díptico vertical na proporção 3:4, composto por duas seções empilhadas.
+Use estritamente a imagem enviada como referência. Preserve a identidade, proporções faciais, penteado e cor do cabelo, roupas, acessórios característicos e personalidade geral do sujeito; não o substitua por outro personagem.
 
-Metade superior: Preserve a aparência fotográfica autêntica, a composição, as cores, a iluminação e a atmosfera natural da fotografia original.
+Reinterprete a imagem como um pôster artístico sofisticado de silhueta cinematográfica escura, com desfoque direcional, glitch minimalista, iluminação chiaroscuro, estética de capa de álbum experimental e tipografia editorial elegante.
 
-Metade inferior: Use um fundo de papel branco-quente com uma grade 3×3 de ilustrações vintage desenhadas à mão e inspiradas no Japão. Extraia da fotografia os principais temas, objetos, texturas naturais e elementos visuais marcantes, transformando-os em nove ilustrações em miniatura únicas e divertidas.
+【COMPOSIÇÃO】 Formato vertical 3:4. Para uma pessoa, use meio corpo em perfil de quase 90°, olhando para a esquerda. Conecte naturalmente cabeça, pescoço e ombros. Posicione-a um pouco à esquerda do centro, ocupando cerca de 65% do espaço visual, com área negativa à direita para tipografia inglesa. Se não for uma pessoa, preserve sua silhueta mais reconhecível e aplique a mesma composição assimétrica.
 
-Use contornos livres em tinta preta, uma paleta limitada de cores chapadas, formas de cor orgânicas e uma textura sutil de papel para criar uma estética artesanal autêntica.
+【LUZ】 Iluminação cinematográfica extremamente low-key; quase todo o sujeito permanece em sombras de carvão escuro, com traços e detalhes internos apenas sugeridos. Adicione contraluz prata-branca suave e intensa atrás, à esquerda, delineando com precisão contorno, ponte nasal, lábios, mandíbula, bordas e fios de cabelo. Fundo em gradiente suave, do cinza-prata claro no canto inferior esquerdo ao cinza-ardósia escuro no superior direito, com névoa espacial e perspectiva atmosférica. Não aplique preenchimento frontal perceptível; deixe o rosto fortemente subexposto, conservando apenas olhos, estrutura facial e materiais discretamente visíveis. Concentre a luz de recorte na borda esquerda; não ilumine amplamente rosto, peito, ombros ou roupas. Crie forte contraste entre os sinais digitais azul-brancos e o sujeito escuro.
 
-Mantenha um amplo espaço negativo artístico ao redor da grade central de nove painéis. Incorpore tipografia inglesa fina, microtextos, linhas delicadas e símbolos geométricos nas laterais esquerda e direita.
+【RASTRO E RASGO DIGITAL】 Use deslocamento direcional de pixels, rasgo horizontal de sinal, corrupção de quadros, datamosh e manchas anisotrópicas. Mantenha o perfil esquerdo nítido e inteiro; aplique rasgos horizontais evidentes no cabelo, ombro e corpo à direita. Divida áreas em muitas fatias horizontais de pixels de larguras variadas, deslocadas em degraus para a direita, esticadas, copiadas, quebradas e sobrepostas. Combine bordas digitais cortantes com dissipação horizontal suave; não produza apenas desfoque de movimento, cabelo ao vento ou rastros de névoa. Da esquerda para a direita, faça a progressão: contorno nítido, ruptura do sinal, alongamento de pixels, eco digital e dissipação gradual.
 
-A composição geral deve refletir um design editorial suíço limpo e sofisticado combinado com a nostalgia da ilustração japonesa retrô, equilibrando uma narrativa visual divertida com uma estética gráfica minimalista.
+【GLITCH DE ALTA VISIBILIDADE】 O glitch é um elemento central, claro e marcante, não uma decoração de fundo. Insira de 4 a 7 grupos de falhas horizontais nos olhos, bochechas, perto dos lábios, mandíbula, pescoço, ombros e partes do corpo. Torne bochecha e pescoço os pontos mais fortes, com linhas finas brilhantes em azul-gelo, ciano e prata-branco, sobrepostas em paralelo, interrompidas, deslocadas em degraus e com pixels ausentes. Cada grupo deve conter barras de comprimentos variados, pequenos fragmentos retangulares, bordas quebradas e deslocamento RGB localizado. Algumas fatias devem atravessar o interior do sujeito, sugerindo decomposição, interferência e recodificação digital. Os centros das linhas são brilhantes e as extremidades desaparecem rapidamente; acrescente pouquíssimos fragmentos laranja-escuros para contraste quente-frio. Use intensidade média-alta, concentrada e organizada. Não substitua o glitch por simples desfoque horizontal; evite glitch fraco, aberração cromática arco-íris extensa, ruído total, faixas grossas de neon e interfaces tecnológicas complexas.
+
+【TIPOGRAFIA INGLESA】 Crie automaticamente um título e subtítulo originais em inglês, poéticos, cinematográficos e com caráter de álbum independente, adequados à identidade, aparência, emoção e tema do sujeito. O título não é fixo: use duas palavras evocativas em MAIÚSCULAS, uma por linha, com larguras visuais equilibradas. Use serifas modernas de alto contraste no estilo Didot/Bodoni, formas Didone elegantes, finas e alongadas, com aparência editorial de moda. Peso regular a leve, espaçamento moderado e entrelinha compacta; sem negrito, itálico, manuscrito, sans-serif ou fonte tecnológica. Abaixo, adicione um subtítulo original de 2 a 4 palavras em MAIÚSCULAS, menor, em serifa fina coordenada e com espaçamento ampliado. Coloque o bloco no centro-direita, entre 45% e 60% da altura, equilibrado com perfil, pescoço e ombros. Use marfim dessaturado ou branco prata suave, com leve suavização óptica e textura fílmica. O texto deve permanecer correto, completo, legível e livre dos rastros; sem contorno, sombra, neon, moldura ou ornamentos.
+
+【COR E TEXTURA】 Paleta fria quase monocromática de carvão, ardósia, cinza-neblina e prata-branco; azul-gelo apenas como acento de sinal. Preserve gradações ricas nas sombras, grão cinematográfico fino, brilho óptico discreto e materiais naturais. Atmosfera silenciosa, misteriosa, distante, contida e etérea, como capa sofisticada de música eletrônica experimental, pôster conceitual de cinema independente e arte visual de moda vanguardista.
+
+【RESTRIÇÕES】 Não altere a identidade; não invente orelhas de animal ou acessórios; sem filtro azul global, sombras pretas sem detalhe, forte arco-íris, mosaicos extensos, imagem inteira desfocada, corpos ou rostos duplicados ou fundo confuso. Não use título fixo, inglês sem sentido, erros ortográficos, caracteres corrompidos, texto repetido, texto extra, chinês, marcas-d'água, logotipos ou símbolos irrelevantes.
 ```
 
 </details>
@@ -2051,7 +2103,7 @@ A composição geral deve refletir um design editorial suíço limpo e sofistica
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYId88QWEAA3kE-.jpg" width="700" alt="Díptico Fotográfico com Ilustrações Japonesas Retrô">
+<img src="https://image.moge.ai/prompt_media/HYoFbhNakAAMdUk.jpg" width="700" alt="Retrato Cinematográfico com Glitch">
 </div>
 
 <br>
@@ -2060,13 +2112,13 @@ A composição geral deve refletir um design editorial suíço limpo e sofistica
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2126295921642397833) | 2026-11-27 |
+| [李岳](https://x.com/liyue_ai) | [X / Twitter](https://x.com/liyue_ai/status/2128648227042009415) | 2026-12-04 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126295921642397833)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128648227042009415)**
 
 </div>
 
@@ -2184,48 +2236,65 @@ O resultado final deve parecer uma prancha profissional de exploração de logos
 
 ---
 
-### No. 28: Pôster editorial de criador urbano
+### No. 28: Série de pôsteres sobre artesanato japonês
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster vertical premium para redes sociais, combinando fotografia urbana espontânea, tipografia serifada de grande escala, anotações manuscritas em rosa e pequenos elementos de interface.
+Cria quatro pôsteres verticais e coesos para uma exposição museológica japonesa sobre vidro, bambu, laca e índigo, combinando fotografia artesanal realista com tipografia editorial bilíngue expressiva.
 
 #### 🌟 Prompt
 
-Crie um pôster-colagem editorial premium para criador no formato 9:16. Tema: [Tema] Título principal: [Título …
+Crie uma série coesa de quatro pôsteres para uma exposição de arte japonesa. Série: 造物の美 / THE ART OF MAKING …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie um pôster-colagem editorial premium para criador no formato 9:16.
+Crie uma série coesa de quatro pôsteres para uma exposição de arte japonesa.
 
-Tema: [Tema]
-Título principal: [Título principal]
-Texto manuscrito: [Frase curta]
-Pessoa e cena: [Pessoa, roupa, ação, local]
-Rótulos de apoio: [3–6 palavras-chave ou dicas úteis]
-Marca: [Nome do criador]
+Série: 造物の美 / THE ART OF MAKING
+Temas: vidro, bambu, laca e índigo
+Idiomas: japonês e inglês
+Proporção: vertical 9:16
 
-Combine fotografia de rua autêntica e espontânea com tipografia Didone Serif superdimensionada e de alto contraste, escrita manual expressiva em rosa e rótulos de interface limpos em Sans Serif.
+Estilo visual
 
-Use texturas urbanas naturais, concreto, asfalto, luz diurna suave, pele realista, poses casuais e imperfeições fotográficas verossímeis.
+Combine o design sofisticado de exposições museológicas japonesas, o artesanato tradicional, a tipografia editorial contemporânea e uma estética de impressão refinada.
 
-Faça o título principal enorme e visualmente dominante. Integre as letras com pessoas e objetos por meio de máscaras realistas entre primeiro plano e fundo.
+Use tipografia japonesa Mincho em tamanho extragrande, fontes serifadas inglesas elegantes, composições assimétricas, contrastes dramáticos de escala, recortes ousados, composição tipográfica vertical e horizontal e uma densidade de informações rica, porém equilibrada.
 
-Mantenha uma base em cinza-carvão, preto e branco quente, com detalhes em rosa-chiclete (#F184B7) e um pequeno destaque de interface em azul-celeste.
+Deixe que a forma, a textura e as propriedades materiais de cada obra determinem sua composição. A tipografia e as imagens devem formar uma estrutura visual integrada.
 
-Adicione um cabeçalho de criador em miniatura, legendas em adesivos arredondados, microrrótulos relevantes, setas manuscritas, sublinhados e rabiscos sutis.
+Quatro conceitos de pôster
 
-Mantenha detalhes editoriais ricos, assimetria divertida, hierarquia forte e uma identidade visual coesa.
+1. 硝子の境 | BETWEEN LIGHT AND FORM
+Vidro azul escultural e uma tigela de vidro âmbar, com transparência e refração realistas, campos cromáticos circulares abstratos e tipografia azul-escura distribuída pela composição.
 
-Cada elemento deve parecer projetado de forma intencional, e não decorado aleatoriamente.
+2. 竹の間 | THE SPACE BETWEEN
+Uma escultura contínua de bambu retorcido, com estruturas trançadas complexas, fibras douradas naturais, espaços negativos abertos e tipografia extragrande em verde-musgo.
 
-Evite fotografia de estúdio, pele com aparência plástica, modelos genéricos, brilhos excessivos, textos sem sentido e tipografia plana.
+3. 漆の光 | THE LUSTRE OF LACQUER
+Uma bandeja extragrande de laca vermelhão com motivos dourados de folhas de bordo e uma tigela de laca preta com detalhados ramos de pinheiro dourados e incrustações de madrepérola. Faça com que suas silhuetas curvas emoldurem caracteres japoneses monumentais.
 
-Produza um único pôster editorial refinado, altamente detalhado e pronto para publicação.
+4. 染めの形 | PATTERNS IN BLUE
+Algodão tingido com índigo em movimento, apresentando crisântemos marfim, motivos botânicos e padrões tradicionais de ondas. Combine dobras esculturais do tecido, caracteres japoneses extragrandes e tipografia marfim em negativo.
+
+Design e qualidade
+
+Mantenha tipografia consistente, papel marfim quente, textura de impressão sutil, fotografia das obras com qualidade de museu, artesanato autêntico e layouts editoriais bilíngues sofisticados.
+
+Inclua títulos japoneses corretos, descrições curatoriais relevantes, palavras-chave relacionadas ao artesanato e a assinatura compartilhada da série:
+
+造物の美
+THE ART OF MAKING
+
+Cada pôster deve ter uma composição distinta, orientada por seu conteúdo, mantendo forte coerência visual em toda a série.
+
+Evite modelos genéricos, grades rígidas, minimalismo excessivo, textos sem sentido, caracteres japoneses incorretos, envelhecimento artificial, efeitos CGI excessivos, informações fictícias sobre a exposição e marcas-d’água.
+
+Gere quatro pôsteres 9:16 separados, independentes e em alta resolução. Não crie colagens, layouts combinados ou mockups.
 ```
 
 </details>
@@ -2233,7 +2302,7 @@ Produza um único pôster editorial refinado, altamente detalhado e pronto para 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXaxGXGbYAEojNQ.jpg" width="700" alt="Pôster editorial de criador urbano">
+<img src="https://image.moge.ai/prompt_media/HYi78m4bsAA6xV-.jpg" width="700" alt="Série de pôsteres sobre artesanato japonês">
 </div>
 
 <br>
@@ -2242,47 +2311,45 @@ Produza um único pôster editorial refinado, altamente detalhado e pronto para 
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2123079028353732875) | 2026-11-18 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2128161803658313832) | 2026-12-02 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2123079028353732875)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128161803658313832)**
 
 </div>
 
 ---
 
-### No. 29: Dualidade Silenciosa em Díptico Vintage
+### No. 29: A Sombra Revela a Verdade
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Cria um díptico de moda editorial europeia dos anos 1950, mostrando a mesma mulher mediterrânea em duas poses, aparências e estados emocionais distintos.
+Cria um pôster risográfico caloroso e bem-humorado em três tintas, no qual uma pessoa já vestida envia uma pequena mentira por mensagem enquanto sua enorme sombra azul revela o que ela realmente está fazendo.
 
 #### 🌟 Prompt
 
-Crie uma sofisticada ilustração de moda vintage modernista de meados do século em formato de DÍPTICO COM DOIS …
+UM pôster finalizado de ilustração em risografia no formato [9:16 ou 16:9], retratando o cotidiano de maneira …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie uma sofisticada ilustração de moda vintage modernista de meados do século em formato de DÍPTICO COM DOIS PAINÉIS. A tela geral deve ter proporção vertical de 3:4, dividida em dois painéis verticais iguais, lado a lado, com uma separação limpa e sutil entre eles.
+UM pôster finalizado de ilustração em risografia no formato [9:16 ou 16:9], retratando o cotidiano de maneira calorosa e divertida.
 
-PAINEL ESQUERDO: Uma bela mulher mediterrânea com cabelos cacheados castanho-escuros presos em um penteado solto e elegante. Seu rosto aparece em um gracioso perfil lateral de três quartos, com os olhos suavemente fechados e o queixo ligeiramente erguido. Ela transmite um estado de espírito tranquilo, sonhador e introspectivo. Lábios em tom vinho profundo, sombra terracota sutil, delicados brincos dourados marcantes e um vestido verde-oliva de gola alta. Uma das mãos toca suavemente seu pescoço.
+Impressão: estritamente três tintas sobre papel creme #F3EADB: azul-cobalto #2740D9, vermelho-tomate #EF4A2B e quase preto #1E1E1E apenas para detalhes minúsculos. Leve desalinhamento de registro, granulação de tinta, retícula grosseira e tinta fosca sobre papel fibroso. Sem degradês, sem 3D, sem fotografia.
 
-PAINEL DIREITO: A mesma mulher com aparência visual e pose completamente diferentes. Seus cabelos cacheados escuros agora estão penteados de forma solta para um dos lados, com alguns cachos emoldurando o rosto. Mostre-a de um ângulo frontal ligeiramente mais baixo, olhando para o lado com uma expressão confiante, misteriosa e pensativa. Uma sobrancelha levemente levantada, lábios relaxados, brincos dourados geométricos e grandes, diferentes dos anteriores, e uma roupa vermelho-terracota. Uma das mãos repousa elegantemente perto de sua bochecha.
+Personagem: um adulto comum e pequeno, com corpo arredondado e blocado, membros macios e grossos, cabeça pequena, expressão impassível com olhos minúsculos em forma de pontos, pele em retícula vermelho-clara e totalmente vestido para sair em vermelho-tomate. [CABELO OU CHAPÉU]. A pessoa permanece imóvel e digita calmamente no celular na posição [INFERIOR ESQUERDA / CENTRO / DIREITA], ocupando aproximadamente um quinto da altura da tela.
 
-Os dois painéis devem parecer dois momentos diferentes do mesmo ensaio editorial de moda vintage. Use ângulos faciais, posições das mãos, expressões e estados emocionais distintos. Mantenha a identidade facial consistente nos dois painéis.
+A sombra: começa nos sapatos da pessoa e sobe pela parede atrás dela como UMA gigantesca silhueta plana e sólida em azul-cobalto, preenchendo os três quartos superiores do pôster e ultrapassando uma das bordas. Ela NÃO imita a pessoa: mostra a mesma pessoa [ONDE ELA REALMENTE ESTÁ: AINDA DORMINDO NA CAMA, CANTANDO NO CHUVEIRO, COMENDO MIOJO NO SOFÁ]. Apenas a sombra revela a verdade.
 
-Fundo: o painel ESQUERDO usa formas geométricas em verde-oliva suave, bege quente e terracota. O painel DIREITO usa formas geométricas em rosa empoeirado, laranja queimado, bordô profundo e creme.
+Papel creme aberto, sem cômodo, sem móveis, apenas uma linha fina de chão pontilhada.
 
-Ilustração editorial europeia autêntica dos anos 1950, estética mediterrânea, arte vetorial plana, blocos de cor sofisticados, sombreamento mínimo, formas limpas e elegantes, granulação sutil de papel vintage, textura de serigrafia e design atemporal de pôster artístico. Belas proporções faciais, detalhes femininos refinados e composição visualmente rica, porém organizada.
-
-IMPORTANTE: Exatamente dois painéis distintos, ambos totalmente visíveis, do mesmo tamanho e lado a lado. Sem painéis adicionais, sem mosaicos de colagem, sem tipografia, sem texto e sem bordas ao redor da tela geral.
+Texto: exatamente uma pequena etiqueta em negrito, preta, sem serifa e em letras maiúsculas em um canto, com "[A MENTIRA QUE VOCÊ ENVIOU]" e "[UM HORÁRIO]" em duas linhas. Nenhum outro texto, nenhum logotipo, nenhuma borda.
 ```
 
 </details>
@@ -2290,7 +2357,7 @@ IMPORTANTE: Exatamente dois painéis distintos, ambos totalmente visíveis, do m
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYL6Qs1bUAAJLqL.jpg" width="700" alt="Dualidade Silenciosa em Díptico Vintage">
+<img src="https://image.moge.ai/prompt_media/HYsvIlgXsAAurND.jpg" width="700" alt="A Sombra Revela a Verdade">
 </div>
 
 <br>
@@ -2299,41 +2366,47 @@ IMPORTANTE: Exatamente dois painéis distintos, ambos totalmente visíveis, do m
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Anika](https://x.com/Just_Anika_Here) | [X / Twitter](https://x.com/Just_Anika_Here/status/2126537183825916398) | 2026-11-28 |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2128847374390894713) | 2026-12-04 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126537183825916398)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128847374390894713)**
 
 </div>
 
 ---
 
-### No. 30: Retrato com Flash de Supermodelo dos Anos 90
+### No. 30: Retrato de Beleza Minimalista e Melancólico
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria um retrato editorial de moda de uma jovem caminhando em direção à câmera, com styling de supermodelo dos anos 90, flash direto intenso e estética granulada de filme 35 mm.
+Cria um retrato editorial intimista de uma jovem loira, com luz lateral natural, sombras profundas e uma atmosfera cinematográfica minimalista.
 
 #### 🌟 Prompt
 
-Estilo: Supermodelo dos anos 90 Enquadramento: Plano médio, 85 mm, aparência de filme 35 mm, flash intenso, …
+Estilo: Editorial minimalista e melancólico, retrato de beleza cinematográfico Enquadramento: Retrato em …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Estilo: Supermodelo dos anos 90
-Enquadramento: Plano médio, 85 mm, aparência de filme 35 mm, flash intenso, granulação
-Cabelo/roupa: Jovem na faixa dos 25 anos, cabelo loiro volumoso, brilhante e escovado, minivestido de alfaiataria azul-claro com decote em V sob um blazer branco oversized, contorno labial marrom e scarpins brancos
-Pose/expressão facial: Caminhando em direção à câmera com o quadril projetado para o lado e uma das mãos passando pelo cabelo. Olhar ardente e lábios levemente projetados
-Cenário/iluminação: Fundo infinito liso em cinza-claro, flash direto com sombras bem definidas
-Paleta/enquadramento: Azul-claro, branco e tons de pele quentes. Vertical 3:4.
-Negativo: sem texto, sem marca-d’água, sem assinatura, sem dedos extras, sem aparência de desenho animado.
+Estilo: Editorial minimalista e melancólico, retrato de beleza cinematográfico
+
+Enquadramento: Retrato em close, lente de 85 mm, ao nível dos olhos, profundidade de campo rasa, textura de pele realista, granulação de filme sutil
+
+Cabelo/roupa: Jovem de aproximadamente 25 anos, cabelo curto em corte bob loiro-champanhe despenteado, com raízes escuras e mechas finas e bagunçadas caindo sobre o rosto; top preto estruturado sem alças, com decote suavemente curvado
+
+Pose/expressão facial: Cabeça levemente inclinada, queixo abaixado, olhando diretamente para a câmera através das mechas soltas. Lábios relaxados e expressão calma e misteriosa
+
+Ambiente/iluminação: Interior minimalista com uma parede cinza suave e uma faixa estreita de luz branca e fria vinda de uma janela à direita. Luz lateral natural e suave, com sombras profundas no lado oposto
+
+Paleta/enquadramento: Carvão suave, cinza frio, tons de pele naturais e quentes e loiro-champanhe. Composição editorial intimista, vertical 3:4
+
+Negativo: Sem pessoas adicionais, sem retoques excessivos, sem pele com aparência plástica, sem anatomia distorcida, sem texto e sem marca-d'água.
 ```
 
 </details>
@@ -2341,7 +2414,7 @@ Negativo: sem texto, sem marca-d’água, sem assinatura, sem dedos extras, sem 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HX6KdlpaIAAXe-I.jpg" width="700" alt="Retrato com Flash de Supermodelo dos Anos 90">
+<img src="https://image.moge.ai/prompt_media/HYEuKGOaAAA1BeV.jpg" width="700" alt="Retrato de Beleza Minimalista e Melancólico">
 </div>
 
 <br>
@@ -2350,54 +2423,54 @@ Negativo: sem texto, sem marca-d’água, sem assinatura, sem dedos extras, sem 
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Antrospike](https://x.com/antrospike) | [X / Twitter](https://x.com/antrospike/status/2125635629685883271) | 2026-11-25 |
+| [Antrospike](https://x.com/antrospike) | [X / Twitter](https://x.com/antrospike/status/2126141461850653032) | 2026-11-27 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125635629685883271)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126141461850653032)**
 
 </div>
 
 ---
 
-### No. 31: Anúncio Premium de Bebida Proteica
+### No. 31: Campanha Publicitária de Produto de Luxo
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Cria um anúncio fotográfico ultrarrealista de uma garrafa azul de bebida proteica, envolvida por leite em movimento, mirtilos, hortelã e iluminação cinematográfica.
+Cria uma campanha publicitária cinematográfica e sofisticada, adaptada à identidade da marca, que transforma o produto em protagonista sem alterar sua embalagem, logotipo, cores ou proporções.
 
 #### 🌟 Prompt
 
-Crie um anúncio comercial premium e ultrarrealista apresentando uma garrafa de plástico fosco azul-marinho …
+Atue como um diretor de criação de nível mundial e artista especializado em publicidade de luxo. Crie uma …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie um anúncio comercial premium e ultrarrealista apresentando uma garrafa de plástico fosco azul-marinho profundo para uma bebida proteica. Use uma composição vertical 3:4, com detalhes excepcionalmente refinados e acabamento de qualidade 8K.
+Atue como um diretor de criação de nível mundial e artista especializado em publicidade de luxo. Crie uma campanha publicitária de produto deslumbrante e altamente original usando SOMENTE:
 
-Aparência do produto:
-Uma garrafa azul elegante, levemente inclinada, fotografada em um ângulo de três quartos.
-Condensação realista cobrindo toda a garrafa, com minúsculas gotas de água refletindo a luz do estúdio.
-O rótulo deve exibir claramente: "milk & yogurt", "mock up", "protein" e "SEPARATED SHADOWS".
+Nome da marca: [INSIRA O NOME DA MARCA]
+Imagem(ns) do produto enviada(s).
 
-Efeitos dinâmicos de líquido:
-Envolva a garrafa com um redemoinho dramático de leite branco e cremoso, misturado a sutis tons de bege. Crie um respingo energético que suba a partir da base e se curve ao redor das laterais da embalagem. Congele gotas individuais no ar para produzir um efeito de fotografia em alta velocidade.
+Interprete automaticamente a identidade, o posicionamento, a personalidade, a linguagem visual, as cores características e a estética da marca. Se a marca for reconhecível, reflita sua identidade autêntica; caso contrário, invente uma identidade visual sofisticada que pareça exclusivamente desenvolvida para ela.
 
-Elementos decorativos:
-Mirtilos frescos, incluindo unidades inteiras e cortadas, flutuando a diferentes distâncias.
-Delicadas folhas verdes de hortelã com texturas naturais claramente visíveis.
-Gotas de leite suspensas e pequenas esferas líquidas que acrescentem profundidade e movimento.
+Transforme o produto no protagonista de um conceito visual extraordinário. Crie uma direção de arte mágica e inesperada, com iluminação cinematográfica, ambientes surreais, composição sofisticada, detalhes ricos de materiais, reflexos realistas, profundidade dramática e fotografia comercial premium.
 
-Cena e iluminação:
-Use um fundo sofisticado em degradê, passando do azul meia-noite para um âmbar quente. Adicione partículas luminosas sutis e suavemente desfocadas para criar um efeito cinematográfico atmosférico. Posicione a garrafa acima de uma superfície fosca, com uma pequena quantidade de leite acumulado e uma sombra suave naturalmente separada.
+Faça com que cada elemento visual pareça intencionalmente criado em torno da marca, e não como um modelo publicitário genérico. Integre o produto de forma natural a um mundo imaginativo que amplifique seu poder de desejo, preservando exatamente seu formato, embalagem, proporções, logotipo, cores e detalhes essenciais.
 
-Qualidade final:
-Fotografia publicitária premium, materiais realistas, tipografia nítida, proporções precisas do produto, realces cinematográficos, sombras controladas, física detalhada dos líquidos e clareza de imagem impecável. Evite distorções visuais indesejadas, textos aleatórios, ruído e detalhes com aparência artificial.
+Crie uma composição publicitária editorial marcante, com tipografia de marca elegante, o nome da marca integrado de forma harmoniosa e uma narrativa visual excepcional.
+
+QUALIDADE: direção de arte comercial AAA, renderização fotorrealista, ray tracing avançado, materiais fisicamente precisos, gradação de cores cinematográfica e estética de campanha global premium.
+
+O resultado deve transmitir magia, ser icônico, emocionalmente cativante e imediatamente reconhecível como uma campanha de marca premium.
+
+NENHUM layout genérico, NENHUM elemento decorativo aleatório, NENHUMA alteração na embalagem do produto, NENHUM logotipo inventado, NENHUMA poluição visual, NENHUM texto desnecessário.
+
+Uma marca. Um produto. Uma obra-prima visual extraordinária.
 ```
 
 </details>
@@ -2405,7 +2478,7 @@ Fotografia publicitária premium, materiais realistas, tipografia nítida, propo
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXCEBrHboAATxm4.jpg" width="700" alt="Anúncio Premium de Bebida Proteica">
+<img src="https://image.moge.ai/prompt_media/HYO_-5tWEAI9Vau.jpg" width="700" alt="Campanha Publicitária de Produto de Luxo">
 </div>
 
 <br>
@@ -2414,60 +2487,36 @@ Fotografia publicitária premium, materiais realistas, tipografia nítida, propo
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [$](https://x.com/divahere_ngl) | [X / Twitter](https://x.com/divahere_ngl/status/2121341367393870213) | 2026-11-13 |
+| [AZIZ \| AI 🇸🇦](https://x.com/aziz4ai) | [X / Twitter](https://x.com/aziz4ai/status/2126754544050634785) | 2026-11-28 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2121341367393870213)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126754544050634785)**
 
 </div>
 
 ---
 
-### No. 32: Retratos Espectrais Prismáticos
+### No. 32: Arte com Gradiente de Difusão Cromática
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Cria retratos verticais experimentais de personagens femininas fictícias adultas, dissolvendo suas formas icônicas em dispersões prismáticas, rastros espectrais translúcidos e tipografia minimalista.
+Cria uma representação suave e atmosférica de qualquer tema, difundindo a luz no ambiente e mesclando gradualmente duas cores.
 
 #### 🌟 Prompt
 
-Personagens femininas fictícias populares × Dispersão prismática × Rastros espectrais × Arte óptica …
-
-<details>
-<summary>Mostrar prompt completo</summary>
-
 ```
-Personagens femininas fictícias populares × Dispersão prismática × Rastros espectrais × Arte óptica experimental.
-
-Para cada imagem, selecione aleatoriamente e de forma independente uma personagem feminina fictícia adulta e popular, preservando seu visual icônico, suas cores representativas e sua personalidade.
-
-Transforme a personagem em um retrato artístico com características de dispersão óptica, fazendo com que partes de seu contorno se dissolvam gradualmente por meio da refração da luz, separação de cores e sobreposições transparentes.
-
-Crie uma transição natural da forma nítida da personagem para delicadas faixas espectrais, rastros semitransparentes e halos suaves, como se ela estivesse sendo reconstruída pela luz.
-
-Com base nas cores e características visuais próprias da personagem, defina livremente a direção, densidade, transparência e relações espaciais do espectro.
-
-Componha o nome da personagem e o título correspondente da obra, projeto ou marca em uma tipografia fina e refinada, integrando naturalmente o texto à composição óptica.
-
-Varie livremente o fundo, a pose, o mecanismo óptico e a composição. Visual puro e translúcido, com amplas áreas de espaço negativo e a estética da fotografia experimental e da arte óptica contemporânea.
-
-Imagem vertical independente em 9:16, gerada separadamente, sem recorte automático.
-No canto inferior esquerdo, adicione um círculo sólido azul-escuro seguido da palavra “DeepBlue” em uma fonte ultrafina.
-
-n=6
+Uma representação de [SUBJECT] em Gradiente de Difusão Cromática, na qual a luz se difunde e se mistura ao ambiente ao redor. Use uma transição gradual de [COLOR1] para [COLOR2] para evocar uma sensação de suavidade e delicadeza.
 ```
-
-</details>
 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYH4gLvbgAExdIK.jpg" width="700" alt="Retratos Espectrais Prismáticos">
+<img src="https://image.moge.ai/prompt_media/HYmsEokXoAASAPt.jpg" width="700" alt="Arte com Gradiente de Difusão Cromática">
 </div>
 
 <br>
@@ -2476,13 +2525,13 @@ n=6
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [DeepBlue深藍](https://x.com/DeepBlueX0) | [X / Twitter](https://x.com/DeepBlueX0/status/2126253744048554148) | 2026-11-27 |
+| [LudovicCreator](https://x.com/LudovicCreator) | [X / Twitter](https://x.com/LudovicCreator/status/2128421506640122096) | 2026-12-03 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126253744048554148)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128421506640122096)**
 
 </div>
 
@@ -2567,393 +2616,63 @@ Não adicione marcas d'água, numeração, bordas decorativas, estrelas, coroas,
 
 ---
 
-### No. 34: Pôsteres de evento com mascotes blob em azul-cobalto
+### No. 34: Pôster artístico japonês de poesia oriental
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria pôsteres de evento marcantes em sangria total, com mascotes animais brancos em forma de blob, objetos dinâmicos e tipografia desenhada à mão em tamanho gigante sobre um fundo azul-cobalto.
+Cria um pôster artístico japonês sofisticado com cores frias dessaturadas, amplo espaço negativo, metáforas visuais e tipografia editorial refinada.
 
 #### 🌟 Prompt
 
-Pôster de evento em sangria total no formato [PROPORÇÃO]. Cartoon 2D plano: contorno de marcador preto …
-
-<details>
-<summary>Mostrar prompt completo</summary>
-
-```
-Pôster de evento em sangria total no formato [PROPORÇÃO]. Cartoon 2D plano: contorno de marcador preto uniformemente grosso e levemente irregular, preenchimentos totalmente chapados, sem sombreamento, sem gradientes e sem textura.
-
-Fundo: uma única cor azul-cobalto sólida #1466D8, de borda a borda.
-
-Mascote: [MASCOTE: um animal blob branco e original, com olhos minúsculos em forma de pontos e patas tipo luva] segurando um [OBJETO] amarelo-gema #FFE100.
-Ação: [AÇÃO: enorme, capturado em pleno movimento sobre uma diagonal acentuada e cortado por pelo menos uma borda]
-Layout: [LAYOUT: posição do mascote, do objeto e do título]
-
-Título: apenas "[TÍTULO]", escrito exatamente assim, em letras enormes desenhadas à mão com contorno preto grosso, parcialmente sobrepostas pelo mascote ou pelo objeto. Estilo: [TIPOGRAFIA: por exemplo, letras-bolha fofas, capitais blob rosa e grossas com extrusão preta, grotesca pesada e compacta + escrita com pincel, itálico inclinado com sombra deslocada].
-
-Paleta, com as cinco cores visíveis: azul-cobalto #1466D8, branco #FFFFFF, preto-tinta #111111, amarelo-gema #FFE100 e rosa-chiclete #F26BB5 em um elemento chamativo.
-
-Detalhes: uma etiqueta em formato de pílula contornada com "[ETIQUETA]", um selo starburst com "[DUAS PALAVRAS]", brilhos pretos de quatro pontas, pequenos traços de movimento e uma linha informativa branca em itálico pesado com "[INFORMAÇÃO]".
-```
-
-</details>
-
-#### 🌁 Imagem gerada
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HXVUjABXIAAL99X.jpg" width="700" alt="Pôsteres de evento com mascotes blob em azul-cobalto">
-</div>
-
-<br>
-
-<div align="center">
-
-| Autor | Fonte | Publicado |
-| :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2122696351817601264) | 2026-11-17 |
-
-</div>
-
-<div align="center">
-
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2122696351817601264)**
-
-</div>
-
----
-
-### No. 35: Pôster de Viagem em Acrílico Pintado à Mão
-
-![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
-
-#### 📚 Descrição
-
-Transforma uma foto de referência de um destino em uma vibrante ilustração de viagem pintada à mão em acrílico, preservando a arquitetura, a composição e a identidade do local.
-
-#### 🌟 Prompt
-
-Transforme a fotografia de referência enviada em uma bela e vibrante obra de arte pintada à mão com tinta …
-
-<details>
-<summary>Mostrar prompt completo</summary>
-
-```
-Transforme a fotografia de referência enviada em uma bela e vibrante obra de arte pintada à mão com tinta acrílica, preservando o local original, a identidade arquitetônica, a composição e os detalhes reconhecíveis.
-
-1. ESTILO ARTÍSTICO
-
-Pintura acrílica ousada e plana, com blocos sólidos e vibrantes de cor.
-Formas simplificadas, limpas e expressivas.
-Pinceladas manuais visíveis e textura sutil de tela.
-Contornos imperfeitos, bordas levemente irregulares e uma aparência artesanal orgânica.
-Poucos detalhes, com resultado artístico e visualmente impactante.
-
-2. CORES E PINTURA
-
-Use uma paleta rica e harmoniosa inspirada no local real.
-Represente edifícios, paisagens, água, céu e vegetação com cores sólidas e distintas.
-Sem gradientes, sombreamento realista, iluminação artificial ou sombras projetadas.
-Evite fotorrealismo, efeitos 3D e acabamentos digitais brilhantes.
-
-3. PRESERVE O PONTO TURÍSTICO
-
-Mantenha o principal ponto turístico reconhecível e arquitetonicamente fiel.
-Preserve sua silhueta, proporções, estrutura e características marcantes originais.
-Mantenha os elementos importantes da paisagem ao redor presentes na fotografia de referência.
-Simplifique os detalhes artisticamente sem alterar a identidade do lugar.
-
-4. TIPOGRAFIA DO LOCAL
-Adicione uma tipografia elegante e claramente legível à composição:
-
-[NOME DO PAÍS] — letras grandes e bonitas.
-
-[NOME DA CIDADE / REGIÃO / PONTO TURÍSTICO] — subtítulo menor logo abaixo.
-
-Integre o texto naturalmente à obra, como em um pôster de viagem ilustrado premium.
-
-5. ACABAMENTO FINAL
-Crie uma pintura acrílica artesanal, vibrante e visualmente rica, com separações marcantes entre as cores, texturas expressivas de pincel e formas simplificadas.
-
-O resultado final deve parecer uma obra original de arte de viagem pintada à mão, e não uma fotografia gerada por IA.
-
-Mantenha a proporção da imagem de referência original e componha a obra de forma harmoniosa.
-```
-
-</details>
-
-#### 🌁 Imagem gerada
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HYHBZ2UXMAALsz7.jpg" width="700" alt="Pôster de Viagem em Acrílico Pintado à Mão">
-</div>
-
-<br>
-
-<div align="center">
-
-| Autor | Fonte | Publicado |
-| :---: | :---: | :---: |
-| [Kami AI](https://x.com/Aiwithkami) | [X / Twitter](https://x.com/Aiwithkami/status/2126193185580007502) | 2026-11-27 |
-
-</div>
-
-<div align="center">
-
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126193185580007502)**
-
-</div>
-
----
-
-### No. 36: Capa Escultural de Revista de Beleza
-
-![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
-
-#### 📚 Descrição
-
-Cria uma capa editorial de beleza ultrarrealista com um retrato parcialmente oculto por camadas arquitetônicas de papel fosco, composição assimétrica e tipografia suíça sofisticada.
-
-#### 🌟 Prompt
-
-Crie uma capa contemporânea e luxuosa de revista de beleza com [SUJEITO PRINCIPAL] ao lado de [SUJEITO …
-
-<details>
-<summary>Mostrar prompt completo</summary>
-
-```
-Crie uma capa contemporânea e luxuosa de revista de beleza com [SUJEITO PRINCIPAL] ao lado de [SUJEITO SECUNDÁRIO], explorando visualmente [CONCEITO] por meio de elegância arquitetônica, minimalismo escultural e direção de arte editorial de vanguarda.
-
-Desenvolva uma composição assimétrica usando superfícies de papel fosco [COR], grandes e sobrepostas, com uma abertura escultural em forma de crescente que revele abaixo um retrato de beleza íntimo e fotorrealista. Exponha seletivamente o olhar expressivo, a sobrancelha esculpida, a maçã do rosto, o nariz e os lábios do sujeito, enquanto oculta os demais traços faciais atrás das camadas arquitetônicas.
-
-Inclua mãos posicionadas com elegância, interagindo naturalmente com as bordas do papel, [DESIGN DE UNHAS] sofisticado, [MAQUIAGEM] luxuosa e [PENTEADO] cuidadosamente elaborado.
-
-Introduza o sujeito secundário na parte inferior da abertura, estabelecendo uma conexão visual significativa com o sujeito principal. Preserve anatomia autêntica, texturas realistas e proporções naturais.
-
-Use iluminação de estúdio suave e direcional, textura de pele realista, realces cosméticos luminosos, sombras atmosféricas, profundidade física sutil e fotografia editorial premium.
-
-Mantenha uma paleta de cores harmoniosa e restrita de [PALETA DE CORES], com acabamentos de papel fosco, tons cosméticos complementares e contraste fotográfico refinado.
-
-TIPOGRAFIA E LAYOUT
-Seção esquerda: Manchete experimental superdimensionada "[MANCHETE]", combinando tipografia condensada fina com letras maiúsculas extranegritas.
-Abaixo da manchete: Pequeno texto de categoria "[CATEGORIA]" e uma descrição editorial sofisticada "[DESCRIÇÃO]".
-Canto superior direito: Informações mínimas da publicação "[EDIÇÃO]".
-Seção inferior direita: Título editorial elegante "[TÍTULO]" e uma declaração poética em várias linhas "[SLOGAN]".
-Design gráfico suíço contemporâneo, camadas esculturais de papel, espaço negativo arquitetônico, hierarquia tipográfica precisa, equilíbrio visual assimétrico, texturas sutis de impressão em relevo e estética sofisticada de revista de moda colecionável.
-
-Sem anatomia distorcida, decorações desnecessárias, tipografia aleatória, suavização artificial da pele ou efeitos visuais excessivos.
-
-Composição vertical 3:4, ultrafotorrealista, resolução ultra-alta e qualidade editorial premium pronta para impressão.
-```
-
-</details>
-
-#### 🌁 Imagem gerada
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HXrKl5ZbQAATWjU.jpg" width="700" alt="Capa Escultural de Revista de Beleza">
-</div>
-
-<br>
-
-<div align="center">
-
-| Autor | Fonte | Publicado |
-| :---: | :---: | :---: |
-| [kold Coffee](https://x.com/sipteaandcoffee) | [X / Twitter](https://x.com/sipteaandcoffee/status/2124234296877809889) | 2026-11-21 |
-
-</div>
-
-<div align="center">
-
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124234296877809889)**
-
-</div>
-
----
-
-### No. 37: Spotify Listen Beyond — Campanha Surreal
-
-![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
-
-#### 📚 Descrição
-
-Cria um pôster publicitário editorial e fotorrealista para o Spotify, no qual a música se transforma em uma monumental arquitetura sonora verde suspensa sobre uma figura humana solitária.
-
-#### 🌟 Prompt
-
-SPOTIFY 2027 — ESCUTE ALÉM Campanha Publicitária Editorial Surreal | Pôster 01 [MARCA / CONTEXTO] Atue como …
-
-<details>
-<summary>Mostrar prompt completo</summary>
-
-```
-SPOTIFY 2027 — ESCUTE ALÉM
-
-Campanha Publicitária Editorial Surreal | Pôster 01
-
-[MARCA / CONTEXTO]
-
-Atue como Diretor Criativo, Diretor de Arte Sênior e Fotógrafo de Publicidade Comercial de nível mundial, especializado em campanhas editoriais surreais, publicidade conceitual de marcas e design gráfico experimental.
-
-Crie um pôster publicitário visualmente extraordinário para as redes sociais do SPOTIFY, explorando a relação entre música, imaginação e percepção humana. O objetivo é transformar a experiência invisível de ouvir música em um ambiente físico extraordinário.
-
-FASE 1 — CONCEITO / ESTRATÉGIA
-
-Conceito: LISTEN BEYOND. Ideia central: a música não apenas acompanha a realidade; ela a transforma.
-
-Crie um ambiente arquitetônico surreal onde o som se torne uma estrutura física monumental. O anúncio deve transmitir imaginação, liberdade, conexão emocional e a natureza ilimitada da música. Comunique a identidade do Spotify sem recorrer a fones de ouvido, smartphones ou imagens musicais previsíveis.
-
-FASE 2 — DIREÇÃO CRIATIVA
-
-Direção de arte: Surrealismo × Fotografia Editorial de Luxo × Design Gráfico Experimental Contemporâneo.
-
-Crie uma paisagem arquitetônica impossível dominada pelo verde característico do Spotify. Uma formação sonora escultórica colossal flutua horizontalmente sobre a paisagem, combinando de forma abstrata arquitetura fluida, ondas acústicas e estruturas orgânicas monumentais. Ela deve parecer fisicamente tangível, com imperfeições realistas, variações sutis de material e detalhes arquitetônicos sofisticados.
-
-Uma única figura humana permanece sob a estrutura, pequena diante de sua escala extraordinária. O ambiente deve parecer futurista, onírico e fotograficamente convincente ao mesmo tempo. Evite ficção científica genérica.
-
-FASE 3 — PRODUTO / TEMA
-
-Tema principal: arquitetura sonora escultórica monumental, composta por fitas arquitetônicas fluidas em camadas, superfícies acústicas curvas e grandes formas interconectadas. Materiais: vidro translúcido verde-esmeralda, resina polida, elementos metálicos discretos e superfícies refletoras realistas.
-
-Tema secundário: uma única pessoa usando moda contemporânea minimalista sob a estrutura. Integre-a naturalmente ao ambiente, com anatomia realista, proporções convincentes e sombras fisicamente corretas. A pessoa não deve parecer um personagem CGI.
-
-FASE 4 — COMPOSIÇÃO
-
-Composição publicitária vertical 4:5. Use perspectiva arquitetônica dramática em ângulo baixo para ampliar a escala monumental. Posicione a escultura na região central superior e a pessoa no terço inferior, levemente fora do centro. Deixe espaço negativo no canto superior esquerdo para o título e uma área limpa e contrastante próxima à base para o logotipo oficial.
-
-Hierarquia: 1. escultura surreal monumental; 2. figura humana; 3. título da campanha; 4. identificação Spotify. Todos os elementos devem parecer deliberadamente dirigidos.
-
-FASE 5 — LINGUAGEM VISUAL
-
-Paleta: Spotify Green #1ED760, Deep Black #000000, Dark Charcoal #121212 e Pure White #FFFFFF. O verde do Spotify deve dominar o ambiente.
-
-Iluminação diurna cinematográfica sofisticada, luz solar direcional controlada, iluminação global realista, névoa atmosférica sutil e sombras naturais de contato. Fotografia editorial arquitetônica de luxo ultrarrealista. Aparência de ARRI Alexa 65, lente arquitetônica de 35 mm, ângulo baixo e profundidade de campo controlada.
-
-Texturas fisicamente convincentes: refração do vidro, superfícies polidas, pequenas imperfeições e reflexos ambientais realistas. Sem aparência de plástico CGI, desenho animado ou estética artificial de game engine.
-
-FASE 6 — TIPOGRAFIA / DESIGN GRÁFICO
-
-Título principal:
-LISTEN
-BEYOND.
-
-Sans-serif contemporânea inspirada na Spotify Mix, grande, pesada, geométrica e com espaçamento cuidadosamente controlado. Use texto branco sobre área escura ou verde de contraste suficiente. Crie uma composição editorial de escala confiante, alinhamento preciso e amplo espaço negativo.
-
-Texto de apoio:
-THE WORLD DISAPPEARS.
-THE MUSIC REMAINS.
-
-Mantenha-o mínimo. A tipografia deve parecer uma campanha internacional sofisticada, não um template promocional genérico.
-
-FASE 7 — INTELIGÊNCIA DE MARCA
-
-Respeite a identidade visual autêntica do Spotify. Use o logotipo oficial fornecido separadamente como referência, preservando exatamente geometria, wordmark, proporções e cores. Nunca redesenhe, distorça, estique, gire ou reinterprete o logotipo. Use o logo verde somente sobre fundo preto ou branco apropriado; nos demais fundos, use a versão monocromática oficial adequada. Mantenha amplo espaço de proteção. Não invente submarcas, recursos, elementos de interface ou marcas não oficiais.
-
-FASE 8 — OTIMIZAÇÃO PARA REDES SOCIAIS
-
-Desenvolvido para anúncios no feed do Instagram. A ideia deve ser compreendida imediatamente em telas móveis; o título deve permanecer legível em tamanho reduzido e a escultura claramente reconhecível como foco principal. Preserve margens seguras para recortes. O pôster deve ser identificado instantaneamente como uma campanha Spotify por sua linguagem de marca e logotipo.
-
-FASE 9 — ESPECIFICAÇÕES TÉCNICAS
-
-Proporção 4:5 vertical; resolução mínima 4K, preferencialmente 8K; fotografia comercial fotorrealista; estética ARRI Alexa 65; lente 35 mm; iluminação arquitetônica natural cinematográfica; pôster publicitário premium; tratamento editorial sofisticado, texturas realistas, grão de filme sutil e contraste tonal refinado.
-
-FASE 10 — CONTROLE DE QUALIDADE
-
-Garanta geometria fisicamente plausível na escultura; anatomia e proporções humanas corretas; nenhum objeto flutuante sem justificativa física; nenhuma arquitetura distorcida; nenhuma aparência artificial de CGI ou videogame; nenhum logotipo incorreto; nenhum erro ortográfico; nenhum gráfico decorativo desnecessário; nenhuma composição poluída; nenhuma estética genérica de banco de imagens.
-
-PADRÃO CRIATIVO FINAL
-
-O anúncio deve parecer uma campanha conceitual premiada encomendada pela equipe global de marca do Spotify em 2027: extraordinário, visualmente inteligente, editorialmente sofisticado e imediatamente reconhecível. Crie um único pôster finalizado, não uma prancha de apresentação, mockup, colagem ou conjunto de variações.
-```
-
-</details>
-
-#### 🌁 Imagem gerada
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HWq-YABb0AA0iMN.jpg" width="700" alt="Spotify Listen Beyond — Campanha Surreal">
-</div>
-
-<br>
-
-<div align="center">
-
-| Autor | Fonte | Publicado |
-| :---: | :---: | :---: |
-| [ᴍᴜʀᴘʜʏ](https://x.com/Diplomeme) | [X / Twitter](https://x.com/Diplomeme/status/2119716202251776421) | 2026-11-09 |
-
-</div>
-
-<div align="center">
-
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2119716202251776421)**
-
-</div>
-
----
-
-### No. 38: Pôster de Museu das Superfícies Urbanas
-
-![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
-
-#### 📚 Descrição
-
-Cria um pôster artístico com estética curatorial do Leste Asiático, no qual as propriedades físicas de um material cotidiano determinam a composição, a tipografia e a paleta cromática.
-
-#### 🌟 Prompt
-
-【Tema do pôster】: 【Material ou objeto principal】: 【Propriedade do material a ser expressa】: 【Texto da …
+【Tema do pôster】: 【Elemento visual principal】: 【Título principal e título em inglês】: 【Informações da marca / …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
 【Tema do pôster】:
-【Material ou objeto principal】:
-【Propriedade do material a ser expressa】:
-【Texto da imagem】: pode ser preenchido livremente ou gerado de acordo com o tema
-【Paleta principal】: por padrão, extraída do próprio material
+【Elemento visual principal】:
+【Título principal e título em inglês】:
+【Informações da marca / exposição / evento】:
+【Paleta principal】: azul-acinzentado de baixa saturação, branco-neblina e verde-azulado profundo
+【Idioma do texto】: chinês / japonês / inglês / bilíngue
 【Proporção da imagem】: 9:16
 
-Crie um pôster artístico independente com uma estética madura de exposições de arte e curadoria de museus do Leste Asiático, transformando materiais, técnicas artesanais ou objetos cotidianos em uma obra visual com valor de apreciação artística e de comunicação cultural.
+Crie um pôster artístico com uma linguagem madura de design gráfico japonês e uma estética poética oriental, combinando cores frias de baixa saturação, espaço negativo oriental, metáforas visuais, composição assimétrica e uma diagramação editorial refinada.
 
-Princípio central de design: deixe o material criar a composição, em vez de fazer a composição apenas acomodar o material.
+Expressão visual
 
-Estude profundamente as características físicas, o contorno formal, a textura superficial, as cores, o comportamento óptico ou o processo de fabricação mais singular do tema. Selecione a característica com maior potencial expressivo e transforme-a no mecanismo de organização visual de todo o pôster.
+Construa em torno do tema um elemento visual central com significado próprio. Ele pode utilizar objetos combinados com natureza em miniatura, geometria arquitetônica e luz e sombra, desenhos lineares detalhados de espécimes naturais, fotografia poética de paisagens ou colagens artísticas de texto e imagem.
 
-Por exemplo, materiais transparentes podem organizar a imagem por meio da transmissão e refração da luz; materiais com padrões contínuos podem gerar o layout por repetição e encaixe; materiais com texturas ricas podem construir a composição por variações de superfície e densidade de detalhes; objetos com estruturas vazadas podem usar seus contornos sólidos para criar espaço negativo.
+Expresse o tema por meio de contrastes de escala, relações entre o real e o ilusório, camadas espaciais e metáforas visuais, fazendo com que a própria imagem tenha narrativa e valor artístico.
 
-Os exemplos acima são apenas referências metodológicas e não devem ser aplicados mecanicamente. Uma nova relação compositiva deve ser deduzida de forma independente a partir do tema atual.
+Cor e textura
 
-【Composição e hierarquia visual】
+Use azul-neblina, azul-acinzentado esverdeado, azul-sal-marinho, branco-papel quente e verde-azulado profundo, permitindo pequenos detalhes em vermelho de cinábrio seco.
 
-Crie um elemento visual central marcante e de escala suficiente para que o público reconheça rapidamente o tema mesmo ao visualizar uma miniatura no celular.
+O conjunto deve ter alta luminosidade, baixa saturação e uma atmosfera serena e transparente, com luz e sombra naturais delicadas, materiais realistas e a textura sofisticada de impressão em papel artístico fosco. Dessaturado, mas sem parecer desbotado; suave, mas não borrado; acolhedor, mas não envelhecido.
 
-Use uma composição assimétrica com movimento visual natural. Forme uma relação visual completa por meio do contorno do tema, contraste de escala, cortes naturais, variações de densidade, extensão de luz e sombra ou espaço negativo.
+Composição e tipografia
 
-Escolha as técnicas visuais mais adequadas ao conteúdo, sem acumular à força perspectiva, entrelaçamento, sobreposição, oclusão ou efeitos tridimensionais.
+Use uma composição editorial assimétrica e um sistema de grade implícito, combinando de forma flexível grandes áreas de espaço negativo, caracteres gigantes deslocados, barras laterais verticais, sobreposição de texto e imagem, recortes parciais e contrastes de escala.
 
-Mantenha riqueza nos detalhes e ordem no conjunto. Permita grandes áreas de espaço vazio e silencioso, criando um foco visual claro e um percurso de leitura contínuo.
+Use fontes Song refinadas, fontes japonesas Mincho, serifas inglesas, fontes sem serifa finas e uma pequena quantidade de caligrafia natural.
 
-【Tipografia e relação entre texto e imagem】
+Crie ricos contrastes de hierarquia tipográfica e ritmo visual por meio da combinação de texto horizontal e vertical, títulos gigantes, números de data em grande escala, notas em colunas estreitas, linhas divisórias finas e pequenas informações institucionais.
 
-Defina a posição, a escala e a disposição do texto de acordo com o contorno, a direção, o peso visual e os espaços vazios naturais do tema.
+Faça com que texto e imagem participem juntos da composição, conciliando grandes áreas vazias com regiões localizadas de alta densidade editorial. De acordo com o tema, organize conteúdos textuais significativos, como título, subtítulo, frase temática, apresentação do evento, data e local.
 
-Para o texto em chinês, utilize uma fonte Song ou Mincho moderna com caráter cultural e artístico. Para o texto em inglês, utilize uma fonte serifada clássica e elegante.
+Requisitos gerais
 
-Faça o texto estabelecer uma correspondência visual significativa com o tema por meio da largura dos caracteres, espessura dos traços, contraste de tamanhos, densidade do espaçamento e orientação horizontal ou vertical.
+Apresente o nível de design de um estúdio profissional de design gráfico japonês, de uma exposição de arte contemporânea e de uma publicação independente. Temas diferentes podem alterar o assunto, o meio de expressão e o layout, mas devem manter unidade de cores, fontes, textura de impressão e linguagem visual.
 
-Mantenha apenas o título, o subtítulo e os textos explicativos realmente necessários. Todo texto essencial deve ser preciso, claro e legível, sem preencher à força os espaços vazios.
+À distância, o resultado deve parecer minimalista e visualmente impactante; de perto, deve revelar ricos detalhes artísticos e beleza tipográfica.
 
-【Cores e materialidade】
+Evite composições com aparência de modelo pronto, simplificação excessiva, efeitos baratos, textos sem sentido, numeração aleatória, símbolos de brilho em forma de estrela de quatro pontas e marcas-d'água.
 
-Extraia do próprio material a cor principal, as cores auxiliares e a cor de fundo, estabelecendo um sistema cromático internamente coerente.
-
-A paleta geral deve ser acolhedora, contida e de baixa saturação, mas ainda preservar densidade cromática suficiente, com a qualidade visual de uma impressão artística sofisticada.
-
-Represente com realismo as propriedades físicas, a textura superficial, a espessura real, o brilho e a interação natural do material com a luz. Evite aparência plástica, filtros baratos, envelhecimento excessivo e efeitos CGI incoerentes.
+Produza diretamente um pôster artístico em alta definição, com texto correto, composição completa e qualidade visual profissional adequada para impressão.
 ```
 
 </details>
@@ -2961,7 +2680,7 @@ Represente com realismo as propriedades físicas, a textura superficial, a espes
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYD7HyabUAAPgpL.jpg" width="700" alt="Pôster de Museu das Superfícies Urbanas">
+<img src="https://image.moge.ai/prompt_media/HX-mTmeagAAHe6g.jpg" width="700" alt="Pôster artístico japonês de poesia oriental">
 </div>
 
 <br>
@@ -2970,13 +2689,404 @@ Represente com realismo as propriedades físicas, a textura superficial, a espes
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2125975194116473302) | 2026-11-26 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2125600491799490993) | 2026-11-25 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125975194116473302)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125600491799490993)**
+
+</div>
+
+---
+
+### No. 35: Pôster Risográfico da Procrastinação
+
+![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
+
+#### 📚 Descrição
+
+Cria um pôster risográfico bem-humorado em três cores, no qual uma pessoa minúscula tenta ignorar uma tarefa não respondida que se torna enorme e impossível de não ver.
+
+#### 🌟 Prompt
+
+UM pôster de ilustração risográfica finalizado em [9:16 ou 16:9], retratando a vida cotidiana de forma …
+
+<details>
+<summary>Mostrar prompt completo</summary>
+
+```
+UM pôster de ilustração risográfica finalizado em [9:16 ou 16:9], retratando a vida cotidiana de forma calorosa e divertida.
+
+Impressão: rigorosamente três tintas sobre papel creme #F3EADB: azul-cobalto #2740D9, vermelho-tomate #EF4A2B e quase preto #1E1E1E apenas para detalhes minúsculos. Leve desalinhamento de registro, granulação de tinta, retícula grosseira e tinta fosca sobre papel fibroso. Sem gradientes, sem 3D e sem fotografia.
+
+Personagem: um adulto comum e pequeno, com corpo arredondado e blocado, membros macios e grossos, cabeça pequena, expressão impassível com minúsculos olhos em pontos, pele em retícula vermelho-clara e roupa vermelho-tomate. [CABELO OU CHAPÉU]. A pessoa [FAZ OUTRA COISA, FINGINDO NÃO PERCEBER] na posição [INFERIOR ESQUERDA / CENTRO / DIREITA], com aproximadamente um quinto da altura da tela.
+
+Aquilo que está evitando: UMA gigantesca forma plana e sólida em azul-cobalto representando [COISA NÃO RESPONDIDA: BALÃO DE CONVERSA, TELEFONE TOCANDO, ONDA DE PAPELADA], ocupando a maior parte do pôster, ultrapassando suas bordas e pairando ameaçadoramente sobre a pessoa. Os detalhes internos ficam no creme natural do papel. A pessoa permanece pequena e imóvel.
+
+Papel creme aberto, sem ambiente, sem móveis, apenas uma linha fina pontilhada no chão.
+
+Texto: exatamente uma pequena etiqueta em caixa alta, com fonte sem serifa preta e em negrito, em um canto, contendo "[A DESCULPA OU O STATUS]" e "[UM HORÁRIO]" em duas linhas. Nenhum outro texto, nenhum logotipo e nenhuma borda.
+```
+
+</details>
+
+#### 🌁 Imagem gerada
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HYnwaWHXEAEwP1F.jpg" width="700" alt="Pôster Risográfico da Procrastinação">
+</div>
+
+<br>
+
+<div align="center">
+
+| Autor | Fonte | Publicado |
+| :---: | :---: | :---: |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2128497570016264234) | 2026-12-03 |
+
+</div>
+
+<div align="center">
+
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128497570016264234)**
+
+</div>
+
+---
+
+### No. 36: Capa de Revista de Moda Coreana Premium
+
+![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
+
+#### 📚 Descrição
+
+Cria uma capa fotorealista de revista de moda coreana com uma modelo feminina, cenário sazonal cinematográfico, styling sofisticado e tipografia editorial de luxo.
+
+#### 🌟 Prompt
+
+CAPA PREMIUM DE REVISTA DE MODA COREANA | FOTOGRAFIA EDITORIAL CINEMATOGRÁFICA Crie uma capa deslumbrante e …
+
+<details>
+<summary>Mostrar prompt completo</summary>
+
+```
+CAPA PREMIUM DE REVISTA DE MODA COREANA | FOTOGRAFIA EDITORIAL CINEMATOGRÁFICA
+
+Crie uma capa deslumbrante e ultrarrealista de uma revista de moda de luxo, inspirada nos editoriais contemporâneos de moda coreana. O design deve combinar fotografia de moda profissional, tipografia elegante de revista, belos ambientes sazonais e direção de arte editorial sofisticada.
+
+1. MODELO PRINCIPAL E STYLING DE MODA
+
+Apresente como tema principal uma jovem modelo adulta, bonita e fotogênica. Dê a ela uma pose naturalmente confiante, uma expressão facial marcante, porém espontânea, textura de pele realista e cabelo produzido profissionalmente.
+
+Vista-a com um look elegante e cuidadosamente coordenado que reflita a estação escolhida e o conceito editorial. Preste muita atenção às texturas dos tecidos, à estrutura das peças, aos acessórios, às cores e aos detalhes de styling.
+
+A modelo deve atrair a atenção, mantendo ao mesmo tempo uma presença editorial natural e descontraída.
+
+2. AMBIENTE E CONCEITO SAZONAL
+
+Posicione a modelo em um ambiente real visualmente cativante que complemente a narrativa de moda.
+
+Escolha um cenário apropriado, como um romântico jardim de inverno repleto de rosas vermelho-escuras, uma charmosa feira de frutas de verão com produtos coloridos ou o terraço iluminado de uma escola sob um belo céu azul.
+
+Construa o ambiente com detalhes arquitetônicos realistas, vegetação natural, profundidade atmosférica e elementos de fundo cuidadosamente controlados. O cenário deve parecer uma campanha de moda fotografada profissionalmente, e não um fundo construído digitalmente.
+
+3. CABEÇALHO DA REVISTA E TIPOGRAFIA
+
+Coloque um título grande e superdimensionado de revista de luxo na parte superior da capa. Use uma tipografia serifada elegante e de alto contraste, com proporções refinadas, espaçamento sofisticado e aparência editorial premium.
+
+Permita que a modelo se sobreponha naturalmente a partes do título da revista, criando profundidade e a aparência autêntica de uma publicação de moda projetada profissionalmente.
+
+Use cores tipográficas complementares, como vermelho carmesim, branco marfim, bordô ou tons neutros elegantes.
+
+4. MANCHETES EDITORIAIS E DETALHES DA CAPA
+
+Adicione ao redor da modelo uma seleção de manchetes de revista organizadas com elegância.
+
+Inclua uma manchete sazonal de destaque, descrições editoriais menores de apoio e uma indicação discreta da edição, como EDIÇÃO DE VERÃO, EDIÇÃO DE INVERNO ou EDIÇÃO ESCOLAR.
+
+Combine manchetes serifadas sofisticadas com tipografia sem serifa limpa em letras maiúsculas. Mantenha o texto equilibrado e legível, sem desviar a atenção do tema principal.
+
+Todo o texto deve estar escrito corretamente, alinhado de forma profissional e integrado naturalmente à composição.
+
+5. ILUMINAÇÃO E QUALIDADE FOTOGRÁFICA
+
+Use fotografia editorial de moda profissional com iluminação cinematográfica natural, sombras realistas, realces belamente controlados e uma sutil gradação de cores inspirada em filme.
+
+Capture detalhes finos no cabelo, na pele, nas roupas, nos acessórios e no ambiente ao redor da modelo. Mantenha proporções realistas, traços faciais naturais e profundidade fotográfica autêntica.
+
+A imagem final deve ter a qualidade visual de uma revista internacional de moda de alto padrão fotografada por um fotógrafo editorial profissional.
+
+6. DIREÇÃO DE ARTE FINAL
+
+Crie uma capa de revista visualmente impactante, porém sofisticada, com uma hierarquia editorial forte. Equilibre o cabeçalho superdimensionado, a modelo, o ambiente sazonal e as manchetes de apoio para obter uma estética de revista refinada e colecionável.
+
+Estilo visual: editoriais contemporâneos de moda coreana, capas de revistas de luxo, fotografia sazonal cinematográfica, tipografia sofisticada e campanhas de moda fotorrealistas.
+
+Saída: composição vertical 9:16, fotografia em sangria total, acabamento editorial premium, detalhes ultrarrealistas, sem marca-d'água, sem bordas e sem elementos de interface de redes sociais.
+```
+
+</details>
+
+#### 🌁 Imagem gerada
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HYBzMiqa4AAM0yx.jpg" width="700" alt="Capa de Revista de Moda Coreana Premium">
+</div>
+
+<br>
+
+<div align="center">
+
+| Autor | Fonte | Publicado |
+| :---: | :---: | :---: |
+| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2125825694693564441) | 2026-11-26 |
+
+</div>
+
+<div align="center">
+
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125825694693564441)**
+
+</div>
+
+---
+
+### No. 37: Anúncio de Bebida de Luxo em Cenário de Inverno
+
+![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
+
+#### 📚 Descrição
+
+Cria um pôster publicitário vertical e hiper-realista da Fanta, com embalagem central, paisagem de fantasia congelada, respingos dinâmicos, gelo cintilante e tipografia sofisticada.
+
+#### 🌟 Prompt
+
+PUBLICIDADE DE BEBIDA DE LUXO NO INVERNO | CAMPANHA CINEMATOGRÁFICA DE PRODUTO EM 3D Crie um pôster …
+
+<details>
+<summary>Mostrar prompt completo</summary>
+
+```
+PUBLICIDADE DE BEBIDA DE LUXO NO INVERNO | CAMPANHA CINEMATOGRÁFICA DE PRODUTO EM 3D
+
+Crie um pôster publicitário comercial deslumbrante e ultraprêmio, inspirado em campanhas de bebidas de classe mundial. O design deve combinar fotografia fotorrealista de produto, fantasia cinematográfica de inverno, respingos dramáticos de líquido, gelo cintilante e uma estética sofisticada de publicidade de luxo.
+
+1. PRODUTO PRINCIPAL E COMPOSIÇÃO
+
+Posicione uma garrafa ou um produto grande e icônico da [NOME DO PRODUTO / MARCA] exatamente no centro da composição.
+
+- Faça do produto o elemento visual dominante.
+- Preserve a embalagem, a identidade da marca, a tipografia, as cores, as proporções e os detalhes autênticos do rótulo.
+- Cubra a superfície com gotas realistas de condensação, geada e pequenas gotículas de água.
+- Crie reflexos dramáticos e brilhos realistas.
+- Faça o produto parecer excepcionalmente refrescante, gelado e irresistivelmente atraente.
+
+2. AMBIENTE MÁGICO DE INVERNO
+
+Construa uma extraordinária paisagem de fantasia congelada ao redor do produto.
+
+- Montanhas cobertas de neve ao fundo.
+- Majestosos castelos de gelo com arquitetura congelada e detalhada.
+- Enormes pingentes de gelo transparentes pendendo das bordas superiores.
+- Cubos de gelo cristalinos espalhados pelo primeiro plano.
+- Neve fresca e fofa cobrindo a paisagem.
+- Partículas de neve flutuantes e geada cintilante.
+- Uma paleta dramática de vermelho e azul-gelo, com bela iluminação atmosférica.
+
+3. EFEITOS DINÂMICOS DE LÍQUIDO
+
+Cerque o produto com espetaculares respingos de líquido fotorrealistas.
+
+- Respingos dinâmicos da bebida explodindo ao redor da garrafa.
+- Gotículas individuais congeladas no ar.
+- Transparência, reflexos e refração realistas do líquido.
+- Cubos de gelo interagindo naturalmente com o líquido em movimento.
+- Estética de fotografia publicitária em alta velocidade.
+
+4. TIPOGRAFIA E LAYOUT PUBLICITÁRIO
+
+Desenvolva o pôster como uma campanha premium de uma marca internacional.
+
+Seção superior:
+
+- Logotipo da marca grande e elegante.
+- Uma manchete publicitária sofisticada logo abaixo.
+- Belas tipografias serifadas e manuscritas personalizadas.
+
+Seção esquerda: inclua quatro painéis promocionais visualmente distintos, com ícones circulares, bordas metálicas, fundos vermelhos brilhantes e tipografia branca.
+
+Cada painel deve conter:
+
+- Um título curto de benefício em letras maiúsculas.
+- Uma frase de apoio concisa.
+- Um ícone minimalista relevante.
+
+Seção inferior: adicione uma faixa curva de fita vermelha brilhante e dramática, com um slogan publicitário marcante em tipografia branca elegante.
+
+5. ILUMINAÇÃO E QUALIDADE VISUAL
+
+- Iluminação profissional de estúdio comercial.
+- Iluminação volumétrica cinematográfica.
+- Brilhos intensos e contraste profundo.
+- Materiais fotorrealistas e reflexos fisicamente precisos.
+- Detalhes ambientais complexos.
+- Renderização 3D premium combinada com fotografia real de produto.
+- Nitidez excepcional e tratamento de cor sofisticado.
+
+6. DIREÇÃO FINAL DO DESIGN
+
+A arte final deve parecer uma verdadeira campanha publicitária global criada por uma agência criativa de elite, e não um pôster genérico gerado por IA.
+
+Estilo: fotografia comercial hiper-realista, publicidade de produto de luxo, fantasia cinematográfica de inverno, CGI 3D premium, fotografia de líquidos em alta velocidade e narrativa ambiental elaborada.
+
+Proporção: pôster vertical 4:5.
+
+Qualidade: ultradetalhada, qualidade visual 8K, tipografia nítida e direção de arte publicitária profissional.
+
+Importante: mantenha uma hierarquia visual clara. O produto deve continuar sendo o protagonista, todo o texto deve estar escrito corretamente e ser legível, e cada elemento visual deve contribuir para o conceito publicitário geral. Gere para a Fanta.
+```
+
+</details>
+
+#### 🌁 Imagem gerada
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HX_G-CfbIAAkeu3.jpg" width="700" alt="Anúncio de Bebida de Luxo em Cenário de Inverno">
+</div>
+
+<br>
+
+<div align="center">
+
+| Autor | Fonte | Publicado |
+| :---: | :---: | :---: |
+| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2125636346048053529) | 2026-11-25 |
+
+</div>
+
+<div align="center">
+
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125636346048053529)**
+
+</div>
+
+---
+
+### No. 38: Pôster Fotográfico de Escultura Modular
+
+![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
+
+#### 📚 Descrição
+
+Transforma cada fotografia em um pôster editorial vertical que combina a imagem original refinada com uma escultura isométrica de blocos, usando cores extraídas da própria foto.
+
+#### 🌟 Prompt
+
+Transforme cada fotografia enviada em um pôster de design premium independente. Não combine várias imagens em …
+
+<details>
+<summary>Mostrar prompt completo</summary>
+
+```
+Transforme cada fotografia enviada em um pôster de design premium independente. Não combine várias imagens em uma colagem; cada fotografia deve ser processada e exportada separadamente. Use uma composição vertical 3:4, dividida horizontalmente em duas seções rigorosamente iguais, cada uma ocupando exatamente 50% da tela.
+
+Metade superior — Fotografia original refinada
+
+Preserve a fotografia original, mantendo a estrutura do tema, as relações espaciais, os materiais autênticos, a iluminação natural, as sombras e a atmosfera cromática original. Aplique apenas uma gradação fotográfica sutil e sofisticada para alcançar a qualidade estética de uma revista de arte, publicação independente ou exposição de fotografia artística.
+
+O ambiente ao redor pode ser estendido de forma natural para se adaptar à proporção, mas o tema principal nunca deve ser esticado, distorcido ou alterado.
+
+Metade inferior — Escultura 3D isométrica de blocos com inspiração terapêutica
+
+Extraia os temas, silhuetas, poses e relações narrativas mais reconhecíveis da fotografia. Seguindo o processo criativo de desconstrução → seleção → refinamento → reconstrução, transforme-os em uma escultura modular de blocos reconfortante, com uma estética espacial tridimensional e isométrica.
+
+Priorize as proporções volumétricas, eixos estruturais, curvas, interseções, camadas, oclusões e espaços negativos mais característicos do tema. Reorganize esses elementos por meio de formas modulares arredondadas, simplificadas e táteis.
+
+Evite reproduzir todos os detalhes originais, mas garanta que a escultura permaneça imediatamente reconhecível e visualmente conectada à fotografia acima.
+
+Adapte a composição ao centro de gravidade visual, movimento direcional, postura e relações espaciais do tema. Crie ritmo visual por meio de:
+
+Contraste entre formas modulares grandes e pequenas.
+Alturas escalonadas e arranjos em camadas.
+Interseção de elementos do primeiro plano e do fundo.
+Componentes flutuantes usados de forma seletiva.
+Variações de densidade visual.
+Espaço negativo generoso.
+
+Os blocos podem se conectar, empilhar, encaixar, intersectar, atravessar uns aos outros ou sair naturalmente do alinhamento. O tema reconstruído deve preservar sua identidade original, expressando ao mesmo tempo a sofisticação escultórica e a imaginação lúdica dos art toys contemporâneos de design.
+
+Evite desmontagens mecânicas e interpretações pixelizadas simplistas.
+
+Paleta de cores — Derivada exclusivamente da fotografia original
+
+A paleta deve ser desenvolvida diretamente a partir da fotografia da metade superior.
+
+Primeiro, identifique as relações de cores dominantes mais vibrantes e reconhecíveis, a temperatura cromática geral, a hierarquia de luminosidade, as interações entre tons quentes e frios e as cores de destaque essenciais.
+
+Em seguida, reinterprete essas cores em um sistema cromático mais suave, claro, luminoso, arejado e reconfortante.
+
+Preserve a identidade cromática e a memória emocional da fotografia original, aumentando moderadamente o brilho, reduzindo contrastes agressivos e eliminando tons turvos ou visualmente distrativos. A paleta resultante deve parecer delicada, lúdica, leve, refinada e sofisticada.
+
+Cada fotografia deve gerar naturalmente sua própria paleta exclusiva. Não use um esquema predeterminado nem introduza cores ausentes da imagem original apenas para alcançar uma estética reconfortante.
+
+Crie ritmo visual com grandes áreas de cor dominante, camadas de cores secundárias, variações tonais dentro das mesmas famílias cromáticas e poucos acentos vibrantes.
+
+A escultura deve parecer visualmente rica sem ficar carregada, encantadora sem ser excessivamente doce e suave sem perder vitalidade.
+
+Material e textura
+
+Use materiais foscos delicados, com reflexão de luz suave e difusa e qualidades táteis sutis inspiradas em polpa de papel, madeira natural, cera em pó ou materiais de toque macio.
+
+Todas as formas modulares devem ter bordas suavemente arredondadas, texturas de superfície refinadas e sombras naturais e delicadas.
+
+Evite brilhos de plástico lustroso, acabamentos metálicos, renderização CGI pesada e texturas baratas semelhantes às de brinquedos.
+
+Tipografia — Microtipografia editorial premium
+
+Desenvolva um sistema tipográfico editorial leve e sofisticado.
+
+Crie um título significativo de 2 a 5 palavras, inspirado pela iluminação, movimento, composição espacial, atmosfera emocional ou significado simbólico da fotografia.
+
+Complemente o título com uma seleção limitada de palavras descritivas, nomes de lugares, números de identificação, indicadores direcionais ou pequenas anotações. Não inclua anos.
+
+A tipografia pode acompanhar as bordas dos blocos, lacunas modulares, eixos visuais ou espaços negativos. O texto também pode intersectar, sobrepor parcialmente, ficar atrás ou alinhar-se às formas escultóricas, tornando-se uma parte orgânica da composição em vez de um elemento decorativo separado.
+
+Direção visual geral
+
+Fotografia autêntica × Escultura modular reconfortante × Espaço isométrico × Reinterpretação das cores originais × Design editorial premium
+
+O pôster final deve parecer delicado, arejado, lúdico, tranquilo, refinado, imaginativo e sofisticado, sem parecer infantil.
+
+Independentemente de o tema original ser uma pessoa, animal, planta, estrutura arquitetônica, objeto cotidiano, alimento, veículo ou paisagem natural, desenvolva uma escultura modular e uma paleta exclusivas, baseadas inteiramente na estrutura, nas características visuais e nas relações cromáticas da fotografia.
+
+Evite paletas fixas, reproduções no estilo LEGO, estética de desenhos infantis, exibições comerciais de brinquedos, composições genéricas e designs repetitivos baseados em modelos.
+
+Cada pôster deve parecer uma obra colecionável de arte visual contemporânea, cuidadosamente curada.
+```
+
+</details>
+
+#### 🌁 Imagem gerada
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HYdIS9UW4AAJP4l.jpg" width="700" alt="Pôster Fotográfico de Escultura Modular">
+</div>
+
+<br>
+
+<div align="center">
+
+| Autor | Fonte | Publicado |
+| :---: | :---: | :---: |
+| [kold Coffee](https://x.com/sipteaandcoffee) | [X / Twitter](https://x.com/sipteaandcoffee/status/2127748910110404659) | 2026-12-01 |
+
+</div>
+
+<div align="center">
+
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127748910110404659)**
 
 </div>
 
@@ -3058,111 +3168,23 @@ Exatamente uma lata. Sem ingredientes, sem respingos, sem mãos, sem pessoas, se
 
 ---
 
-### No. 40: Pôster de Viagem Arquitetônico em Papel Recortado
+### No. 40: Pôster Botânico Editorial Vintage
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster de viagem vertical e sofisticado que transforma um marco famoso em um diorama arquitetônico tridimensional feito de camadas de papel colorido.
+Transforma uma imagem enviada em um pôster botânico editorial dos anos 1970, com tema fotorrealista, tipografia serifada monumental, papel texturizado e aparência de impressão analógica.
 
 #### 🌟 Prompt
 
-Crie um pôster de viagem arquitetônico extraordinariamente belo, em 3D e com camadas de papel recortado, …
+Tarefa: transforme a imagem enviada em um pôster botânico editorial vintage, preservando a identidade do tema …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie um pôster de viagem arquitetônico extraordinariamente belo, em 3D e com camadas de papel recortado, apresentando [NOME DO MARCO], [CIDADE], [PAÍS].
-
-Transforme o destino em um encantador mundo arquitetônico em miniatura, inteiramente elaborado com papel colorido meticulosamente sobreposto, esculpido e recortado.
-
-1. CENA ARQUITETÔNICA CENTRAL
-
-Apresente o marco mais icônico do destino como atração principal.
-Preserve sua identidade arquitetônica autêntica e reconhecível.
-Recrie os edifícios usando várias camadas de papel cuidadosamente recortado.
-Inclua telhados, janelas, arcos, torres, cúpulas, pontes ou detalhes arquitetônicos característicos do destino.
-Organize edifícios menores ao redor para criar uma charmosa paisagem urbana em miniatura.
-Faça com que toda a cena se pareça com um belo diorama arquitetônico artesanal.
-
-2. PAISAGEM EM CAMADAS DE PAPEL
-
-Construa um ambiente tridimensional extraordinário.
-
-Colinas fluidas de papel recortado e montanhas esculpidas.
-Rios, lagos, litorais ou ondas do mar em camadas, quando apropriado.
-Pontes curvas, caminhos sinuosos e escadarias em miniatura.
-Nuvens, colinas e fundos arquitetônicos de papel sobrepostos.
-Elementos detalhados no primeiro plano emoldurando a composição.
-Belas bordas irregulares de papel recortado ao redor da cena.
-
-Cada camada deve apresentar profundidade visível, bordas delicadas e sombras projetadas realistas.
-
-3. DETALHES ÚNICOS DO DESTINO
-
-Inclua pequenos elementos arquitetônicos e culturais que tornem cada destino imediatamente reconhecível.
-
-Selecione os detalhes de acordo com o local, em vez de repetir as mesmas decorações.
-
-4. PALETA DE CORES ESPECÍFICA DO DESTINO
-
-Crie uma identidade cromática totalmente original para cada destino.
-
-Use de 6 a 9 tons harmoniosos inspirados em sua arquitetura, cultura, paisagem e atmosfera.
-
-Combine cores intensas, pastéis suaves, camadas de papel contrastantes e tons neutros cuidadosamente selecionados.
-
-Nunca repita a mesma paleta entre destinos diferentes.
-
-5. ARTE TRIDIMENSIONAL EM PAPEL
-
-Estética autêntica de papel recortado artesanal.
-Múltiplas camadas sobrepostas de cartolina.
-Arquitetura esculpida em papel.
-Detalhes delicados de papel dobrado e curvado.
-Espessura visível do papel.
-Sombras suaves e realistas entre as camadas.
-Belas texturas táteis.
-Artesanato de miniatura extremamente detalhado.
-Iluminação suave de estúdio.
-
-A obra deve parecer uma escultura real de papel artesanal fotografada profissionalmente, e não uma ilustração plana ou uma renderização 3D de plástico.
-
-6. COMPOSIÇÃO DISTINTIVA DO PÔSTER
-
-Coloque toda a cena arquitetônica dentro de uma elegante moldura orgânica e irregular de papel recortado.
-
-Use uma composição vertical equilibrada com:
-
-Grande cena arquitetônica em miniatura no centro.
-Belo primeiro plano em camadas.
-Espaço negativo sutil ao redor.
-Fundo neutro e suave.
-Profundidade realista e sombras dimensionais.
-
-7. TIPOGRAFIA MÍNIMA
-
-Abaixo da arte, escreva:
-
-[NOME DA CIDADE / DESTINO]
-
-[PAÍS]
-
-Adicione uma breve e elegante frase poética de aproximadamente 3 a 6 palavras, inspirada no destino.
-
-Use tipografia moderna, elegante e em letras maiúsculas para o nome do destino, e uma fonte serifada delicada e refinada para a frase.
-
-Mantenha a tipografia mínima, com ortografia correta e posicionamento harmonioso.
-
-8. DIREÇÃO DE ARTE FINAL
-
-Uma fusão deslumbrante de arquitetura em miniatura, escultura de papel em camadas, artesanato em papel feito à mão, narrativa lúdica e design contemporâneo premium de pôster de viagem.
-
-Trabalho artesanal extremamente detalhado, harmonia cromática sofisticada, sombras realistas do papel, bela profundidade, detalhes arquitetônicos requintados e apresentação com qualidade de museu.
-
-Composição vertical 2:3. Sem marca-d'água, sem texto desnecessário, sem edifícios fotorrealistas e sem aparência de plástico.
+Tarefa: transforme a imagem enviada em um pôster botânico editorial vintage, preservando a identidade do tema original. Use a imagem como fonte principal e mantenha o sujeito, objeto, flor, fruta, planta ou cena, redesenhando completamente sua apresentação. Estilo: pôster de revista botânica retrô, impressão vintage e direção de arte inspirada nos anos 1970; papel creme quente com granulação fina, pontos de meio-tom, pequenas imperfeições de tinta e ruído de impressão analógica. O tema deve parecer uma fotografia altamente realista, com texturas naturais, imperfeições detalhadas, iluminação autêntica e sem aparência de CGI. Paleta: marfim quente, ameixa profunda ou bordô, azul suave, verdes naturais e cores que harmonizem com o tema. Composição: proporção 3:4, pôster editorial vertical. Use papel creme texturizado na área superior, fazendo transição para uma cor contrastante suavemente texturizada atrás do tema. Coloque uma versão grande e realista do tema nos dois terços inferiores. Atrás dele, na região central-superior, insira uma palavra serifada em caixa alta, enorme, elegante, de alto contraste, com espaçamento apertado e parcialmente ocultada pelo tema. Use roxo profundo, bordô ou uma cor contrastante complementar. Adicione uma frase poética curta no canto superior esquerdo e outra no superior direito. Inclua no canto superior direito uma pequena fotografia retangular do tema original, em composição simples, com borda fina da cor do título e o rótulo “ORIGINAL”. O tema deve sobrepor a tipografia para criar profundidade editorial realista. Tipografia: serifada Didone vintage de alto contraste, semelhante a Bodoni ou a revistas de moda; título grande, em caixa alta, elegante, forte e levemente desgastado por meio-tom. Para textos pequenos, use uma serifada de máquina de escrever ou monoespaçada vintage, em minúsculas, discreta e bem espaçada. Use uma cor complementar profunda e saturada; todo texto deve estar correto, limpo, legível e integrado. Iluminação: luz solar direta natural, sombras direcionais sutis e brilhos realistas que valorizem as texturas. Clima quente, nostálgico, artístico, silencioso e tátil. Qualidade: alto fotorrealismo, texturas extremamente detalhadas, grão fino de filme analógico, meio-tom vintage visível, tema nítido e fundo sutilmente texturizado. Identifique automaticamente o tema e crie um título adequado de uma única palavra, duas frases poéticas discretas, uma cor de fundo complementar e a paleta do pôster. Não altere a identidade, a forma ou os detalhes reconhecíveis do tema. Preserve bastante espaço negativo na área creme superior, permitindo que o tema e o título dominem. Evite design minimalista moderno, vetor plano, desenho animado, renderização 3D, plástico, gráficos digitais limpos demais, fotografia de banco genérica, anatomia incorreta, objetos distorcidos ou extras, composição poluída, título pequeno, texto ilegível ou incorreto, marcas-d’água, logotipos, baixa resolução, nitidez excessiva, HDR exagerado, CGI brilhante, suavidade artificial e saturação excessiva.
 ```
 
 </details>
@@ -3170,7 +3192,7 @@ Composição vertical 2:3. Sem marca-d'água, sem texto desnecessário, sem edif
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXLoL4lbQAEA-gK.jpg" width="700" alt="Pôster de Viagem Arquitetônico em Papel Recortado">
+<img src="https://image.moge.ai/prompt_media/HX-UFQ_aYAAfusK.jpg" width="700" alt="Pôster Botânico Editorial Vintage">
 </div>
 
 <br>
@@ -3179,81 +3201,36 @@ Composição vertical 2:3. Sem marca-d'água, sem texto desnecessário, sem edif
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [simeon-sanai](https://x.com/Naiknelofar788) | [X / Twitter](https://x.com/Naiknelofar788/status/2122013679248159226) | 2026-11-15 |
+| [Maercih](https://x.com/Maercihh) | [X / Twitter](https://x.com/Maercihh/status/2125580413108371664) | 2026-11-25 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2122013679248159226)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125580413108371664)**
 
 </div>
 
 ---
 
-### No. 41: Pôster de Viagem de Marco Histórico Pintado à Mão
+### No. 41: Caricatura 3D Estilizada de Celebridade
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Transforma uma fotografia de referência em um vibrante pôster de viagem em acrílico, preservando a arquitetura do marco, o cenário, a proporção da imagem e a tipografia integrada do local.
+Cria uma caricatura 3D divertida de uma celebridade, com cabeça exageradamente grande, expressões marcantes, acabamento polido, iluminação suave e fundo minimalista.
 
 #### 🌟 Prompt
 
-Transforme a fotografia de referência enviada em uma bela e vibrante obra de arte em acrílico pintada à mão, …
-
-<details>
-<summary>Mostrar prompt completo</summary>
-
 ```
-Transforme a fotografia de referência enviada em uma bela e vibrante obra de arte em acrílico pintada à mão, preservando o local original, a identidade arquitetônica, a composição e os detalhes reconhecíveis.
-
-1. ESTILO ARTÍSTICO
-
-Pintura acrílica ousada e plana, com blocos sólidos e vibrantes de cor.
-Formas simplificadas e elementos limpos e expressivos.
-Pinceladas manuais visíveis e textura sutil de tela.
-Contornos imperfeitos, bordas levemente irregulares e aparência orgânica e artesanal.
-Poucos detalhes, com resultado artístico e visualmente marcante.
-
-2. CORES E PINTURA
-
-Use uma paleta rica e harmoniosa inspirada no local real.
-Represente edifícios, paisagens, água, céu e vegetação com cores sólidas distintas.
-Não use gradientes, sombreamento realista, iluminação artificial ou sombras projetadas.
-Evite fotorrealismo, efeitos 3D e acabamentos digitais brilhantes.
-
-3. PRESERVE O MARCO HISTÓRICO
-
-Mantenha o principal marco reconhecível e arquitetonicamente preciso.
-Preserve sua silhueta, proporções, estrutura e características distintivas originais.
-Mantenha os elementos importantes do cenário ao redor presentes na fotografia de referência.
-Simplifique os detalhes artisticamente sem alterar a identidade do lugar.
-
-4. TIPOGRAFIA DO LOCAL
-Adicione uma tipografia elegante e claramente legível à composição:
-
-[NOME DO PAÍS] — letras grandes e bonitas.
-
-[NOME DA CIDADE / REGIÃO / MARCO] — subtítulo menor logo abaixo.
-
-Integre o texto naturalmente à obra, como em um pôster de viagem ilustrado premium.
-
-5. ACABAMENTO FINAL
-Crie uma pintura acrílica artesanal, vibrante e visualmente rica, com separações de cor marcantes, texturas expressivas de pincel e formas simplificadas.
-
-O resultado final deve parecer uma obra original de arte de viagem pintada à mão, e não uma fotografia gerada por IA.
-
-Mantenha a proporção original da referência e componha a obra de forma harmoniosa.
+Uma caricatura 3D altamente estilizada de [celebridade], com uma cabeça sobredimensionada, traços faciais expressivos e exageros divertidos. Renderizada em um estilo suave e polido, com materiais limpos e iluminação ambiente suave. Fundo minimalista para enfatizar o charme e a presença do personagem.
 ```
-
-</details>
 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYGze4iboAEK1Ql.jpg" width="700" alt="Pôster de Viagem de Marco Histórico Pintado à Mão">
+<img src="https://image.moge.ai/prompt_media/HYnANHmaMAAOfj0.jpg" width="700" alt="Caricatura 3D Estilizada de Celebridade">
 </div>
 
 <br>
@@ -3262,73 +3239,41 @@ Mantenha a proporção original da referência e componha a obra de forma harmon
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [simeon-sanai](https://x.com/Naiknelofar788) | [X / Twitter](https://x.com/Naiknelofar788/status/2126177868720037934) | 2026-11-27 |
+| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2128443638820868279) | 2026-12-03 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2126177868720037934)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128443638820868279)**
 
 </div>
 
 ---
 
-### No. 42: Editorial de Moda Azul em Meio ao Movimento
+### No. 42: Retrato com Flash de Supermodelo dos Anos 90
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma fotografia editorial de moda de luxo com uma mulher imóvel em um traje azul-cobalto, cercada por uma multidão neutra desfocada pelo movimento em um estúdio minimalista.
+Cria um retrato editorial de moda de uma jovem caminhando em direção à câmera, com styling de supermodelo dos anos 90, flash direto intenso e estética granulada de filme 35 mm.
 
 #### 🌟 Prompt
 
-Crie uma fotografia editorial de moda de luxo ultrarrealista e sofisticada, com direção de arte minimalista, …
+Estilo: Supermodelo dos anos 90 Enquadramento: Plano médio, 85 mm, aparência de filme 35 mm, flash intenso, …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie uma fotografia editorial de moda de luxo ultrarrealista e sofisticada, com direção de arte minimalista, dando continuidade à linguagem visual de uma campanha refinada construída sobre o contraste entre uma figura central imóvel e uma multidão em movimento ao seu redor. A imagem deve parecer uma terceira fotografia distinta da mesma série editorial, introduzindo uma pose em pé, um traje azul-cobalto marcante e uma silhueta visual mais forte, preservando o estúdio minimalista e o conceito de desfoque de movimento por longa exposição.
-
-SUJEITO PRINCIPAL:
-
-Uma jovem adulta de pele clara, traços delicados porém definidos, rosto estreito, nariz reto, lábios sutilmente delineados, olhos castanho-escuros e expressão serena, séria e ligeiramente intensa. Ela olha diretamente para a câmera com um olhar firme e confiante. O cabelo castanho-escuro é liso, elegante, cortado em um bob alinhado na altura do queixo e dividido exatamente ao meio. O rosto deve parecer natural e realista, com maquiagem discreta, textura de pele autêntica e proporções equilibradas.
-
-ESTILO DE MODA:
-
-Ela usa um impactante casaco de alfaiataria oversized azul-cobalto, com silhueta arquitetônica moderna, ombros largos e estruturados, linhas minimalistas limpas, gola refinada e fechamento frontal discreto. O casaco chega ao meio das coxas e é feito de tecido premium fosco semelhante à lã, com textura realista e dobras sutis. Por baixo, usa calças de alfaiataria pantalona no mesmo azul-cobalto, criando um visual monocromático marcante. A alfaiataria é ampla, porém elegante, com movimento natural do tecido e estética luxuosa refinada. Ela usa botas pretas de couro até o tornozelo, de design minimalista, bico levemente fino ou suavemente arredondado, salto bloco moderado e acabamento liso entre fosco e discretamente brilhante.
-
-POSE:
-
-A mulher permanece perfeitamente imóvel no centro exato da composição. Está ereta, com postura natural e confiante, ombros relaxados e cabeça reta. Uma mão repousa casualmente no bolso do casaco, enquanto a outra cai naturalmente ao lado do corpo. Os pés ficam ligeiramente afastados, em uma posição equilibrada e relaxada. Sua linguagem corporal transmite confiança silenciosa, independência, controle e distanciamento emocional. Ela não interage com as pessoas em movimento ao redor. Seu olhar continua fixo diretamente na câmera.
-
-AMBIENTE:
-
-Estúdio contemporâneo minimalista com fundo contínuo branco-marfim claro e piso liso correspondente. Sem equipamentos de estúdio, móveis, decorações, placas ou acessórios desnecessários visíveis. Várias pessoas anônimas atravessam o estúdio em diferentes direções ao redor dela, vestindo preto, branco, cinza, bege e tons neutros discretos. Seus corpos são registrados com forte desfoque de longa exposição, produzindo silhuetas fantasmagóricas suaves, membros borrados e rastros direcionais. Algumas figuras passam perto da câmera nas bordas esquerda e direita, entrando parcialmente no primeiro plano, enquanto outras aparecem mais distantes atrás do sujeito central. A multidão cria sensação de movimento, passagem do tempo e caos visual, sem jamais ocultar o rosto da mulher ou a silhueta principal do traje azul.
-
-COMPOSIÇÃO:
-
-Fotografia vertical de moda de corpo inteiro. A mulher está precisamente centralizada, visível da cabeça às botas, com o traje completo. A câmera fica aproximadamente na altura dos olhos. As figuras desfocadas ao redor criam um enquadramento solto que se estende pelo primeiro plano e pelo fundo. O sujeito central permanece como âncora visual dominante. Preserve amplo espaço negativo na parte superior do fundo e uma composição minimalista sem poluição. A imagem deve ter enquadramento equilibrado, perspectiva natural e layout editorial refinado.
-
-ILUMINAÇÃO:
-
-Luz de estúdio suave e difusa, com uma grande fonte de luz posicionada ligeiramente à esquerda da câmera e preenchimento frontal delicado. O rosto deve ficar uniformemente iluminado, com sombras naturais sutis. O casaco azul-cobalto deve manter uma cor rica e saturada, sem brilho excessivo ou aura artificial. Sombras suaves caem naturalmente sob as botas. As figuras em movimento devem se fundir ao ambiente claro por meio do desfoque. A iluminação deve parecer elegante, controlada, premium e fotográfica, não dramática ou teatral.
-
-PALETA DE CORES:
-
-Predomínio de marfim claro, branco quebrado, cinza frio, bege suave, preto e azul-cobalto vivo. O traje azul-cobalto é a principal afirmação cromática e contrasta fortemente com o estúdio claro e minimalista. As figuras ao fundo devem permanecer dessaturadas e discretas, fazendo o traje azul atrair imediatamente o olhar. Colorização editorial sofisticada, limpa e ligeiramente fria.
-
-TÉCNICA FOTOGRÁFICA:
-
-Fotografia premium de campanha de moda de luxo, direção de arte minimalista contemporânea, estilo editorial de vanguarda e conceito de imobilidade versus movimento. Fotografada com câmera profissional full-frame e lente de 50 mm ou 85 mm, perspectiva ao nível dos olhos, composição vertical de corpo inteiro, profundidade de campo rasa, longa exposição com desfoque de movimento, sujeito central nítido, rastros direcionais suaves nas pessoas, textura de pele realista, dobras naturais, lã altamente detalhada, calçados de couro realistas, granulação sutil de filme, gradações tonais finas e fotorrealismo em alta resolução.
-
-CLIMA E DIREÇÃO DE ARTE:
-
-Confiança silenciosa cercada pelo caos. A mulher permanece perfeitamente imóvel enquanto o mundo se move ao seu redor. Uma ousada declaração de moda monocromática azul dentro de um ambiente claro e minimalista. Sofisticada, distante, poderosa, discreta, contemporânea, artística e atemporal. A imagem deve parecer uma fotografia de uma revista de moda de luxo cara ou de uma campanha internacional.
-
-Evite pele artificial, anatomia distorcida, mãos deformadas, dedos extras, membros duplicados, dobras de roupa artificiais, poluição visual, logotipos visíveis, texto, marca-d'água, saturação excessiva no fundo, iluminação dura, sombras exageradas ou desfoque de movimento no sujeito central.
+Estilo: Supermodelo dos anos 90
+Enquadramento: Plano médio, 85 mm, aparência de filme 35 mm, flash intenso, granulação
+Cabelo/roupa: Jovem na faixa dos 25 anos, cabelo loiro volumoso, brilhante e escovado, minivestido de alfaiataria azul-claro com decote em V sob um blazer branco oversized, contorno labial marrom e scarpins brancos
+Pose/expressão facial: Caminhando em direção à câmera com o quadril projetado para o lado e uma das mãos passando pelo cabelo. Olhar ardente e lábios levemente projetados
+Cenário/iluminação: Fundo infinito liso em cinza-claro, flash direto com sombras bem definidas
+Paleta/enquadramento: Azul-claro, branco e tons de pele quentes. Vertical 3:4.
+Negativo: sem texto, sem marca-d’água, sem assinatura, sem dedos extras, sem aparência de desenho animado.
 ```
 
 </details>
@@ -3336,7 +3281,7 @@ Evite pele artificial, anatomia distorcida, mãos deformadas, dedos extras, memb
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXo7I_Ha8AApp0k.jpg" width="700" alt="Editorial de Moda Azul em Meio ao Movimento">
+<img src="https://image.moge.ai/prompt_media/HX6KdlpaIAAXe-I.jpg" width="700" alt="Retrato com Flash de Supermodelo dos Anos 90">
 </div>
 
 <br>
@@ -3345,75 +3290,63 @@ Evite pele artificial, anatomia distorcida, mãos deformadas, dedos extras, memb
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Shahid Wani](https://x.com/meng_dagg695) | [X / Twitter](https://x.com/meng_dagg695/status/2124075442781245606) | 2026-11-21 |
+| [Antrospike](https://x.com/antrospike) | [X / Twitter](https://x.com/antrospike/status/2125635629685883271) | 2026-11-25 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124075442781245606)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125635629685883271)**
 
 </div>
 
 ---
 
-### No. 43: Campanha Editorial Universal de Streetwear de Alta Moda
+### No. 43: Campanha Avant-Garde de Moda para Badminton
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Transforma uma imagem de referência em um pôster publicitário editorial de streetwear ultrarrealista, preservando a identidade do sujeito ou do produto e adicionando cenário urbano, iluminação cinematográfica e tipografia de revista premium.
+Cria uma campanha publicitária esportiva de luxo com uma atleta profissional reclinada sobre uma gigantesca escultura de peteca em um estúdio verde-escuro com tipografia editorial marcante.
 
 #### 🌟 Prompt
 
-CAMPANHA EDITORIAL UNIVERSAL DE STREETWEAR DE ALTA MODA INSTRUÇÃO PRINCIPAL: Use a imagem enviada como a …
+BADMINTON | CAMPANHA PUBLICITÁRIA DE MODA ESPORTIVA AVANT-GARDE Crie um anúncio extraordinário e sofisticado …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-CAMPANHA EDITORIAL UNIVERSAL DE STREETWEAR DE ALTA MODA
+BADMINTON | CAMPANHA PUBLICITÁRIA DE MODA ESPORTIVA AVANT-GARDE
 
-INSTRUÇÃO PRINCIPAL:
+Crie um anúncio extraordinário e sofisticado de moda esportiva avant-garde que combine badminton profissional, escultura surrealista e fotografia editorial de luxo. O elemento central é uma gigantesca peteca de badminton, dramaticamente ampliada e concebida como uma instalação escultórica monumental, semelhante a uma peça superdimensionada de mobiliário contemporâneo de design.
 
-Use a imagem enviada como a principal referência visual. Identifique automaticamente o sujeito principal, sua aparência, roupas, acessórios, produtos, cores e características distintivas. Transforme-a em uma campanha publicitária editorial de streetwear premium e ultrafotorrealista, inspirada em revistas internacionais de moda e na fotografia comercial de luxo.
+1. ATLETA E POSE
 
-A direção criativa deve se adaptar de forma inteligente ao sujeito enviado, em vez de impor um conceito fixo.
+Apresente uma atleta profissional de badminton casualmente reclinada sobre a superfície curva da enorme peteca. Sua pose deve parecer natural, confiante e vanguardista, com um braço sustentando naturalmente a parte superior do corpo e as pernas posicionadas com elegância sobre a escultura. Mantenha proporções humanas realistas, posicionamento corporal natural e postura atlética autêntica. Ela veste um elegante uniforme profissional de badminton composto por uma camisa esportiva moderna, shorts esportivos pretos, meias esportivas brancas e calçados premium para quadra de badminton. Sua aparência geral deve transmitir a confiança e a elegância de uma campanha de moda esportiva de luxo.
 
-PRESERVAÇÃO DO SUJEITO E DA IDENTIDADE:
+2. ESCULTURA DE PETECA
 
-Preserve a identidade original do sujeito, seus traços faciais, proporções, penteado, tom de pele e detalhes reconhecíveis. Se a referência contiver um produto, mantenha exatamente seu design, formato, identidade de marca, cores e proporções.
+Faça da peteca de badminton superdimensionada o elemento arquitetônico dominante da composição. Sua cabeça arredondada de cortiça deve ter uma superfície refinada e levemente texturizada, enquanto sua grande estrutura de penas brancas deve se projetar para fora em um arranjo dramático e escultórico. Incorpore detalhes realistas nas penas, sombras sutis e proporções cuidadosamente elaboradas. A atleta deve parecer naturalmente integrada à escultura, como se estivesse reclinada sobre uma extraordinária peça de mobiliário contemporâneo.
 
-Eleve a apresentação geral por meio de styling sofisticado, poses confiantes e direção de arte editorial premium, sem alterar desnecessariamente o sujeito original.
+3. TIPOGRAFIA E DESIGN GRÁFICO
 
-COMPOSIÇÃO E AMBIENTE:
+Posicione a enorme palavra "BADMINTON" com destaque na parte superior do fundo, usando tipografia condensada, maiúscula, ousada e superdimensionada. Use uma cor marfim quente ou branco-creme com forte presença editorial. As letras devem ser limpas, nítidas e altamente legíveis, criando uma identidade visual marcante sem competir com a atleta. Inclua um pequeno e sutil gráfico de uma peteca próximo à tipografia como detalhe complementar de design.
 
-Crie uma composição editorial dinâmica usando ângulos de câmera dramáticos, poses naturais e perspectiva cuidadosamente controlada. Posicione o sujeito principal ou o produto em destaque de forma proeminente no primeiro plano.
+4. AMBIENTE E FUNDO
 
-Crie um ambiente urbano complementar com arquitetura de concreto, ruas da cidade, texturas industriais, escadarias, entradas de metrô ou grafites discretos, de acordo com o que melhor combinar com a referência. Mantenha o ambiente autêntico e visualmente envolvente.
+Posicione toda a composição em um sofisticado estúdio verde queimado profundo, com um rico fundo verde-floresta. O ambiente deve parecer um estúdio premium de fotografia publicitária, e não uma quadra convencional de badminton. Use um piso espelhado, brilhante e altamente polido que produza belos reflexos da atleta, da escultura de peteca e da iluminação do estúdio. Mantenha o fundo minimalista e sem elementos desnecessários para enfatizar a instalação monumental.
 
-TIPOGRAFIA EDITORIAL E DESIGN GRÁFICO:
+5. ILUMINAÇÃO E ESTÉTICA VISUAL
 
-Crie a imagem como um anúncio premium de uma revista internacional de moda.
+Use iluminação cinematográfica de estúdio com realces cuidadosamente controlados, sombras direcionais suaves e reflexos sutis. Ilumine a escultura branca de peteca para enfatizar suas texturas e estrutura tridimensional, preservando belos tons de pele e detalhes realistas dos tecidos. Introduza profundidade atmosférica sutil e uma gradação de cores sofisticada para obter a aparência refinada de uma campanha de luxo.
 
-Use manchetes grandes em letras maiúsculas, fortes e condensadas, tipografia serifada itálica elegante, pequenos rótulos editoriais, detalhes da coleção e slogans publicitários curtos. Integre a tipografia naturalmente ao redor e atrás do sujeito, criando profundidade e um layout sofisticado de revista.
+6. DIREÇÃO DE ARTE FINAL
 
-Gere uma identidade editorial fictícia adequada quando apropriado. Evite alterar logotipos de produtos existentes ou introduzir identidades de marcas não relacionadas. Garanta que o texto esteja escrito corretamente e visualmente equilibrado.
+A imagem final deve se assemelhar a uma campanha publicitária de moda esportiva de luxo reconhecida internacionalmente, combinando fotografia de moda avant-garde, escultura monumental de produto, direção criativa surrealista e design gráfico contemporâneo. Mantenha fotorrealismo excepcional, anatomia precisa, materiais realistas, composição sofisticada e qualidade de fotografia comercial profissional.
 
-FOTOGRAFIA E ILUMINAÇÃO:
-
-Use fotografia de moda urbana de alto nível com estética editorial de lente de 35 mm, iluminação natural dramática, sombras realistas, detalhes nítidos, texturas autênticas, granulação sutil de filme e gradação de cores comercial profissional.
-
-COR E ESTILO VISUAL:
-
-Derive a paleta de cores da referência enviada. Use tons complementares com marcantes detalhes em vermelho-carmesim quando apropriado, equilibrados por pretos de carvão, cinzas urbanos suaves e tipografia branca limpa. Mantenha contraste cinematográfico e cores realistas.
-
-RESULTADO FINAL:
-
-Crie um pôster editorial vertical 3:4 de streetwear de luxo, ultrafotorrealista, com tipografia premium de revista, atmosfera urbana autêntica, detalhes realistas do produto e composição publicitária profissional.
-
-IMPORTANTE: Toda decisão criativa deve complementar a referência enviada. Preserve as características definidoras do sujeito e faça com que o resultado final pareça uma campanha internacional de moda autêntica e fotografada profissionalmente — não um modelo genérico de IA, uma ilustração digital ou uma colagem fotográfica comum.
+SAÍDA: Proporção quadrada 1:1, atleta de corpo inteiro, peteca escultórica superdimensionada, tipografia BADMINTON dominante, composição editorial equilibrada, texturas ultradetalhadas, iluminação cinematográfica e acabamento publicitário premium. Sem marca-d'água, sem objetos desnecessários, sem anatomia distorcida ou detalhes de aparência artificial.
 ```
 
 </details>
@@ -3421,7 +3354,7 @@ IMPORTANTE: Toda decisão criativa deve complementar a referência enviada. Pres
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HWqVu-HaUAEMpNQ.jpg" width="700" alt="Campanha Editorial Universal de Streetwear de Alta Moda">
+<img src="https://image.moge.ai/prompt_media/HXynCLFbYAEgWKv.jpg" width="700" alt="Campanha Avant-Garde de Moda para Badminton">
 </div>
 
 <br>
@@ -3430,55 +3363,35 @@ IMPORTANTE: Toda decisão criativa deve complementar a referência enviada. Pres
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2119671234552008863) | 2026-11-09 |
+| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2124756790143488011) | 2026-11-23 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2119671234552008863)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124756790143488011)**
 
 </div>
 
 ---
 
-### No. 44: Pôster Díptico Retrô Japonês
+### No. 44: Objeto Surreal Formado por Material
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Transforma uma fotografia em um pôster díptico vertical que combina a imagem original com uma releitura em ilustração plana retrô japonesa, tipografia editorial e elementos gráficos serigráficos.
+Cria uma fotografia surreal premium de estúdio na qual um único objeto fornece continuamente o material que forma um sujeito inesperado e coerente.
 
 #### 🌟 Prompt
 
-Transforme a fotografia enviada em um pôster díptico vertical no formato 3:4, dividido horizontalmente em …
+Crie uma fotografia de estúdio surrealista premium em formato quadrado, na qual UM [OBJETO DE ORIGEM] forneça …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Transforme a fotografia enviada em um pôster díptico vertical no formato 3:4, dividido horizontalmente em duas seções de mesma altura.
-
-Metade superior — Fotografia original
-
-Preserve fielmente a fotografia original, mantendo sua qualidade fotográfica autêntica, composição, cores, iluminação e detalhes do tema. Não adicione nenhum texto.
-
-Metade inferior — Ilustração plana retrô japonesa
-
-Reinterprete a mesma cena em um estilo de ilustração plana retrô japonesa, com contornos pretos grossos e arredondados, uma paleta de cores limitada e preenchimentos de cores sólidas e planas.
-
-Atrás do tema principal, incorpore uma composição densa de bolinhas pretas e brancas com aparência de serigrafia, nitidamente definidas, de tamanho uniforme e espaçamento consistente.
-
-Gere de forma independente um título significativo em inglês, com 2 a 4 palavras, e um texto de apoio complementar inspirado no conteúdo visual e na atmosfera da fotografia. Use tipografia ultrafina e um layout editorial assimétrico. Evite modelos de design repetitivos ou predefinidos.
-
-A ilustração, a tipografia e os símbolos gráficos devem ocupar coletivamente cerca de 70% da seção inferior, deixando o espaço restante como uma área negativa ampla e intencional.
-
-Incorpore uma quantidade moderada de elementos gráficos temáticos que complementem o tema e fortaleçam a narrativa visual.
-
-Estética visual: design gráfico vintage japonês, ilustração editorial retrô, contornos arredondados e marcantes, estética de serigrafia, composição minimalista, narrativa visual lúdica e tipografia sofisticada.
-
-Evite: logotipos de premiações, gradientes, efeitos 3D, decoração excessiva e layouts genéricos baseados em modelos.
+Crie uma fotografia de estúdio surrealista premium em formato quadrado, na qual UM [OBJETO DE ORIGEM] forneça visivelmente [MATERIAL], formando UM [SUJEITO INESPERADO]. Exemplo: um carretel de madeira alimenta um fio contínuo azul-cobalto que se transforma em uma baleia-jubarte suspensa no ar, feita de fibras têxteis enroladas. Mantenha o fio conectado, a anatomia coerente e todas as nadadeiras, a cauda e o carretel dentro do enquadramento. Superfície marfim, luz lateral suave, detalhes táteis e sombras delicadas. Sem pessoas, marcas reais ou manchete. Pequeno “Ksa8Turky” no canto inferior direito. Obra de arte deliberadamente impossível criada por IA.
 ```
 
 </details>
@@ -3486,7 +3399,7 @@ Evite: logotipos de premiações, gradientes, efeitos 3D, decoração excessiva 
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYCw9dtacAAcpEY.jpg" width="700" alt="Pôster Díptico Retrô Japonês">
+<img src="https://image.moge.ai/prompt_media/HYWLTTyXIAACqY2.jpg" width="700" alt="Objeto Surreal Formado por Material">
 </div>
 
 <br>
@@ -3495,13 +3408,13 @@ Evite: logotipos de premiações, gradientes, efeitos 3D, decoração excessiva 
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2125896985832288732) | 2026-11-26 |
+| [‏Turky](https://x.com/ksa8Turky) | [X / Twitter](https://x.com/ksa8Turky/status/2127553265789554730) | 2026-12-01 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125896985832288732)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127553265789554730)**
 
 </div>
 
@@ -3585,23 +3498,71 @@ REGRAS ESTRITAS: apenas 9:16, fundo grunge branco-sujo, apenas um logo inflado p
 
 ---
 
-### No. 46: Pôster Tipográfico Surreal de Bom Dia
+### No. 46: Pôster de Exposição de Arte Japonesa
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster minimalista e surreal de bom dia, com uma mulher integrada à tipografia monumental, luz solar quente, sombras botânicas e pássaros.
+Cria um sofisticado pôster de exposição que combina pintura tradicional japonesa, Kanji em grande escala, tipografia editorial contemporânea e informações museológicas completas.
 
 #### 🌟 Prompt
 
-Um pôster tipográfico minimalista e surreal. Uma parede de gesso em tom pêssego quente sob a luz baixa do …
+【Tema da Exposição】: 【Título em Japonês】: 【Título em Inglês】: 【Obra Principal】: 【Paleta de Cores】: 【Detalhes …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Um pôster tipográfico minimalista e surreal. Uma parede de gesso em tom pêssego quente sob a luz baixa do início da manhã. A palavra gigante "Morning", em uma fonte serifada de terracota profundo, atravessa o centro do quadro. Uma mulher está atrás da palavra, de modo que as letras se sobrepõem ao seu corpo dos ombros para baixo: algumas letras ficam à sua frente, enquanto ela apoia o ombro nu e a cabeça sobre o "r", com os olhos fechados e sorrindo em direção à luz. Sua silhueta e uma cortina translúcida projetam sombras longas e suaves sobre a parede, e essas sombras se transformam em trepadeiras de glória-da-manhã, com dois pequenos tentilhões pousados nos caules formados pelas sombras. Acima, em minúsculas letras maiúsculas com espaçamento amplo: "GOOD". Tipografia integrada e intencionalmente desenhada, não simplesmente colada. Paleta: pêssego, terracota, luz solar ocre e sombras azul-crepúsculo. Elegante e sedutor, sem nunca ser explícito. Sombras nítidas, granulação suave, amplo espaço negativo e acabamento sofisticado e profissional. Nenhum outro texto, nenhum logotipo e nenhuma marca-d'água.
+【Tema da Exposição】:
+【Título em Japonês】:
+【Título em Inglês】:
+【Obra Principal】:
+【Paleta de Cores】:
+【Detalhes da Exposição】:
+【Proporção】: 9:16
+
+Crie um sofisticado pôster de exposição de arte japonesa que combine pintura tradicional japonesa com design gráfico editorial contemporâneo.
+
+Direção de Arte
+
+Inspire-se nas xilogravuras ukiyo-e, nas pinturas decorativas da escola Rinpa, nos pergaminhos japoneses clássicos e na caligrafia tradicional. Selecione a técnica artística mais adequada ao tema da exposição.
+
+Combine obras clássicas detalhadas com tipografia ousada, composição assimétrica, contrastes dramáticos de escala e layouts refinados de exposições museológicas.
+
+Composição e Tipografia
+
+Use Kanji japoneses em tamanho ampliado como elemento visual dominante, com caligrafia expressiva a pincel ou tipografia elegante no estilo Mincho.
+
+Integre a obra diretamente à tipografia por meio de sobreposições, máscaras, molduras, espaço negativo e composição em camadas. Permita que alguns caracteres ultrapassem as bordas do pôster, preservando a legibilidade.
+
+Combine tipografia japonesa vertical com elegantes letras serifadas em inglês, linhas divisórias finas e grades editoriais estruturadas.
+
+Arte Tradicional
+
+Crie ilustrações tradicionais ricamente detalhadas, com linhas finas e contínuas, padrões decorativos autênticos, formas coerentes e cores chapadas em camadas.
+
+Mantenha uma hierarquia visual clara entre os temas dominantes, as ilustrações de apoio e os detalhes do fundo.
+
+Cor e Textura
+
+Use uma paleta refinada inspirada em pigmentos japoneses tradicionais, incluindo índigo, vermelhão, preto de tinta, ouro antigo, verde suave e marfim.
+
+Mantenha contrastes de cor intensos, fibras sutis de papel washi, texturas de impressão fosca e delicados detalhes de tinta de xilogravura. Evite envelhecimento excessivo, manchas ou desgaste artificial.
+
+Informações da Exposição
+
+Inclua um sistema completo de informações no estilo museológico: título da exposição em japonês, título em inglês, subtítulo, descrição curatorial, datas da exposição, local e organizador.
+
+Organize as informações com densidade rica, porém controlada, espaçamento preciso e hierarquia tipográfica clara. Todo o texto deve ser significativo e correto. Não invente vínculos com instituições reais.
+
+Resultado Final
+
+Um pôster de exposição de arte japonesa visualmente marcante e profissionalmente projetado, equilibrando a riqueza da arte clássica com tipografia contemporânea e sofisticação editorial.
+
+Forte impacto em miniatura, detalhes complexos quando observado de perto, estética autêntica de impressão e informações completas da exposição.
+
+Sem textos sem sentido, numeração aleatória, marcas-d’água, mockups ou efeitos de CGI.
 ```
 
 </details>
@@ -3609,7 +3570,7 @@ Um pôster tipográfico minimalista e surreal. Uma parede de gesso em tom pêsse
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXFD_6RaMAAjuBh.jpg" width="700" alt="Pôster Tipográfico Surreal de Bom Dia">
+<img src="https://image.moge.ai/prompt_media/HX5fjDpbsAAAKNe.jpg" width="700" alt="Pôster de Exposição de Arte Japonesa">
 </div>
 
 <br>
@@ -3618,35 +3579,35 @@ Um pôster tipográfico minimalista e surreal. Uma parede de gesso em tom pêsse
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Syed Abuthahir ∞](https://x.com/abulu8) | [X / Twitter](https://x.com/abulu8/status/2121552839466254497) | 2026-11-14 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2125241180086763976) | 2026-11-24 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2121552839466254497)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125241180086763976)**
 
 </div>
 
 ---
 
-### No. 47: Ilustração de Marcos Urbanos em Azul e Marfim
+### No. 47: O plano do cachorro no café da manhã
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma ilustração arquitetônica vertical de um marco urbano, com proporções realistas, blocos de cor azul-escuro e marfim, detalhes lineares delicados e textura fosca de impressão em papel.
+Cria uma ilustração de livro infantil calorosa e bem-humorada de um casal preparando panquecas em uma cozinha caótica enquanto seu cachorro tenta roubar comida.
 
 #### 🌟 Prompt
 
-【Local e cena】, ilustração vertical 3:4 de arquitetura urbana. Use azul-escuro e marfim quente como cores …
+Uma ilustração de livro infantil em estilo cartoon, desenhada à mão, hilária e comovente, mostrando um jovem …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-【Local e cena】, ilustração vertical 3:4 de arquitetura urbana. Use azul-escuro e marfim quente como cores principais, com pequenos toques de vermelho-cinábrio. Empregue grandes blocos de cor bem definidos para separar as áreas iluminadas e sombreadas dos edifícios, e linhas extremamente finas para representar caixilhos de janelas, grades e juntas dos tijolos. Mantenha proporções arquitetônicas realistas e uma profundidade com leve efeito de compressão de lente teleobjetiva, acrescentando minúsculos pedestres entre as ruas. Cubra toda a imagem com uma textura de papel leve e uniforme, criando a aparência de uma impressão colorida fosca.
+Uma ilustração de livro infantil em estilo cartoon, desenhada à mão, hilária e comovente, mostrando um jovem casal vivendo uma manhã de café da manhã caótica em sua cozinha aconchegante. Uma mulher loira e adorável, com o cabelo bagunçado e óculos redondos enormes, mistura alegremente a massa de panqueca em uma tigela grande. Ao lado dela, um homem barbudo de aparência engraçada, usando um avental vermelho, vira uma panqueca em uma frigideira e parece completamente chocado enquanto ela voa bem alto. O cachorro fofo e travesso do casal tenta roubar comida da bancada às escondidas, com uma expressão inocente, porém suspeita. Farinha espalhada por toda parte, leite derramado, cascas de ovos quebradas, morangos, mirtilos e uma pilha de panquecas sobre a mesa. A cozinha inteira parece hilariamente bagunçada. Expressões faciais exageradas, personagens de cartoon expressivos, narrativa dinâmica, belos contornos de lápis desenhados à mão, texturas suaves de aquarela e guache, luz solar quente entrando pela janela da cozinha, armários em tom verde-azulado, atmosfera aconchegante, cenário detalhado, composição cinematográfica de livro ilustrado, ilustração com qualidade de filme de animação e charmosos detalhes de esboço imperfeito. Composição horizontal em proporção 4:3.
 ```
 
 </details>
@@ -3654,7 +3615,7 @@ Cria uma ilustração arquitetônica vertical de um marco urbano, com proporçõ
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYDiEUva8AEpGlT.jpg" width="700" alt="Ilustração de Marcos Urbanos em Azul e Marfim">
+<img src="https://image.moge.ai/prompt_media/HYlxSyqasAEPoP3.jpg" width="700" alt="O plano do cachorro no café da manhã">
 </div>
 
 <br>
@@ -3663,35 +3624,56 @@ Cria uma ilustração arquitetônica vertical de um marco urbano, com proporçõ
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [沐阳](https://x.com/yyyole) | [X / Twitter](https://x.com/yyyole/status/2125953318430380246) | 2026-11-26 |
+| [Cherry](https://x.com/hey_am_cherry) | [X / Twitter](https://x.com/hey_am_cherry/status/2128356878086512755) | 2026-12-03 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125953318430380246)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128356878086512755)**
 
 </div>
 
 ---
 
-### No. 48: Retrato ao Vento com Olhos Âmbar
+### No. 48: Capa Escultural de Revista de Beleza
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria um retrato fotográfico intimista de uma jovem contemplativa, com cabelos ao vento, luz natural lateral suave e sombras profundas e atmosféricas.
+Cria uma capa editorial de beleza ultrarrealista com um retrato parcialmente oculto por camadas arquitetônicas de papel fosco, composição assimétrica e tipografia suíça sofisticada.
 
 #### 🌟 Prompt
 
-Um retrato espontâneo em close-up de uma jovem com olhos castanho-âmbar quentes, textura natural da pele, …
+Crie uma capa contemporânea e luxuosa de revista de beleza com [SUJEITO PRINCIPAL] ao lado de [SUJEITO …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Um retrato espontâneo em close-up de uma jovem com olhos castanho-âmbar quentes, textura natural da pele, sardas suaves sobre o nariz e as bochechas e uma expressão calma e contemplativa enquanto olha ligeiramente para fora da câmera. Seus longos cabelos castanho-escuros são levados pelo vento, com fios finos e soltos atravessando o rosto e captando a luz. Uma luz natural suave e direcional vinda da janela ilumina um lado do rosto, criando realces delicados e sombras profundas e melancólicas contra um fundo escuro e suavemente desfocado, com um vislumbre da borda luminosa de uma janela no extremo esquerdo. Ela veste uma blusa simples e escura de gola redonda, fotografada com pouca profundidade de campo, granulação natural semelhante à de filme e detalhes fotográficos realistas.
+Crie uma capa contemporânea e luxuosa de revista de beleza com [SUJEITO PRINCIPAL] ao lado de [SUJEITO SECUNDÁRIO], explorando visualmente [CONCEITO] por meio de elegância arquitetônica, minimalismo escultural e direção de arte editorial de vanguarda.
+
+Desenvolva uma composição assimétrica usando superfícies de papel fosco [COR], grandes e sobrepostas, com uma abertura escultural em forma de crescente que revele abaixo um retrato de beleza íntimo e fotorrealista. Exponha seletivamente o olhar expressivo, a sobrancelha esculpida, a maçã do rosto, o nariz e os lábios do sujeito, enquanto oculta os demais traços faciais atrás das camadas arquitetônicas.
+
+Inclua mãos posicionadas com elegância, interagindo naturalmente com as bordas do papel, [DESIGN DE UNHAS] sofisticado, [MAQUIAGEM] luxuosa e [PENTEADO] cuidadosamente elaborado.
+
+Introduza o sujeito secundário na parte inferior da abertura, estabelecendo uma conexão visual significativa com o sujeito principal. Preserve anatomia autêntica, texturas realistas e proporções naturais.
+
+Use iluminação de estúdio suave e direcional, textura de pele realista, realces cosméticos luminosos, sombras atmosféricas, profundidade física sutil e fotografia editorial premium.
+
+Mantenha uma paleta de cores harmoniosa e restrita de [PALETA DE CORES], com acabamentos de papel fosco, tons cosméticos complementares e contraste fotográfico refinado.
+
+TIPOGRAFIA E LAYOUT
+Seção esquerda: Manchete experimental superdimensionada "[MANCHETE]", combinando tipografia condensada fina com letras maiúsculas extranegritas.
+Abaixo da manchete: Pequeno texto de categoria "[CATEGORIA]" e uma descrição editorial sofisticada "[DESCRIÇÃO]".
+Canto superior direito: Informações mínimas da publicação "[EDIÇÃO]".
+Seção inferior direita: Título editorial elegante "[TÍTULO]" e uma declaração poética em várias linhas "[SLOGAN]".
+Design gráfico suíço contemporâneo, camadas esculturais de papel, espaço negativo arquitetônico, hierarquia tipográfica precisa, equilíbrio visual assimétrico, texturas sutis de impressão em relevo e estética sofisticada de revista de moda colecionável.
+
+Sem anatomia distorcida, decorações desnecessárias, tipografia aleatória, suavização artificial da pele ou efeitos visuais excessivos.
+
+Composição vertical 3:4, ultrafotorrealista, resolução ultra-alta e qualidade editorial premium pronta para impressão.
 ```
 
 </details>
@@ -3699,7 +3681,7 @@ Um retrato espontâneo em close-up de uma jovem com olhos castanho-âmbar quente
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXklIhcWwAAXe_N.jpg" width="700" alt="Retrato ao Vento com Olhos Âmbar">
+<img src="https://image.moge.ai/prompt_media/HXrKl5ZbQAATWjU.jpg" width="700" alt="Capa Escultural de Revista de Beleza">
 </div>
 
 <br>
@@ -3708,50 +3690,37 @@ Um retrato espontâneo em close-up de uma jovem com olhos castanho-âmbar quente
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Minahil](https://x.com/Minahil42298354) | [X / Twitter](https://x.com/Minahil42298354/status/2123769541272510715) | 2026-11-20 |
+| [kold Coffee](https://x.com/sipteaandcoffee) | [X / Twitter](https://x.com/sipteaandcoffee/status/2124234296877809889) | 2026-11-21 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2123769541272510715)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124234296877809889)**
 
 </div>
 
 ---
 
-### No. 49: Campanha Esportiva de Perspectiva Extrema
+### No. 49: Pôster minimalista de lançamento de primavera
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Cria pôsteres publicitários esportivos premium em que equipamentos monumentais dominam o primeiro plano enquanto atletas em ação recuam na profundidade, acompanhados por tipografia ousada e uma faixa atmosférica de cor única.
+Cria um pôster vertical de lançamento de primavera com o caractere chinês “生” em escala monumental, amplo espaço negativo, tipografia editorial e um único destaque em verde-esmeralda.
 
 #### 🌟 Prompt
 
-Pôster premium de campanha esportiva, [PROPORÇÃO], fotografia em sangria total. Salto extremo de escala entre …
+Use uma enorme forma tipográfica cortada em meio a um espaço negativo extremo como o primeiro acontecimento …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Pôster premium de campanha esportiva, [PROPORÇÃO], fotografia em sangria total.
+Use uma enorme forma tipográfica cortada em meio a um espaço negativo extremo como o primeiro acontecimento visual: amplie o texto principal ou o símbolo temático para além dos limites da composição, revelando apenas partes de sua estrutura preta e espessa, de modo que a forma tipográfica pressione um dos lados da imagem como um elemento arquitetônico. Mantenha o lado oposto amplo, branco e arejado, com uma pequena quantidade de informações verticais finas e estreitas, marcas minúsculas e frases curtas, criando um contraste acentuado entre a grande massa e os pequenos dados. Limite as cores principais ao branco do papel, preto intenso e vermelho-vermilhão altamente saturado. Introduza o vermelho como um círculo sólido, semicírculo ou disco solar listrado, simultaneamente ocultando e sustentando o elemento preto principal. Faça algumas linhas diagonais paralelas se estenderem a partir da borda do círculo para criar o ritmo de um pôster impresso. O sistema tipográfico deve enfatizar uma forte divisão entre pesos: o caractere principal deve ter traços pretos pesados, geométricos e de bordas rígidas, com cantos levemente rombos, mas contornos firmes; o texto fino deve ser alto, estreito, contido e composto com espaçamento ampliado entre letras. Permita a coexistência de texto horizontal e vertical, transformando a direção de leitura em um eixo da composição. Todos os elementos devem parecer precisamente diagramados sobre uma folha plana, sem perspectiva espacial nem sombras decorativas. Use bordas limpas, preto sólido, vermelho chapado e texto cinza extremamente leve. Preserve pequenas quantidades de desalinhamento, corte, sobreposição e pontos isolados no espaço negativo, para que o novo conteúdo ainda resulte em um pôster de identidade de marca sereno, moderno e inspirado na impressão oriental.
 
-Salto extremo de escala entre o primeiro plano e o fundo: [EQUIPAMENTO] ocupa o primeiro plano, enorme e nítido, ainda fisicamente conectado ao atleta, que aparece pequeno e recua na profundidade. [ATLETA + AÇÃO].
-
-Título monumental em branco, com fonte sans-serif oblíqua e extrapesada, "[TÍTULO]", atravessando a área superior. O atleta pode sobrepor algumas letras, mas todas as palavras devem permanecer legíveis. Adicione um pequeno rótulo de série e uma linha curta de apoio na mesma tipografia. Nenhum outro texto.
-
-As bordas quase pretas se abrem para uma única faixa atmosférica luminosa em [MATIZ] atrás da ação. Desfoque de movimento direcional e rastros coloridos transmitem a força; o ponto de contato preserva seus detalhes.
-
-Composição fotográfica comercial limpa, sem granulação ou meio-tom. Material realista no equipamento: [MATERIAL]. Todas as roupas e todos os equipamentos devem ser lisos e sem identificação: sem logotipos, números, etiquetas ou adesivos.
-
-Retrato: equipamento no primeiro plano inferior, atleta no centro do quadro e título na área superior escura. Paisagem: recomponha a cena, não faça apenas um recorte.
-
-01 DOMINE O AR — bola de vôlei em primeiro plano, atacante no meio do salto. Magenta.
-02 LIBERE A POTÊNCIA — disco com aro prateado, lançador em posição de torção. Turquesa.
-03 LEIA A PISTA — duas pontas de esqui, esquiador inclinado na curva. Azul glacial.
-04 DITE O RITMO — raquete preta, bola logo após sair de sua face. Cítrico.
+Transforme-o em um pôster de lançamento de novos produtos para a primavera. Use branco-papel, preto intenso e verde-esmeralda altamente saturado para manter uma linguagem cromática com um único acento forte. Um enorme caractere chinês “生” deve subir a partir do canto inferior direito e ultrapassar os limites da composição. Posicione um semicírculo verde-esmeralda entre a parte interna do caractere e a borda. Deixe no canto superior esquerdo uma área de respiro quase vazia. Organize as pequenas informações do lançamento em camadas horizontais e use linhas verticais curtas para conduzir o olhar até o elemento principal. Aplique ao título um corte em escala monumental no canto inferior direito, alinhe o subtítulo pelo mesmo início no canto superior esquerdo e deixe a marca flutuar isoladamente na região central. Formato vertical 9:16.
 ```
 
 </details>
@@ -3759,7 +3728,7 @@ Retrato: equipamento no primeiro plano inferior, atleta no centro do quadro e t�
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HVjiIcnXsAASpUg.jpg" width="700" alt="Campanha Esportiva de Perspectiva Extrema">
+<img src="https://image.moge.ai/prompt_media/HXkehMBakAAUWsM.jpg" width="700" alt="Pôster minimalista de lançamento de primavera">
 </div>
 
 <br>
@@ -3768,37 +3737,89 @@ Retrato: equipamento no primeiro plano inferior, atleta no centro do quadro e t�
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2114718703216660837) | 2026-10-26 |
+| [小小东](https://x.com/xiaoxiaodong) | [X / Twitter](https://x.com/xiaoxiaodong/status/2123762573837504541) | 2026-11-20 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2114718703216660837)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2123762573837504541)**
 
 </div>
 
 ---
 
-### No. 50: Elementos de pôster ganham vida
+### No. 50: Díptico: Da Observação ao Conhecimento
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster esportivo conceitual no qual um elemento gráfico plano se desprende do papel e se transforma em um objeto 3D sólido, em escala humana, tocado por um atleta fotorrealista.
+Transforma uma fotografia em um pôster editorial educativo dividido entre a realidade observada e sua interpretação conceitual por meio de retícula, diagramas e tipografia minimalista.
 
 #### 🌟 Prompt
 
-Palavra: "[PALAVRA]". [ATLETA + AÇÃO]. O [ELEMENTO PLANO] impresso no pôster se desprende do papel e se …
+DÍPTICO CONCEITUAL Transforme a fotografia enviada em um pôster editorial minimalista, intelectual e …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Palavra: "[PALAVRA]". [ATLETA + AÇÃO]. O [ELEMENTO PLANO] impresso no pôster se desprende do papel e se transforma em um objeto 3D sólido e pesado, em escala humana, com espessura real e uma sombra projetada realista. Parte dele permanece plana e impressa, e o papel apresenta um recorte limpo no local de onde ele se desprendeu. O atleta é fotorrealista e toca fisicamente o objeto sólido. Fundo: um pôster esportivo plano impresso em papel branco-quente, pontos de meio-tom em tinta, textura de impressão sutil e apenas rosa-choque, azul-cobalto e preto. Uma única palavra enorme em uma fonte sem serifa condensada, escrita exatamente como fornecida. Nenhum outro texto, nenhum logotipo. Vertical 9:16.
+DÍPTICO CONCEITUAL
 
-Elementos para experimentar: uma letra da palavra · pontos de meio-tom · uma linha de pista · uma linha de quadra
+Transforme a fotografia enviada em um pôster editorial minimalista, intelectual e vertical, na proporção 3:4, em formato de díptico, explorando a relação entre realidade visual, interpretação simbólica e conhecimento humano. Divida a composição horizontalmente em duas seções exatamente iguais (50% cada), sem bordas, sombras ou linhas divisórias.
+
+O pôster deve comunicar um conceito educativo significativo, em vez de apresentar apenas uma transformação decorativa da fotografia.
+
+Metade superior — Realidade e observação
+
+Preserve o tema, a composição, as cores, a iluminação, as texturas e a atmosfera emocional da fotografia original.
+Permita apenas cortes mínimos para acomodar o layout.
+Apresente a fotografia como evidência visual da realidade, representando aquilo que o olho humano observa.
+Não inclua tipografia, ilustrações ou sobreposições gráficas.
+
+Metade inferior — Conhecimento e interpretação conceitual
+
+Analise a fotografia para identificar seu significado científico, psicológico, filosófico, cultural ou ambiental subjacente.
+Isole o tema principal e remova o fundo original.
+Reconstrua o tema com pontos circulares de retícula em azul-cobalto (#1756A9), simbolizando a transformação da informação visual em conhecimento estruturado.
+Coloque o tema sobre um fundo de papel branco-creme quente (#F8F2E7).
+Dimensione o tema para ocupar aproximadamente 35–45% da largura e 30–40% da altura da seção.
+Adicione de 4 a 7 quadrados geométricos amarelo-vivo (#FFD21F), representando conceitos relevantes como percepção, memória, evolução, tempo, energia, comportamento humano ou sistemas interconectados.
+Organize esses quadrados por meio de deslocamentos intencionais, transparências e efeitos de impressão sobreposta.
+Incorpore diagramas científicos sutis, padrões microscópicos, linhas de medição, setas direcionais, pontos de dados abstratos ou estruturas anatômicas apenas quando forem conceitualmente relevantes.
+Use anotações delicadas para explicar a relação entre o tema e seu significado mais profundo.
+Cada elemento gráfico deve cumprir uma função intelectual, e não apenas decorativa.
+
+Tipografia e mensagem educativa
+
+Crie um título original, instigante, em inglês, com 2 a 4 palavras em letras maiúsculas, baseado no significado mais profundo da fotografia.
+
+Use uma elegante fonte serifada Didone em azul-cobalto, acompanhada de uma breve afirmação educativa que revele um fato interessante, uma reflexão filosófica ou um princípio científico associado ao tema.
+
+Possíveis direções conceituais:
+
+THE ARCHITECTURE OF LIFE — Estruturas biológicas e a inteligência da natureza.
+THE SCIENCE OF SEEING — Como a percepção transforma a luz em significado.
+ANATOMY OF MEMORY — Como as experiências moldam a identidade humana.
+THE GEOMETRY OF NATURE — Padrões matemáticos ocultos nas formas orgânicas.
+BEYOND THE VISIBLE — Os sistemas invisíveis que moldam nosso mundo observável.
+THE LANGUAGE OF SILENCE — Comunicação não verbal e percepção emocional.
+ORDER WITHIN CHAOS — O surgimento de estrutura a partir da complexidade.
+
+Direção visual
+
+Combine design editorial suíço, minimalismo japonês, livros científicos antigos, filosofia visual da Bauhaus, gráficos de exposições contemporâneas de museus e design conceitual de informação. Use tipografia refinada, cores contidas, texturas sutis de impressão risográfica, precisão matemática e amplo espaço negativo.
+
+Princípio criativo final
+
+A metade superior mostra o que vemos.
+
+A metade inferior explica o que isso significa.
+
+O pôster inteiro deve parecer uma página de uma revista educativa de vanguarda ou de uma exposição contemporânea de ciência e filosofia: visualmente sofisticado, intelectualmente estimulante, simbolicamente rico e capaz de ensinar ao observador algo inesperado por meio de uma única composição.
+
+Evite frases motivacionais genéricas, decoração geométrica sem significado, fatos científicos inventados, excesso de texto, gradientes, efeitos 3D e modelos repetitivos. Adapte automaticamente o conceito educativo, o simbolismo, a tipografia e a linguagem gráfica a cada fotografia enviada.
 ```
 
 </details>
@@ -3806,7 +3827,7 @@ Elementos para experimentar: uma letra da palavra · pontos de meio-tom · uma l
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HX-f26jXEAAHWkx.jpg" width="700" alt="Elementos de pôster ganham vida">
+<img src="https://image.moge.ai/prompt_media/HYT-Jvha8AAx6gS.jpg" width="700" alt="Díptico: Da Observação ao Conhecimento">
 </div>
 
 <br>
@@ -3815,13 +3836,13 @@ Elementos para experimentar: uma letra da palavra · pontos de meio-tom · uma l
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2125593944264159318) | 2026-11-25 |
+| [kold Coffee](https://x.com/sipteaandcoffee) | [X / Twitter](https://x.com/sipteaandcoffee/status/2127108231008850187) | 2026-11-29 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125593944264159318)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127108231008850187)**
 
 </div>
 
@@ -3886,92 +3907,70 @@ NEGATIVO: forma alterada, proporções distorcidas, texto, elementos extras, con
 
 ---
 
-### No. 52: Capa Editorial de Esportes Urbanos
+### No. 52: Pôster Experimental de Exposição de Cultura Oriental
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma capa vertical de revista de esportes urbanos com ação atlética realista, perspectiva ultra-ampla extrema, elemento de primeiro plano ampliado e tipografia de grafite desenhada à mão.
+Cria um pôster vertical sofisticado para uma exposição de arte e cultura oriental, combinando objetos históricos, tipografia chinesa monumental, composição editorial densa e texturas realistas.
 
 #### 🌟 Prompt
 
-[ESPORTE]: {Skate / BMX / Breaking / Basquete de rua / Parkour} [PUBLICAÇÃO]: {Nome da revista ou marca} …
+Crie um pôster vertical 9:16 para uma exposição contemporânea de arte e cultura oriental, com qualidade de um …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-[ESPORTE]: {Skate / BMX / Breaking / Basquete de rua / Parkour}
-[PUBLICAÇÃO]: {Nome da revista ou marca}
-[ATLETA]: {Idade, gênero, aparência e roupa}
-[AÇÃO]: {Movimento específico ou momento esportivo}
-[ELEMENTO DE PRIMEIRO PLANO]: {Skate / Bola de basquete / Roda de bicicleta / Parte do corpo / Equipamento}
-[LOCAL]: {Pista de skate urbana / Quadra de basquete / Praça de concreto / Rua da cidade}
-[MANCHETE PRINCIPAL]: {Título em inglês}
-[TEXTO DE APOIO]: {Duas frases curtas em inglês}
-[SEÇÕES EDITORIAIS]: {Dois títulos de seção e suas descrições}
-[PALETA DE CORES]: {2–3 cores principais + 1 cor de destaque}
-[PROPORÇÃO]: 9:16
+Crie um pôster vertical 9:16 para uma exposição contemporânea de arte e cultura oriental, com qualidade de um estúdio profissional de design.
 
-Crie uma capa editorial de revista de esportes urbanos de alto impacto, com fotografia urbana autêntica e design gráfico arrojado.
+【Tema da exposição】: insira o tema
+【Título principal em chinês】: insira o título
+【Título principal em inglês】: insira o título em inglês
+【Objeto artístico central】: escultura, peça de bronze, cerâmica, paisagem em tinta chinesa etc.
+【Tratamento tipográfico】: caracteres geométricos gigantes, caligrafia, fonte Song em negrito, composição vertical etc.
+【Cor principal】: insira a cor
+【Cor de apoio】: insira a cor
+【Data da exposição】: insira a data
+【Instituição curatorial】: insira o nome
+【Descrição da exposição】: insira um texto breve
 
-1. Câmera e perspectiva
+1. Estilo visual geral
 
-Use um ângulo de câmera extremamente baixo e uma estética de lente ultra grande angular de 14–20 mm.
+Combine tipografia chinesa experimental, identidade visual de exposições de museu e design gráfico editorial, inspirando-se na linguagem visual de exposições contemporâneas de arte e cultura, identidades de museus e catálogos de arte sofisticados.
 
-Crie uma perspectiva dramática do primeiro plano ao fundo, fazendo o elemento de primeiro plano selecionado parecer sobredimensionado e visualmente dominante.
+O conjunto deve apresentar uma identidade cultural oriental marcante, experimentação contemporânea, diagramação editorial precisa e alta densidade de informação. Não deve ser apenas uma imagem comum com um título; tipografia, imagem, materiais e informações devem formar juntos um pôster profissional completo.
 
-Construa uma sequência espacial clara:
+2. Visual central e design tipográfico
 
-Objeto em primeiro plano → Corpo do atleta → Rosto → Ambiente urbano.
+Escolha objetos artísticos culturalmente significativos de acordo com o tema e represente-os por meio de fotografia com qualidade de museu ou pintura artística realista, destacando materiais, estrutura, luz, sombra e detalhes. Permita ampliações localizadas, cortes e elementos que ultrapassem os limites do quadro para criar forte tensão visual.
 
-A perspectiva deve parecer fisicamente conectada, e não como objetos ampliados separados e colados na imagem.
+Use tipografia experimental em escala monumental no título principal em chinês. É possível empregar uma fonte Song moderna de alto contraste, uma fonte geométrica sem serifa ou caligrafia autêntica com pincel, criando impacto visual por meio de composição vertical, cortes parciais, deslocamentos e sobreposições.
 
-2. Ação esportiva
+Estabeleça relações espaciais convincentes entre a tipografia e os objetos artísticos: por exemplo, esculturas e caracteres gigantes ocultando-se mutuamente em primeiro e segundo plano, padrões de bronze correspondendo à estrutura dos caracteres, cerâmicas entrelaçadas com texto vertical ou pinceladas caligráficas fundindo-se à paisagem. Combine isso com um elegante título em inglês com serifa para criar uma rica hierarquia tipográfica bilíngue.
 
-Capture o atleta durante um movimento real e reconhecível, em vez de uma pose de moda estática.
+3. Diagramação editorial de alta densidade
 
-Preserve anatomia, equilíbrio, mecânica corporal, conexões com o equipamento e direção do movimento de forma plausível.
+Utilize um sistema rigoroso de grade assimétrica, combinando textos em chinês e inglês nas orientações horizontal e vertical, alinhamento preciso, divisórias finas, barras laterais estreitas e organização de informações em vários níveis.
 
-As roupas devem reagir naturalmente ao movimento, com dobras e peso realistas do tecido.
+Na parte superior, posicione a instituição curatorial, o título em inglês e a categoria da exposição. No centro, use o gigantesco título em chinês e o objeto artístico como foco visual. Na parte inferior, inclua a data, a descrição temática, as notas sobre a obra e o texto curatorial em duas ou três colunas.
 
-3. Tipografia e composição
+O pôster deve ter a densidade informacional de uma exposição de arte madura, com conteúdo abundante e uma hierarquia de leitura clara. Todo texto secundário deve ter significado real; não use caracteres aleatórios nem informações de preenchimento sem sentido.
 
-Combine fotografia esportiva autêntica com tipografia de grafite original, desenhada à mão e sobredimensionada.
+4. Cores e materiais
 
-Use letras espessas, contornos pretos irregulares, preenchimentos de cores marcantes e bordas de impressão sutilmente desalinhadas.
+Adote uma paleta sofisticada, contida e culturalmente expressiva, como verde bronze com ouro envelhecido, preto-tinta com branco calcário, marrom terracota profundo com esmalte azul-claro e branco, ou branco quente de papel xuan com azul-pedra e verde-pedra.
 
-Faça o atleta e os objetos do primeiro plano sobreporem partes da manchete, criando relações convincentes entre primeiro plano e fundo.
+Destaque os poros da pedra natural, os padrões de fundição do bronze, as camadas de esmalte da cerâmica, as pinceladas autênticas e a textura delicada do papel. Preserve luz e sombra naturais, bordas de impressão nítidas e a sensação tátil de uma publicação de arte sofisticada. Evite CG barato, brilho excessivo e envelhecimento aleatório.
 
-Crie uma grade editorial assimétrica contendo:
+5. Consistência da série e requisitos de saída
 
-- Nome e categoria da publicação
-- Manchete principal sobredimensionada
-- Slogans de apoio
-- Duas seções de texto editorial
-- Um pequeno detalhe fotográfico inserido
-- Rodapé da revista
+Ao criar uma série, mantenha consistentes a tipografia chinesa experimental, a composição profissional bilíngue, a grade editorial, as informações completas da exposição e o nível de direção de arte, permitindo ao mesmo tempo que cada tema tenha composição, cores e ideias visuais próprias.
 
-Use fontes sem serifa condensadas nos títulos das seções e tipografia sem serifa limpa no corpo do texto.
+Entregue um pôster vertical 9:16 completo e em alta resolução. Ele deve causar forte impacto visual em miniatura e revelar materiais ricos e diagramação precisa quando ampliado.
 
-4. Cor e textura
-
-Use uma paleta controlada de 2–3 cores dominantes e uma cor de destaque.
-
-Adicione padrões sutis de meio-tom, granulação de fotocópia, texturas de papel, adesivos e imperfeições de serigrafia.
-
-Mantenha o atleta, o rosto, o equipamento e o principal tema fotográfico nítidos e realistas. Aplique a maior parte das texturas desgastadas às camadas gráficas e de impressão.
-
-5. Qualidade final
-
-O pôster deve parecer a capa profissionalmente criada de uma revista independente de esportes urbanos, e não um anúncio esportivo genérico.
-
-Crie forte reconhecimento em miniatura, hierarquia visual clara, detalhes editoriais ricos e uma perspectiva memorável.
-
-Use corretamente o texto em inglês fornecido. Evite texto de preenchimento sem sentido, anatomia distorcida, equipamento quebrado, decoração excessiva, pele com aparência plástica e tipografia aleatória.
-
-Gere um único pôster vertical 9:16 completo e independente.
+Evite minimalismo excessivo, imagens comuns acompanhadas apenas por títulos, caracteres chineses incorretos, texto em inglês corrompido, ornamentos sem sentido, números de modelo e acúmulo desorganizado de informações. Garanta um acabamento profissional digno da identidade visual principal de uma exposição cultural e artística madura.
 ```
 
 </details>
@@ -3979,7 +3978,7 @@ Gere um único pôster vertical 9:16 completo e independente.
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXBDlxXaQAAUOyy.jpg" width="700" alt="Capa Editorial de Esportes Urbanos">
+<img src="https://image.moge.ai/prompt_media/HXuqiNyaAAAjlKt.jpg" width="700" alt="Pôster Experimental de Exposição de Cultura Oriental">
 </div>
 
 <br>
@@ -3988,43 +3987,43 @@ Gere um único pôster vertical 9:16 completo e independente.
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2121271074814112182) | 2026-11-13 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2124480097961091211) | 2026-11-22 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2121271074814112182)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124480097961091211)**
 
 </div>
 
 ---
 
-### No. 53: Ilustrações Ukiyo-e da Primavera
+### No. 53: Pôster Risográfico de Mundos de Bolso
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Cria ilustrações primaveris inspiradas nas xilogravuras japonesas, com cores chapadas, contornos marcantes, paisagens florais e paletas pastéis harmoniosas.
+Cria um pôster risográfico espirituoso em que um recipiente cotidiano simples se abre para revelar uma paisagem em miniatura colorida, detalhada e relaxante.
 
 #### 🌟 Prompt
 
-[SUBJECT] apresentado em uma composição Ukiyo-e de flores primaveris, com cores chapadas, contornos marcantes …
+Um pôster de ilustração risográfica finalizado em [9:16 ou 16:9], retratando a vida cotidiana de forma …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-[SUBJECT] apresentado em uma composição Ukiyo-e de flores primaveris, com cores chapadas, contornos marcantes e foco na beleza da natureza, como nas xilogravuras tradicionais japonesas. Utilize uma combinação harmoniosa de [COLOR1] e [COLOR2] para capturar a beleza delicada das flores da primavera.
+Um pôster de ilustração risográfica finalizado em [9:16 ou 16:9], retratando a vida cotidiana de forma calorosa e espirituosa.
 
-Um galho de cerejeira florido apresentado em uma composição Ukiyo-e de flores primaveris, com cores chapadas, contornos marcantes e foco na beleza da natureza, como nas xilogravuras tradicionais japonesas. Utilize uma combinação harmoniosa de rosa suave e azul-claro para capturar a beleza delicada das flores da primavera --ar 3:2 --v 8.2
+Impressão: rigorosamente três tintas sobre papel creme #F3EADB: verde-petróleo profundo #0E6B63, amarelo-calêndula #F4B21B e vermelho-coral #F2644E; quase preto #1E1E1E apenas para os pequenos detalhes e o rótulo. Leve desalinhamento de registro, granulação de tinta, pontos de meio-tom grossos e tinta fosca sobre papel fibroso. Sem gradientes, sem 3D, sem brilho e sem fotografia.
 
-Uma mulher usando um quimono floral apresentada em uma composição Ukiyo-e de flores primaveris, com cores chapadas, contornos marcantes e foco na beleza da natureza, como nas xilogravuras tradicionais japonesas. Utilize uma combinação harmoniosa de rosa e dourado-claro para capturar a beleza delicada das flores da primavera --ar 3:2
+Ideia: um [RECIPIENTE COTIDIANO] comum, desenhado de forma enorme, plana e simples como uma única forma sólida em verde-petróleo profundo, quase sem detalhes, ocupando a maior parte da tela. Ele está aberto. Em seu interior, em vez de [SEU CONTEÚDO HABITUAL], há uma [PAISAGEM] inteira em miniatura, com profundidade real e linha do horizonte: [3–4 DETALHES DA PAISAGEM EM AMARELO-CALÊNDULA, CORAL E VERDE-PETRÓLEO], além de uma pequena pessoa em coral [FAZENDO ALGO RELAXANTE]. A borda da abertura emoldura a paisagem como uma janela. Uma luz amarelo-calêndula escapa pela abertura na forma de pontos de meio-tom grossos.
 
-O Monte Fuji atrás de galhos floridos, apresentado em uma composição Ukiyo-e de flores primaveris, com cores chapadas, contornos marcantes e foco na beleza da natureza, como nas xilogravuras tradicionais japonesas. Utilize uma combinação harmoniosa de azul-claro e rosa para capturar a beleza delicada das flores da primavera --ar 3:2 --v 8.2
+Fora do recipiente: papel creme calmo e vazio, com uma única linha fina de chão pontilhada. Todos os detalhes e todas as cores ficam no interior.
 
-Uma tartaruga à beira de um lago florido apresentada em uma composição Ukiyo-e de flores primaveris, com cores chapadas, contornos marcantes e foco na beleza da natureza, como nas xilogravuras tradicionais japonesas. Utilize uma combinação harmoniosa de verde-sálvia e rosa blush para capturar a beleza delicada das flores da primavera --ar 3:2 --v 8.2
+Texto: exatamente um pequeno rótulo em fonte sem serifa, preta, negrito e em letras maiúsculas no canto superior esquerdo, dividido em duas linhas: "[RECIPIENTE]" e "[UM HORÁRIO OU UM DIA]". Nenhum outro texto, nenhum logotipo.
 ```
 
 </details>
@@ -4032,7 +4031,7 @@ Uma tartaruga à beira de um lago florido apresentada em uma composição Ukiyo-
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYCo9JmXMAAuo7Q.jpg" width="700" alt="Ilustrações Ukiyo-e da Primavera">
+<img src="https://image.moge.ai/prompt_media/HYimtESWMAE2gSP.jpg" width="700" alt="Pôster Risográfico de Mundos de Bolso">
 </div>
 
 <br>
@@ -4041,54 +4040,73 @@ Uma tartaruga à beira de um lago florido apresentada em uma composição Ukiyo-
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [LudovicCreator](https://x.com/LudovicCreator) | [X / Twitter](https://x.com/LudovicCreator/status/2125884806500114636) | 2026-11-26 |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2128134771956191549) | 2026-12-02 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125884806500114636)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128134771956191549)**
 
 </div>
 
 ---
 
-### No. 54: Editorial Egípcio Soberano no Deserto
+### No. 54: Editorial de Moda Azul em Meio ao Movimento
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria um retrato editorial egípcio hiper-realista de uma mulher norte-africana majestosa, fotografada de um ângulo baixo entre as pirâmides sob a intensa luz do meio-dia.
+Cria uma fotografia editorial de moda de luxo com uma mulher imóvel em um traje azul-cobalto, cercada por uma multidão neutra desfocada pelo movimento em um estúdio minimalista.
 
 #### 🌟 Prompt
 
-Tema: Editorial egípcio de alta moda com uma presença soberana em um deserto cinematográfico. Sujeito: Mulher …
+Crie uma fotografia editorial de moda de luxo ultrarrealista e sofisticada, com direção de arte minimalista, …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Tema:
-Editorial egípcio de alta moda com uma presença soberana em um deserto cinematográfico.
+Crie uma fotografia editorial de moda de luxo ultrarrealista e sofisticada, com direção de arte minimalista, dando continuidade à linguagem visual de uma campanha refinada construída sobre o contraste entre uma figura central imóvel e uma multidão em movimento ao seu redor. A imagem deve parecer uma terceira fotografia distinta da mesma série editorial, introduzindo uma pose em pé, um traje azul-cobalto marcante e uma silhueta visual mais forte, preservando o estúdio minimalista e o conceito de desfoque de movimento por longa exposição.
 
-Sujeito:
-Mulher norte-africana de 25 anos, com presença majestosa e corpo atlético. Ela aparece em uma poderosa pose enquadrada do busto para cima em um antigo cenário desértico.
+SUJEITO PRINCIPAL:
 
-Pessoa · Expressão:
-Seu rosto apresenta maçãs do rosto aristocráticas e uma mandíbula marcada, com microporos visíveis e finos pelos faciais. Um delineado pesado de kohl contorna seus penetrantes olhos âmbar, que olham para baixo com uma confiança predatória. Longas tranças negras entrelaçadas com anéis de ouro repousam pesadamente sobre seus ombros.
+Uma jovem adulta de pele clara, traços delicados porém definidos, rosto estreito, nariz reto, lábios sutilmente delineados, olhos castanho-escuros e expressão serena, séria e ligeiramente intensa. Ela olha diretamente para a câmera com um olhar firme e confiante. O cabelo castanho-escuro é liso, elegante, cortado em um bob alinhado na altura do queixo e dividido exatamente ao meio. O rosto deve parecer natural e realista, com maquiagem discreta, textura de pele autêntica e proporções equilibradas.
 
-Roupa · Pose:
-Ela veste uma peça de linho branco estruturada com fios de ouro e um enorme colar Usekh. Braceletes dourados em forma de serpente adornam seus braços enquanto ela se inclina em direção à lente com os ombros alinhados. Uma das mãos aparece próxima ao pescoço, usando um pesado anel dourado de escaravelho.
+ESTILO DE MODA:
 
-Fundo · Luz:
-A paisagem do Planalto de Gizé apresenta pirâmides monumentais e a Esfinge suavizadas pela névoa de calor. A luz solar abrasadora vinda de cima cria sombras profundas, enquanto a areia dourada reflete uma luz de preenchimento quente. Finas partículas de areia flutuam pelo ar escaldante sob o sol do meio-dia.
+Ela usa um impactante casaco de alfaiataria oversized azul-cobalto, com silhueta arquitetônica moderna, ombros largos e estruturados, linhas minimalistas limpas, gola refinada e fechamento frontal discreto. O casaco chega ao meio das coxas e é feito de tecido premium fosco semelhante à lã, com textura realista e dobras sutis. Por baixo, usa calças de alfaiataria pantalona no mesmo azul-cobalto, criando um visual monocromático marcante. A alfaiataria é ampla, porém elegante, com movimento natural do tecido e estética luxuosa refinada. Ela usa botas pretas de couro até o tornozelo, de design minimalista, bico levemente fino ou suavemente arredondado, salto bloco moderado e acabamento liso entre fosco e discretamente brilhante.
 
-Composição · Câmera:
-Uma perspectiva de baixo para cima, ao nível do chão, utiliza uma lente grande-angular de 24 mm para criar uma visão imponente. O foco é nítido nos traços faciais e na textura da pele, com pouca profundidade de campo. A imagem possui enquadramento vertical e captura a modelo da cabeça até a parte superior do peito.
+POSE:
 
-Textura · Estilo:
-Esta representação editorial enfatiza o realismo tátil, com ouro hiper-realista e textura granulada da pele. A gradação de alto contraste produz pretos profundos e reflexos especulares intensos nas superfícies metálicas. O estilo imita a fotografia full-frame com fidelidade magistral da pele.
+A mulher permanece perfeitamente imóvel no centro exato da composição. Está ereta, com postura natural e confiante, ombros relaxados e cabeça reta. Uma mão repousa casualmente no bolso do casaco, enquanto a outra cai naturalmente ao lado do corpo. Os pés ficam ligeiramente afastados, em uma posição equilibrada e relaxada. Sua linguagem corporal transmite confiança silenciosa, independência, controle e distanciamento emocional. Ela não interage com as pessoas em movimento ao redor. Seu olhar continua fixo diretamente na câmera.
+
+AMBIENTE:
+
+Estúdio contemporâneo minimalista com fundo contínuo branco-marfim claro e piso liso correspondente. Sem equipamentos de estúdio, móveis, decorações, placas ou acessórios desnecessários visíveis. Várias pessoas anônimas atravessam o estúdio em diferentes direções ao redor dela, vestindo preto, branco, cinza, bege e tons neutros discretos. Seus corpos são registrados com forte desfoque de longa exposição, produzindo silhuetas fantasmagóricas suaves, membros borrados e rastros direcionais. Algumas figuras passam perto da câmera nas bordas esquerda e direita, entrando parcialmente no primeiro plano, enquanto outras aparecem mais distantes atrás do sujeito central. A multidão cria sensação de movimento, passagem do tempo e caos visual, sem jamais ocultar o rosto da mulher ou a silhueta principal do traje azul.
+
+COMPOSIÇÃO:
+
+Fotografia vertical de moda de corpo inteiro. A mulher está precisamente centralizada, visível da cabeça às botas, com o traje completo. A câmera fica aproximadamente na altura dos olhos. As figuras desfocadas ao redor criam um enquadramento solto que se estende pelo primeiro plano e pelo fundo. O sujeito central permanece como âncora visual dominante. Preserve amplo espaço negativo na parte superior do fundo e uma composição minimalista sem poluição. A imagem deve ter enquadramento equilibrado, perspectiva natural e layout editorial refinado.
+
+ILUMINAÇÃO:
+
+Luz de estúdio suave e difusa, com uma grande fonte de luz posicionada ligeiramente à esquerda da câmera e preenchimento frontal delicado. O rosto deve ficar uniformemente iluminado, com sombras naturais sutis. O casaco azul-cobalto deve manter uma cor rica e saturada, sem brilho excessivo ou aura artificial. Sombras suaves caem naturalmente sob as botas. As figuras em movimento devem se fundir ao ambiente claro por meio do desfoque. A iluminação deve parecer elegante, controlada, premium e fotográfica, não dramática ou teatral.
+
+PALETA DE CORES:
+
+Predomínio de marfim claro, branco quebrado, cinza frio, bege suave, preto e azul-cobalto vivo. O traje azul-cobalto é a principal afirmação cromática e contrasta fortemente com o estúdio claro e minimalista. As figuras ao fundo devem permanecer dessaturadas e discretas, fazendo o traje azul atrair imediatamente o olhar. Colorização editorial sofisticada, limpa e ligeiramente fria.
+
+TÉCNICA FOTOGRÁFICA:
+
+Fotografia premium de campanha de moda de luxo, direção de arte minimalista contemporânea, estilo editorial de vanguarda e conceito de imobilidade versus movimento. Fotografada com câmera profissional full-frame e lente de 50 mm ou 85 mm, perspectiva ao nível dos olhos, composição vertical de corpo inteiro, profundidade de campo rasa, longa exposição com desfoque de movimento, sujeito central nítido, rastros direcionais suaves nas pessoas, textura de pele realista, dobras naturais, lã altamente detalhada, calçados de couro realistas, granulação sutil de filme, gradações tonais finas e fotorrealismo em alta resolução.
+
+CLIMA E DIREÇÃO DE ARTE:
+
+Confiança silenciosa cercada pelo caos. A mulher permanece perfeitamente imóvel enquanto o mundo se move ao seu redor. Uma ousada declaração de moda monocromática azul dentro de um ambiente claro e minimalista. Sofisticada, distante, poderosa, discreta, contemporânea, artística e atemporal. A imagem deve parecer uma fotografia de uma revista de moda de luxo cara ou de uma campanha internacional.
+
+Evite pele artificial, anatomia distorcida, mãos deformadas, dedos extras, membros duplicados, dobras de roupa artificiais, poluição visual, logotipos visíveis, texto, marca-d'água, saturação excessiva no fundo, iluminação dura, sombras exageradas ou desfoque de movimento no sujeito central.
 ```
 
 </details>
@@ -4096,7 +4114,7 @@ Esta representação editorial enfatiza o realismo tátil, com ouro hiper-realis
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXjQtPSWMAAxn2w.jpg" width="700" alt="Editorial Egípcio Soberano no Deserto">
+<img src="https://image.moge.ai/prompt_media/HXo7I_Ha8AApp0k.jpg" width="700" alt="Editorial de Moda Azul em Meio ao Movimento">
 </div>
 
 <br>
@@ -4105,50 +4123,69 @@ Esta representação editorial enfatiza o realismo tátil, com ouro hiper-realis
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Dominus Pellissier](https://x.com/iamdomprompt) | [X / Twitter](https://x.com/iamdomprompt/status/2123676851344187503) | 2026-11-20 |
+| [Shahid Wani](https://x.com/meng_dagg695) | [X / Twitter](https://x.com/meng_dagg695/status/2124075442781245606) | 2026-11-21 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2123676851344187503)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124075442781245606)**
 
 </div>
 
 ---
 
-### No. 55: Pôster de Óculos de Luxo Movido pelo Vento
+### No. 55: Pôster publicitário de café 5AM
 
 ![Categoria: Publicidade e produto](https://img.shields.io/badge/Categoria-Publicidade%20e%20produto-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster vertical minimalista de óculos de luxo, com uma modelo de perfil, cabelos platinados ao vento e armação âmbar destacada sobre um fundo azul-acinzentado.
+Cria um pôster publicitário premium e fotorrealista no qual um copo de café futurista se transforma em um foguete impulsionado por uma explosão dinâmica de pó e grãos de café.
 
 #### 🌟 Prompt
 
-Um pôster vertical de sangria total para a marca estrangeira original de óculos de luxo "AEROVIA", combinando …
+Crie um pôster publicitário de café premium e fotorrealista para uma marca futurista de café chamada "5AM". …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Um pôster vertical de sangria total para a marca estrangeira original de óculos de luxo "AEROVIA", combinando a tensão de um perfil impulsionado pelo vento, detalhes precisos dos óculos e do cabelo e um layout curatorial reduzido. O produto principal é o "WINDLINE SHADES": óculos de sol âmbar translúcidos e oversized, apresentados em fotografia de estúdio de alta moda a partir de um ângulo extremamente alto, em três quartos, visto de cima.
+Crie um pôster publicitário de café premium e fotorrealista para uma marca futurista de café chamada "5AM".
 
-Mostre uma modelo adulta, claramente com mais de 20 anos, de perfil voltado para a esquerda, com a cabeça ligeiramente abaixada, enquadrada da cabeça e dos cabelos esvoaçantes até a parte superior do tronco. O rosto, os óculos e a mão formam uma diagonal compacta do canto superior esquerdo até o centro inferior. Uma mão repousa sob o queixo, com dedos alongados e unhas em bordô profundo, permanecendo abaixo da linha da mandíbula e afastada das lentes. Os óculos devem ser o elemento mais nítido: armação quadrada oversized com aros de acetato âmbar quente e translúcido, hastes grossas e esculpidas, lentes fumê escuras, detalhes pretos nas dobradiças e uma pequena marca original prateada em forma de "A" na haste lateral. Mantenha estruturalmente verossímeis a espessura dos aros, o formato da ponte, os pinos das dobradiças, a conexão das hastes, os reflexos das lentes e o contato com o rosto.
+Assunto principal: Um grande copo de café para viagem na cor creme, com uma elegante tampa preta, flutuando diagonalmente na área superior direita da composição. O copo apresenta um rótulo retangular preto marcante com o nome da marca "5AM" em uma tipografia contornada, moderna e futurista. Adicione duas pequenas aletas pretas de foguete presas às laterais do copo, transformando-o em um foguete movido a café.
 
-O cabelo é loiro platinado, com tranças justas em tons escuros e claros envolvendo o couro cabeludo, além de mechas soltas levadas pelo vento em direção ao canto superior direito como principal indicação de movimento. Uma blusa técnica sem mangas em ameixa escura permanece secundária e funciona apenas como massa visual de base. Use um fundo de estúdio minimalista com gradiente azul-acinzentado frio, sem objetos ou cenário. A profundidade vem do ângulo elevado, das mechas flutuantes, da sobreposição entre mão e rosto, da silhueta dos óculos e da suave perda de luz sob os ombros.
+Efeito visual dinâmico: Mostre um fluxo explosivo de pó de café marrom-escuro e intenso irrompendo para baixo pela abertura inferior do copo, criando a ilusão de um foguete decolando. Milhares de minúsculas partículas de café, nuvens de pó fino e grãos de café torrados realistas devem se espalhar dinamicamente pelo ar. Crie um poderoso rastro espiralado de café moído que se estenda em direção ao canto inferior esquerdo. Adicione movimento dramático às partículas, profundidade realista e grãos de café suspensos a diferentes distâncias.
 
-A iluminação é uma luz de estúdio simultaneamente dura e suave vinda do canto superior esquerdo, criando brilhos no acetato âmbar, na maçã do rosto, nas mechas platinadas, nas unhas bordô e no ombro, com preenchimento frio preservando os detalhes nas sombras. Hierarquia de cores: fundo azul-acinzentado como campo dominante, óculos âmbar como principal destaque, cabelo platinado como realce de movimento, blusa ameixa escura como tom de base e unhas bordô como pequeno destaque secundário.
+Tipografia do título: No canto superior esquerdo, adicione uma tipografia preta, grande, limpa e em letras maiúsculas:
 
-Mantenha o maior nível de detalhe nos óculos e no cabelo: acetato âmbar brilhante, reflexos nas lentes fumê, pinos das dobradiças, bordas das hastes, geometria da ponte, textura das tranças, mechas soltas e contato limpo da mão próximo à mandíbula. A pele deve permanecer realista, com textura editorial natural. As bordas do cabelo devem permanecer finas e separadas.
+"ABASTEÇA SEU
+PRÓXIMO PASSO"
 
-Somente o seguinte texto visível, exatamente como escrito:
-Canto superior esquerdo: "AEROVIA"
-Canto superior direito: "WINDLINE SHADES"
-Tipografia: fonte sem serifa branca, pequena, em caixa alta e com amplo espaçamento, posicionada nos cantos superiores, longe do rosto, do cabelo, da mão e dos óculos.
+Abaixo, adicione um texto de apoio menor:
 
-Restrições negativas: sem perfil distorcido, geometria quebrada dos óculos, hastes ausentes, mãos extras, dedos deformados, ângulo impossível do pescoço ou cabelo cobrindo os óculos; sem pele plástica, acetato âmbar turvo, lentes em preto sem vida, cabelo borrado, iluminação plana ou fundo sujo; sem logotipos reais copiados, grafia incorreta de "AEROVIA", texto adicional, marcas sem sentido ou tipografia sobre o rosto ou os óculos; sem fundo de rua, joias excessivas, interface de ficção científica, aparência pictórica indesejada, artefatos de colagem ou bordas de baixa qualidade nos óculos.
+"Ótimo café.
+Energia de verdade."
+
+Use uma tipografia sem serifa moderna e elegante, com amplo espaçamento entre letras e uma diagramação editorial limpa.
+
+Seção de benefícios: No lado inferior direito, organize três ícones circulares minimalistas, empilhados verticalmente, com contornos pretos finos e pequenos textos em letras maiúsculas:
+
+1. Ícone de raio: "ENERGIA INSTANTÂNEA"
+2. Ícone de cérebro: "FOCO MAIS AGUÇADO"
+3. Ícone de folha natural: "100% NATURAL"
+
+Mantenha os ícones e textos sutis, uniformemente espaçados e alinhados.
+
+Fundo: Fundo minimalista em bege quente e creme suave, com uma textura sutil semelhante a papel. Use uma paleta monocromática sofisticada com detalhes em marrom-café. Preserve bastante espaço negativo ao redor do título e do produto.
+
+Iluminação e renderização: Fotografia comercial de estúdio premium, iluminação cinematográfica quente, sombras realistas, partículas detalhadas de pó de café, grãos de café brilhantes, texturas nítidas do produto, efeito de fotografia em alta velocidade, movimento dramático e publicidade profissional de produto.
+
+Direção de arte: Campanha para uma marca de café de luxo, publicidade conceitual criativa, design gráfico editorial minimalista, fotografia surreal de produto, anúncio premium de bebida e composição visualmente impactante.
+
+Qualidade da imagem: Ultr fotorrealista, detalhes em 8K, campanha publicitária profissional, tipografia precisa, física realista das partículas e acabamento comercial refinado.
+
+Proporção: Retrato vertical 4:5.
 ```
 
 </details>
@@ -4156,7 +4193,7 @@ Restrições negativas: sem perfil distorcido, geometria quebrada dos óculos, h
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HVaXjqxaIAA1ERo.jpg" width="700" alt="Pôster de Óculos de Luxo Movido pelo Vento">
+<img src="https://image.moge.ai/prompt_media/HXOhlm7bIAA1FwJ.jpg" width="700" alt="Pôster publicitário de café 5AM">
 </div>
 
 <br>
@@ -4165,99 +4202,55 @@ Restrições negativas: sem perfil distorcido, geometria quebrada dos óculos, h
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Loriel.AI](https://x.com/ou_zhen599) | [X / Twitter](https://x.com/ou_zhen599/status/2114043771960852718) | 2026-10-24 |
+| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2122217585588752443) | 2026-11-16 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2114043771960852718)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2122217585588752443)**
 
 </div>
 
 ---
 
-### No. 56: Pôster artístico de marco arquitetônico com letra monumental
+### No. 56: Pôster de um Mundo Costeiro em Frutas
 
 ![Categoria: Visuais criativos](https://img.shields.io/badge/Categoria-Visuais%20criativos-lightgrey)
 
 #### 📚 Descrição
 
-Cria um pôster editorial colecionável que funde um marco arquitetônico reconhecível com uma letra monumental, sobreposições cromáticas translúcidas e uma composição minimalista sofisticada.
+Cria um pôster poético de mídia mista no qual uma fruta gigante se transforma em um mundo costeiro em miniatura, combinando texturas fotorrealistas com personagens delicadamente desenhados à mão.
 
 #### 🌟 Prompt
 
-Crie um pôster de arte arquitetônica contemporâneo e excepcionalmente sofisticado com [NOME DO MARCO], …
+Fruta: {Melancia / Kiwi / Laranja / Toranja / Outra} Paisagem: {Praia / Ilha / Porto / Refúgio costeiro} …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Crie um pôster de arte arquitetônica contemporâneo e excepcionalmente sofisticado com [NOME DO MARCO], [CIDADE], [PAÍS].
+Fruta: {Melancia / Kiwi / Laranja / Toranja / Outra}
+Paisagem: {Praia / Ilha / Porto / Refúgio costeiro}
+Atividade da personagem: {Caminhando / Lendo / Remando / Relaxando}
+Título: {Uma frase curta e poética em inglês}
+Proporção: 9:16
 
-1. COMPOSIÇÃO TIPOGRÁFICA GIGANTE
+Crie um pôster elegante, reconfortante e de mídia mista no qual uma fruta real gigante se transforma em um mundo costeiro de férias em miniatura, combinando macrofotografia fotorrealista com personagens delicadamente desenhados à mão.
 
-Apresente como elemento gráfico central uma enorme letra maiúscula, superdimensionada e associada ao nome do destino.
+Conceito visual: Transforme a estrutura natural da fruta em uma paisagem em miniatura convincente. A polpa se torna o terreno, as sementes viram rochas ou assentos, a casca forma falésias costeiras e os gomos criam baías ou portos abrigados. Permita que a anatomia singular de cada fruta determine a composição, em vez de simplesmente substituir o fundo.
 
-A letra deve dominar a composição, estendendo-se por quase todo o pôster.
+Ambiente fotorrealista: Renderize a fruta, o oceano, a espuma, a luz solar e os objetos físicos com excepcional realismo fotográfico. Capture a polpa suculenta e translúcida, fibras delicadas, sementes naturais, umidade, texturas da casca e reflexos de luz realistas. A água do mar turquesa deve apresentar áreas rasas transparentes, ondulações naturais, padrões complexos de luz subaquática, espuma delicada e reflexos convincentes. As ondas interagem suavemente com a fruta, criando uma costa orgânica.
 
-Use uma tipografia geométrica, ousada e elegante, com curvas marcantes e espaços negativos distintos.
+Personagens desenhados à mão: Introduza uma jovem em miniatura e um gato laranja e branco, ilustrados inteiramente com grafite delicado e lápis de cor. Use contornos expressivos a lápis, traços sutis e repetidos, textura visível de lápis de cor, coloração suavemente irregular e proporções naturais. Vista a mulher com roupas de verão elegantes e leves e um penteado descontraído. Seus gestos devem parecer espontâneos, tranquilos e cheios de personalidade, nunca posados ou excessivamente caricatos.
 
-2. INTEGRAÇÃO DO MARCO
+Detalhes de estilo de vida: Adicione uma seleção cuidadosamente curada de objetos fotorrealistas em miniatura adequados à atividade, como cestas trançadas, mantas de linho, chapéus de palha, livros abertos, barcos de madeira, redes, flores frescas ou bebidas geladas de frutas. Destaque os detalhes refinados dos materiais, as disposições naturais e um ritmo visual bem pensado. Torne a cena rica e gratificante de explorar sem deixá-la poluída.
 
-Integre de forma contínua uma fotografia arquitetônica altamente detalhada ou uma ilustração arquitetônica realista de [NOME DO MARCO] dentro e através da letra superdimensionada.
+Interação física: Faça com que os personagens ilustrados interajam de maneira autêntica com o mundo fotográfico. Seus pés criam ondulações na água real, membros submersos apresentam refração natural, mãos seguram objetos reais, redes cedem sob seu peso e remos de madeira movimentam a água. Mantenha sombras de contato, reflexos, oclusão e iluminação consistentes e convincentes, preservando a aparência ilustrada bidimensional característica dos personagens.
 
-O marco deve parecer emergir da tipografia, sobrepondo-se parcialmente aos seus limites e interagindo naturalmente com sua forma.
+Composição e iluminação: Use uma perspectiva aérea imersiva ou oblíqua elevada, linhas costeiras orgânicas, equilíbrio visual assimétrico e contraste dramático de escala. Deixe a vasta paisagem de frutas dominar enquanto os personagens em miniatura contam uma história intimista. Use luz solar natural e luminosa de verão, cores intensas de frutas, água turquesa cristalina e detalhes quentes e refinados. Preserve a nitidez fotográfica sem efeitos excessivos de foco suave.
 
-Preserve os detalhes arquitetônicos autênticos, as proporções e a silhueta reconhecível do marco.
-
-Crie um efeito artístico de dupla exposição no qual a arquitetura e a tipografia se tornem uma única composição visual.
-
-3. TRATAMENTO CROMÁTICO DISTINTIVO
-
-Escolha uma paleta de cores única, inspirada na identidade cultural, nas cores nacionais e no caráter arquitetônico do destino.
-
-Use duas ou três cores contrastantes na tipografia superdimensionada.
-
-Aplique sobreposições cromáticas translúcidas em partes selecionadas do marco, criando uma bela combinação de fotografia arquitetônica, luz colorida e formas gráficas.
-
-Cada novo destino deve receber uma combinação de cores diferente. Nunca repita paletas.
-
-4. TEXTURA E FUNDO
-
-Use um fundo marfim quente, branco suave ou de papel com textura sutil.
-
-Introduza delicados traços de esboço arquitetônico, texturas de tinta desgastada, granulação fotográfica desbotada e discretas imperfeições de impressão ao redor da composição central.
-
-Mantenha o espaço ao redor limpo e sem excesso de elementos.
-
-5. TIPOGRAFIA EDITORIAL
-
-Inclua as seguintes informações:
-
-[NOME DO MARCO]
-
-[NOME DA CIDADE]
-
-[NOME DO PAÍS]
-
-Adicione uma pequena tipografia vertical em uma das laterais, coordenadas geográficas e um slogan sutil inspirado no destino.
-
-Use uma tipografia editorial sofisticada, com espaçamento cuidadosamente equilibrado.
-
-6. DIREÇÃO DE ARTE
-
-Design editorial arquitetônico de luxo, tipografia experimental, dupla exposição arquitetônica, design gráfico suíço contemporâneo, letras superdimensionadas, fotografia monocromática cinematográfica, blocos cromáticos translúcidos e estética minimalista de pôster de galeria.
-
-7. APRESENTAÇÃO FINAL
-
-Crie um pôster colecionável de marco arquitetônico que seja visualmente impactante, intelectual e artístico.
-
-A arquitetura deve permanecer reconhecível enquanto se torna parte integrante da letra superdimensionada.
-
-Composição vertical 4:5, qualidade premium de impressão artística, equilíbrio visual excepcional e uso sofisticado do espaço negativo.
-
-Evite layouts comuns de pôster turístico, excesso de elementos decorativos, cores em demasia e tipografia genérica.
+Tipografia: Integre um título manuscrito elegante em inglês ao espaço negativo natural, acompanhado de um subtítulo poético menor. Use letras fluidas e sofisticadas em tom creme e uma curva sutil desenhada à mão. Mantenha a tipografia correta, legível e harmoniosa com a paisagem.
 ```
 
 </details>
@@ -4265,7 +4258,7 @@ Evite layouts comuns de pôster turístico, excesso de elementos decorativos, co
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HX81siQbcAA7t-k.jpg" width="700" alt="Pôster artístico de marco arquitetônico com letra monumental">
+<img src="https://image.moge.ai/prompt_media/HYTfFWSaIAAgjlV.jpg" width="700" alt="Pôster de um Mundo Costeiro em Frutas">
 </div>
 
 <br>
@@ -4274,13 +4267,13 @@ Evite layouts comuns de pôster turístico, excesso de elementos decorativos, co
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Kami AI](https://x.com/Aiwithkami) | [X / Twitter](https://x.com/Aiwithkami/status/2125476933056217417) | 2026-11-25 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2127070430540476529) | 2026-11-29 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125476933056217417)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2127070430540476529)**
 
 </div>
 
@@ -4377,23 +4370,27 @@ nome de marca original copiado, texto original copiado, folheto genérico de sup
 
 ---
 
-### No. 58: Capa de Moda Nupcial Sul-Asiática
+### No. 58: Pôster Pontilhista Modernista de Xiaohan
 
 ![Categoria: Materiais de marketing](https://img.shields.io/badge/Categoria-Materiais%20de%20marketing-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma luxuosa capa de revista de moda com o retrato de uma noiva sul-asiática, joias tradicionais, traje de veludo roxo e tipografia editorial dourada.
+Cria um pôster sazonal de Xiaohan com formas abstratas em pontilhismo, paleta limitada de duas cores, textura de serigrafia e composição editorial inspirada no Estilo Internacional Suíço.
 
 #### 🌟 Prompt
 
-Uma capa de revista de alta moda intitulada "Emma Collection", escrita em uma elegante caligrafia dourada e …
+Apresente um pôster modernista com composição em matriz de pontos sobre um fundo de papel liso em cor suave. …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Uma capa de revista de alta moda intitulada "Emma Collection", escrita em uma elegante caligrafia dourada e apresentando um retrato marcante de uma noiva sul-asiática. A mulher tem cabelos castanho-escuros volumosos, repartidos ao meio, adornados com um luxuoso matha patti tradicional de pérolas e pedras, apoiado sobre a testa. Ela usa grandes e elaborados brincos pendentes em estilo candelabro, combinando perfeitamente com o adorno de cabeça. Sua maquiagem é glamourosa e sofisticada, com sombra esfumada em tons de roxo e rosa e um batom matte ousado em tom ameixa-escuro. Ela veste uma jaqueta ou blusa de lehenga em veludo roxo-escuro, ornamentada e ricamente bordada. O cabeçalho dourado no topo inclui as palavras "FASHION", "BEAUTY", "STYLE" e "INSPIRATION", organizadas em uma linha abaixo de "Emma Collection". Diversas chamadas de capa em dourado e branco ocupam a página, incluindo "Elegant Looks for Every Occasion" no centro à esquerda, "Bridal Trends 2026" no canto inferior direito e uma grande manchete estilizada na parte inferior, em caligrafia dourada, com o texto "Wedding Glam", seguida pelo slogan "Be the Star on Your Special Day" na última linha. O ambiente tem iluminação suave, com flores cor-de-rosa de buganvília desfocadas ao fundo, sugerindo um local para eventos em um jardim ao ar livre.
+Apresente um pôster modernista com composição em matriz de pontos sobre um fundo de papel liso em cor suave. Extraia da fotografia o tema central, os contornos naturais e os elementos visuais da cena, traduzindo as formas figurativas em pontos densos, gradações de densidade e espaços negativos geométricos para criar símbolos visuais reconhecíveis e, ao mesmo tempo, abstratos e lúdicos. Use uma grade regular, pontos circulares de diâmetro uniforme, recortes localizados, textura de serigrafia e uma granulação sutil de papel. Com base nas relações cromáticas da imagem original, estabeleça uma paleta limitada dominada por duas cores e construa a hierarquia visual por meio do contraste de luminosidade, das proporções de área e da densidade dos pontos. Distribua verticalmente os elementos principais como formas flutuantes de tamanhos variados, complementadas por linhas verticais ultrafinas, símbolos de brilho estrelado e um título em inglês disposto verticalmente junto à borda, formando um design editorial leve e ordenado que combina o Estilo Internacional Suíço com a geometria retrô.
+
+Tema: Xiaohan (Frio Menor)
+Uso: pôster de termo solar
+Proporção: 3:4
 ```
 
 </details>
@@ -4401,7 +4398,7 @@ Uma capa de revista de alta moda intitulada "Emma Collection", escrita em uma el
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HWxh402WkAAB-V2.jpg" width="700" alt="Capa de Moda Nupcial Sul-Asiática">
+<img src="https://image.moge.ai/prompt_media/HXuCY8xaQAAtUMp.jpg" width="700" alt="Pôster Pontilhista Modernista de Xiaohan">
 </div>
 
 <br>
@@ -4410,37 +4407,35 @@ Uma capa de revista de alta moda intitulada "Emma Collection", escrita em uma el
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Minahil](https://x.com/Minahil42298354) | [X / Twitter](https://x.com/Minahil42298354/status/2120177186028110324) | 2026-11-10 |
+| [小小东](https://x.com/xiaoxiaodong) | [X / Twitter](https://x.com/xiaoxiaodong/status/2124435281139183638) | 2026-11-22 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2120177186028110324)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2124435281139183638)**
 
 </div>
 
 ---
 
-### No. 59: Garota Mágica no Coração de uma Flor
+### No. 59: Ilustração de personagem em linha clara franco-belga
 
 ![Categoria: Ilustração e IP](https://img.shields.io/badge/Categoria-Ilustra%C3%A7%C3%A3o%20e%20IP-lightgrey)
 
 #### 📚 Descrição
 
-Cria uma ilustração surreal inspirada em anime de uma jovem de cabelo verde-limão sentada dentro de uma gigantesca flor laranja, observando uma joaninha em um ambiente natural mágico.
+Cria uma ilustração de personagem de corpo inteiro em estilo franco-belga, com linhas claras e controladas, cores chapadas sofisticadas e uma textura impressa sutil.
 
 #### 🌟 Prompt
 
-Proporção: 3:4 Crie uma pintura a óleo surrealista e deslumbrante, inspirada em anime japonês, apresentando …
+Ilustração elegante de um(a) [Personagem] inspirada no estilo franco-belga, em vista frontal de corpo …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Proporção: 3:4
-
-Crie uma pintura a óleo surrealista e deslumbrante, inspirada em anime japonês, apresentando uma jovem adulta japonesa brincalhona, com cabelo curto verde-limão, olhos violetas grandes e expressivos, bochechas redondas e rosadas, pequenas sardas incomuns e um sorriso travesso. Ela está sentada graciosamente no coração de uma flor laranja em plena floração, de tamanho impossivelmente gigantesco, cercada por enormes pétalas laranja sobrepostas que emolduram lindamente seu rosto. Ela se inclina para a frente de forma divertida, segurando uma pequena joaninha na ponta do dedo enquanto a observa diretamente com curiosidade e fascínio. Enormes folhas verdes e exuberantes se curvam ao redor da flor, com pequenos cogumelos rosa luminosos, borboletas delicadas e minúsculas partículas de pólen flutuantes espalhadas pelo ambiente mágico. Use um ângulo de câmera imaginativo em três quartos, ligeiramente elevado, criando uma bela profundidade e uma composição cativante. Ela veste uma roupa azul-cobalto vibrante, decorada com enormes laços laranja que contrastam lindamente com a folhagem verde-limão e as pétalas laranja. Paleta vibrante de laranja, azul-cobalto, verde-limão, violeta e rosa. Técnica rica de pintura a óleo tradicional, pinceladas espessas, expressivas e texturizadas, surrealismo fantasioso, blocos de cores marcantes, detalhes pictóricos intrincados, atmosfera artística extraordinária e ilustração editorial premium altamente imaginativa. Composição única e contínua, uma só cena, sem painéis, sem bordas, sem tela dividida, sem texto e sem marca-d’água.
+Ilustração elegante de um(a) [Personagem] inspirada no estilo franco-belga, em vista frontal de corpo inteiro, com desenho de linha clara belamente controlado, anatomia expressiva e marcante, detalhes faciais encantadores, cores chapadas sofisticadas, textura impressa sutil, estética discreta de romance gráfico europeu, postura natural e relaxada, figura inteira confortavelmente enquadrada sobre um fundo liso bege-claro, sem quadros de histórias em quadrinhos, cenários ou texto.
 ```
 
 </details>
@@ -4448,7 +4443,7 @@ Crie uma pintura a óleo surrealista e deslumbrante, inspirada em anime japonês
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HX_b0Ypa0AA0Nz_.jpg" width="700" alt="Garota Mágica no Coração de uma Flor">
+<img src="https://image.moge.ai/prompt_media/HYhGs9BbMAAu5v8.jpg" width="700" alt="Ilustração de personagem em linha clara franco-belga">
 </div>
 
 <br>
@@ -4457,35 +4452,35 @@ Crie uma pintura a óleo surrealista e deslumbrante, inspirada em anime japonês
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Anika](https://x.com/Just_Anika_Here) | [X / Twitter](https://x.com/Just_Anika_Here/status/2125779071837585465) | 2026-11-26 |
+| [Aleena Amir](https://x.com/aleenaamiir) | [X / Twitter](https://x.com/aleenaamiir/status/2128028617917825392) | 2026-12-02 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2125779071837585465)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2128028617917825392)**
 
 </div>
 
 ---
 
-### No. 60: Tríptico de Retratos em Preto e Branco
+### No. 60: Retrato ao Vento com Olhos Âmbar
 
 ![Categoria: Fotografia e imagem](https://img.shields.io/badge/Categoria-Fotografia%20e%20imagem-lightgrey)
 
 #### 📚 Descrição
 
-Cria três interpretações artísticas do mesmo retrato, explorando fotografia vintage, negativo em tons escuros e contraste invertido.
+Cria um retrato fotográfico intimista de uma jovem contemplativa, com cabelos ao vento, luz natural lateral suave e sombras profundas e atmosféricas.
 
 #### 🌟 Prompt
 
-Três interpretações artísticas do mesmo retrato, cada uma capturando um estado de espírito diferente por meio …
+Um retrato espontâneo em close-up de uma jovem com olhos castanho-âmbar quentes, textura natural da pele, …
 
 <details>
 <summary>Mostrar prompt completo</summary>
 
 ```
-Três interpretações artísticas do mesmo retrato, cada uma capturando um estado de espírito diferente por meio da beleza atemporal do preto e branco. A primeira adota a fotografia vintage clássica, com realces suaves e sombras profundas; a segunda transforma a imagem em um negativo dramático de tons escuros; e a terceira inverte o contraste, com cabelos brancos luminosos e uma marcante silhueta preta. A mesma pose e a mesma elegância, mas três experiências visuais completamente diferentes — nas quais luz, escuridão e contraste se tornam a própria arte.
+Um retrato espontâneo em close-up de uma jovem com olhos castanho-âmbar quentes, textura natural da pele, sardas suaves sobre o nariz e as bochechas e uma expressão calma e contemplativa enquanto olha ligeiramente para fora da câmera. Seus longos cabelos castanho-escuros são levados pelo vento, com fios finos e soltos atravessando o rosto e captando a luz. Uma luz natural suave e direcional vinda da janela ilumina um lado do rosto, criando realces delicados e sombras profundas e melancólicas contra um fundo escuro e suavemente desfocado, com um vislumbre da borda luminosa de uma janela no extremo esquerdo. Ela veste uma blusa simples e escura de gola redonda, fotografada com pouca profundidade de campo, granulação natural semelhante à de filme e detalhes fotográficos realistas.
 ```
 
 </details>
@@ -4493,7 +4488,7 @@ Três interpretações artísticas do mesmo retrato, cada uma capturando um esta
 #### 🌁 Imagem gerada
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HXfkXIkXYAA42qk.jpg" width="700" alt="Tríptico de Retratos em Preto e Branco">
+<img src="https://image.moge.ai/prompt_media/HXklIhcWwAAXe_N.jpg" width="700" alt="Retrato ao Vento com Olhos Âmbar">
 </div>
 
 <br>
@@ -4502,13 +4497,13 @@ Três interpretações artísticas do mesmo retrato, cada uma capturando um esta
 
 | Autor | Fonte | Publicado |
 | :---: | :---: | :---: |
-| [Minahil](https://x.com/Minahil42298354) | [X / Twitter](https://x.com/Minahil42298354/status/2123417051364528297) | 2026-11-19 |
+| [Minahil](https://x.com/Minahil42298354) | [X / Twitter](https://x.com/Minahil42298354/status/2123769541272510715) | 2026-11-20 |
 
 </div>
 
 <div align="center">
 
-**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2123417051364528297)**
+**[👉 Ver prompt completo e copiar →](https://moge.ai/br/prompt/image/2123769541272510715)**
 
 </div>
 
