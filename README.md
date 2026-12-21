@@ -29,13 +29,320 @@ Full Prompt Text · Preview Images · **10 Languages**
 
 > ℹ️ This page showcases the latest 60 of 4800+ curated prompts. Prompts are curated from public posts and credited to their authors. To request removal, email **team@moge.ai**.
 >
-> 📊 Last updated: 2026-12-15.
+> 📊 Last updated: 2026-12-21.
 
 ---
 
 ## 🎩 Latest Curated Prompts
 
-### No. 1: Soft-Light Orbit Spring Fragrance Launch Poster
+### No. 1: Luxury Golf Fashion Campaign
+
+![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
+
+#### 📚 Description
+
+Creates a luxury editorial sports-fashion advertisement featuring a female golfer seated on a giant golf ball at sunset with bold statement typography.
+
+#### 🌟 Prompt
+
+Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige …
+
+<details>
+<summary>Show full prompt</summary>
+
+```
+Luxury golf fashion campaign at golden hour on a premium golf course, athletic female golfer in elegant beige monochrome sportswear sitting confidently on a giant oversized golf ball with a black swoosh logo, cinematic sunset lighting, glossy reflections on wet grass, huge bold typography reading “PRECISION” in the background, minimal luxury sports branding, warm golden tones, editorial magazine composition, dramatic shadows, ultra realistic skin texture, premium athletic aesthetic, high-fashion sports advertisement, shallow depth of field, clean composition, hyper detailed realism, 8k quality
+```
+
+</details>
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZuX5DPbcAAbr64.jpg" width="700" alt="Luxury Golf Fashion Campaign">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [Aniya](https://x.com/aniyaintel) | [X / Twitter](https://x.com/aniyaintel/status/2133465864813019551) | 2026-12-17 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2133465864813019551)**
+
+</div>
+
+---
+
+### No. 2: Surreal Photographic Diptych
+
+![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
+
+#### 📚 Description
+
+Transforms an uploaded photograph into a vertical editorial poster pairing the original image with a surreal pop-art caricature and exhibition-ready typography.
+
+#### 🌟 Prompt
+
+Transform the uploaded photograph into a diptych poster (a two-part composition) using an experimental …
+
+<details>
+<summary>Show full prompt</summary>
+
+```
+Transform the uploaded photograph into a diptych poster (a two-part composition) using an experimental photographic approach in a vertical 3:4 aspect ratio.
+
+Divide the image into equal upper and lower halves along a horizontal centerline, with each half occupying 50% of the total. Join the upper and lower sections seamlessly, without any white lines, borders, or transitions.
+
+The upper half retains the original photograph as it is, faithfully preserving the subject, background, colors, proportions, and natural light and shadows. Only minor tonal adjustments and natural extensions of the background are permitted, and no text is added.
+
+The lower half completely reimagines the original subject as a bold, surreal pop-art caricature. Transform its most distinctive features into dramatically exaggerated proportions, expressive asymmetrical shapes, oversized details, and unexpected organic forms. Introduce playful visual distortions, elongated silhouettes, unconventional anatomy, and striking facial expressions while retaining subtle visual cues from the original subject.
+Use smooth illustrated surfaces, crisp contours, graphic shadows, selective glossy highlights, and a limited yet vibrant color palette inspired by the original photograph. Replace the original environment with a clean, single-color background that strongly contrasts with the subject.
+Keep the composition compact, visually striking, and surrounded by generous negative space. The result should feel like a contemporary surrealist editorial illustration with a mischievous personality and a strong artistic identity.
+Avoid photographic replication, realistic proportions, ordinary cartoon filters, complex backgrounds, unnecessary objects, fragmented geometry, excessive textures, and decorative clutter.
+
+Generate an English art title of 2–4 words to suit the photograph’s atmosphere, combining it with a short subtitle and a small amount of editorial-style microtext. Blend Didone-style serif type, modern sans-serif type, and experimental Swiss-style typography, emphasizing asymmetrical balance, spatial rhythm, and visual tension.
+
+Finish the entire piece as a refined, restrained, and highly artistic poster for an international photography exhibition.
+
+Output only one finished work.
+```
+
+</details>
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZ-NXo5W8AA-mUF.jpg" width="700" alt="Surreal Photographic Diptych">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2134581137745850610) | 2026-12-20 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2134581137745850610)**
+
+</div>
+
+---
+
+### No. 3: Luxury Embossed Brand Macro
+
+![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
+
+#### 📚 Description
+
+Creates a low, oblique macro photograph of a continuous branded surface featuring an embossed emblem, metallic foil stamping, heritage motifs, and an extremely shallow depth of field.
+
+#### 🌟 Prompt
+
+Brand: [CHANGE HERE] Full-bleed, edge-to-edge extreme 1:1 macro close-up photograph zooming tightly into a …
+
+<details>
+<summary>Show full prompt</summary>
+
+```
+Brand: [CHANGE HERE]
+
+Full-bleed, edge-to-edge extreme 1:1 macro close-up photograph zooming tightly into a tiny section of a vast, seamless, continuous luxury embossed and metallic-foil-stamped surface for the specified brand. The deeply pebbled matte artisanal surface extends endlessly past all four borders—every single corner and edge of the frame is 100% filled with continuous textured material and embossed patterns, with zero outer edges of the object, zero borders, and zero table or background visible anywhere.
+
+Camera Angle & Perspective (Critical): Shot from an intimate, very low 15-to-18-degree oblique grazing angle nearly parallel to the surface, positioned from the lower-left looking diagonally across and upward toward the upper-right with a bold diagonal camera tilt (Dutch angle)—never top-down or flat-lay. Because of this steep grazing perspective, the central circular medallion is strongly foreshortened into a large, sleek, tilted horizontal oval occupying the center of the frame.
+
+Centerpiece Logo & Luxury Craftsmanship: Outlined by a hairline, crisply raised metallic foil ring (champagne gold, liquid platinum, or burnished copper harmonizing with the brand), the foreshortened medallion frames the brand's unmistakable iconic emblem/logo rendered in crisp, elevated matte-enamel or fine metallic embossing with clean, delicate beveled edges and subtle pressed relief rising cleanly out of the pebbled surface. Strictly refined haute-luxury tactile craftsmanship (like bespoke archival cotton-rag embossing, fine pebbled leather-grain, and Swiss guilloché)—never chunky plastic, never thick glued-on badges, never harsh machine-cut edges.
+
+Brand-Relevant Surrounding Relief & Semantics: Flowing seamlessly across the entire continuous surface in all directions—and tightly cropped by all four edges of the frame—is an intricate editorial engraving built organically from the brand's authentic heritage, iconic objects, and architecture: fine parallel hot-stamped metallic foil lines, fluid multi-level blind-embossed contour waves, and delicate brand-specific motifs. A contrasting matte-textured accent layer in the brand's secondary signature color (rimmed with a fine metallic line) grazes the extreme upper-left edge; a heavily blurred, partially cropped circular heritage seal enters the extreme bottom-right corner bearing micro-embossed origin typography (the brand's founding city or country).
+
+Extreme Macro Optics & Lighting: Captured at minimum focus distance on a 100mm macro lens wide open at f/1.4 for a radically shallow, wafer-thin depth of field. Razor-sharp critical focus locks strictly onto the center of the raised brand emblem and the immediate pebbled micro-grain directly touching it. Beyond that tiny focal plane, the entire lower foreground and the entire upper third of the embossed surface plunge aggressively into heavy, creamy, dreamy optical blur, turning the distant fine metallic foil lines into glowing specular bokeh highlights. Warm directional studio raking light skims low across the surface from the side, casting delicate crisp micro-shadows behind the raised logo and igniting sparkling metallic glints in focus. Pure luxury analog macro photography, rich micro-contrast, fine natural film grain. Vertical 3:4 aspect ratio.
+```
+
+</details>
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZsWbwqXQAAZpn7.jpg" width="700" alt="Luxury Embossed Brand Macro">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [AmirMušić](https://x.com/AmirMushich) | [X / Twitter](https://x.com/AmirMushich/status/2133324405975449865) | 2026-12-16 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2133324405975449865)**
+
+</div>
+
+---
+
+### No. 4: Blue and White Spring Portrait Cover
+
+![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
+
+#### 📚 Description
+
+Creates a realistic spring editorial cover featuring a woman beneath a blue sky, delicate flowers, crisp botanical shadows, and minimalist typography.
+
+#### 🌟 Prompt
+
+Theme: A cover featuring a blue sky and white flowers. Subject: An adult woman in her twenties. In a vertical …
+
+<details>
+<summary>Show full prompt</summary>
+
+```
+Theme:
+A cover featuring a blue sky and white flowers.
+
+Subject:
+An adult woman in her twenties. In a vertical editorial layout, position her to the right of center, with her shoulders opened toward the camera, her neck elongated, and her chin raised toward the blue sky.
+
+Person and expression:
+Both eyes are closed; the bridge of her nose, covered by floral shadows, tilts upward, and her glossy, round-contoured lips are slightly parted. Fine brown bangs fall across her forehead. Small white flowers and a few pale blue flowers spread along the waves of her hair as it moves near her shoulders. Her chin and collarbones have a bright, warm skin tone. Strong sunlight casts floral shadows around her eyes and creates a distinct shadow from beneath her chin down her neck.
+
+Clothing and pose:
+A glossy dark blue camisole with thin blue shoulder straps and fabric twisted at the center of the chest. From the shoulders, the outer lines of her upper arms descend toward the edges of the vertical frame. Her hands and legs remain outside the frame.
+
+Background and lighting:
+Against the blue-sky background, include fine white lines, circles, a semi-transparent blue square, and the text “BLOOM” and “VOL.03 SPRING EDITION.” On the left, place a wide off-white paper-colored band containing the dark navy magazine title “LUMI,” read from bottom to top, with a barcode in the lower-left corner.
+
+Composition and camera:
+Use a vertical frontal composition viewed from a low angle, looking upward at the face and chest and revealing the underside of the nose and chin. Preserve the entire typographic band to the left of the person all the way to the edge.
+
+Texture and style:
+Combine the contrast of vivid blue and paper tones with fine branch shadows falling across the skin, satin highlights, and delicate editorial ruling lines.
+```
+
+</details>
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZcGsjIbsAAvlpy.jpg" width="700" alt="Blue and White Spring Portrait Cover">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [Prompt アトリエ｜AI画像プロンプト](https://x.com/CyberTotal2026) | [X / Twitter](https://x.com/CyberTotal2026/status/2133448607848382706) | 2026-12-17 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2133448607848382706)**
+
+</div>
+
+---
+
+### No. 5: Soft Focus Pencil Sketch
+
+![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
+
+#### 📚 Description
+
+Creates a dreamy, ethereal illustration with soft blurred lines, subtle shading, and gently blended pencil marks in two colors.
+
+#### 🌟 Prompt
+
+```
+[SUBJECT] depicted in a Soft Focus Sketch, with gentle, blurred lines and subtle shading. Create a dreamy, ethereal atmosphere by blending [COLOR1] and [COLOR2] pencil marks
+```
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZ-PFuZXMAAVtml.jpg" width="700" alt="Soft Focus Pencil Sketch">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [LudovicCreator](https://x.com/LudovicCreator) | [X / Twitter](https://x.com/LudovicCreator/status/2134582090121277634) | 2026-12-20 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2134582090121277634)**
+
+</div>
+
+---
+
+### No. 6: Minimalist Backstage Fashion Portrait
+
+![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
+
+#### 📚 Description
+
+Creates a full-body, backstage-style fashion photograph of a woman with an exceptionally long braid, a black outfit, and combat boots posing in a minimalist interior.
+
+#### 🌟 Prompt
+
+Full-body, fashion photograph in a backstage style: a slim, athletic woman stands in the center of the frame …
+
+<details>
+<summary>Show full prompt</summary>
+
+```
+Full-body, fashion photograph in a backstage style: a slim, athletic woman stands in the center of the frame against a smooth cream-white wall with a white baseboard and light gray floor. Her hair is pulled back into one long, thick braid that falls over her shoulder onto her chest; the braid is very long. Her face is turned three-quarters, her gaze directed to the side, with a calm and focused expression and bold makeup. She is wearing a fitted sleeveless black top with a round neckline, black high-waisted shorts, and a black belt with a large gold-toned rectangular buckle. On her hips are black leather garter straps with small attached patch pockets at the sides; she is wearing a black watch on her wrist. Her legs are positioned apart in a stable stance, her arms hanging freely at her sides, with a slight contrapposto. On her feet are black knee-high combat boots with buckles. The lighting is soft, diffused, and frontal, creating a gentle shadow on the wall behind the figure. The palette is restrained: black, cream, a gold accent, and warm skin tones. Eye-level camera, vertical composition, sharp focus on the figure, minimalist interior, fashion-reportage atmosphere.
+```
+
+</details>
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZuJoUubgAEzIdN.jpg" width="700" alt="Minimalist Backstage Fashion Portrait">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [dreamy digital arts](https://x.com/dreamydigiarts) | [X / Twitter](https://x.com/dreamydigiarts/status/2133879957185347857) | 2026-12-18 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2133879957185347857)**
+
+</div>
+
+---
+
+### No. 7: Soft-Light Orbit Spring Fragrance Launch Poster
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -87,50 +394,23 @@ Turn the composition into a launch poster for a new spring fragrance, preserving
 
 ---
 
-### No. 2: Wild Handwritten Emotional Posters
+### No. 8: Inside-the-Object Small-Print Posters
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Creates a four-poster vertical series combining emotional film photography, fluorescent expressionist handwriting, and independent magazine-style editorial layouts.
+Creates photorealistic worm’s-eye posters from inside giant everyday objects, turning their built-in small print into the headline while a person peers through the opening.
 
 #### 🌟 Prompt
 
-Create a series of emotional art posters based on the concept “wild handwritten typography × film …
+9:16 photorealistic poster. Worm's-eye view from INSIDE the bottom of a giant [everyday object], camera on …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Create a series of emotional art posters based on the concept “wild handwritten typography × film photography.”
-
-【Series theme】: Verbs of Life / VERBS OF LIFE
-【Number of images】: 4
-【Aspect ratio】: 9:16 vertical
-【Text language】: Chinese main title + English subtitle
-【Example themes】: Disorder, Breathe, Stay, and Strive — these may be replaced.
-
-The four posters should respectively depict:
-
-1. Disorder: a dancer spinning freely under intense red lighting, with fluorescent mint-cyan strokes swirling along the movement path of the body. Main title: “You Don’t Have to Live Within Standard Answers.”
-2. Breathe: a person rising through deep-blue seawater toward the bright surface, with fluorescent rose-pink strokes freely expanding with the current. Main title: “Return Yourself to the Freedom of Breathing.”
-3. Stay: an open meadow in violet-pink twilight, with a person standing still and feeling the evening breeze while bright apricot-yellow strokes flow horizontally with the wind. Main title: “Slow Down; the World Won’t Go Away.”
-4. Strive: a desert road under orange-violet twilight, with a young person running toward the distance while fluorescent yellow-green strokes extend along the road’s perspective. Main title: “Where the Heart Leads, Keep Moving Forward.”
-
-Use full-bleed, realistic emotional photography as the background, combining it with oversized expressionist handwritten typography, fluorescent contrasting colors, 35mm film grain, rough printed-ink texture, and an independent magazine-style editorial layout.
-
-The Chinese main title should use free, untamed handwritten letterforms with natural pressure variation, dry-brush gaps, strong thick-to-thin contrast, and exaggerated extended strokes. Break the conventional writing baseline through shifts in scale, staggered placement, tilting, and asymmetrical composition. Let the text grow naturally with the person’s movement, the direction of the environment, and the emotion, becoming a central part of the visual composition.
-
-Set the English subtitle in bold, compact, narrow, italic, sans-serif uppercase lettering, creating a contrast between order and the wild freedom of the handwriting. Add theme-related short phrases in Chinese and English, small editorial information, a series wordmark, and a limited number of freehand strokes to form a complete, rich, and layered poster design.
-
-The photography should preserve authentic human poses, natural light and shadow, saturated colors, delicate film grain, and a distinct emotional atmosphere. Use dark photographic environments to emphasize the bright, contrasting text. The typography should have a dense, physical printed-ink texture, without neon glow effects.
-
-All four works should maintain a consistent typographic language, photographic texture, color logic, and editorial layout. However, independently design the composition, human action, text direction, and relationship between image and typography for each theme.
-
-Avoid ordinary photography with text simply overlaid, standard calligraphy fonts, mechanical layouts, excessive minimalism, a cheap motivational-poster look, artificial CGI textures, meaningless decoration, illegible or garbled text, watermarks, and artwork numbering.
-
-Generate four independent, complete, high-resolution art posters in sequence. Output each poster separately, with no collage or four-panel grid.
+9:16 photorealistic poster. Worm's-eye view from INSIDE the bottom of a giant [everyday object], camera on its floor looking straight up. Its walls rise like architecture in glossy cherry red. [A mint-green part of the object: ribbon / spoon / strap] crosses the opening, framing a pale winter sky. A real person [who + what they're doing] leans over the rim, looking in. 14mm lens, daylight, symmetry. On the floor, huge bold cream letters [stamped / glazed / embroidered] into the material: "[LINE]". One small label on the wall: "[small joke]". Only cherry red, mint green, cream, plus sky.
 ```
 
 </details>
@@ -138,7 +418,7 @@ Generate four independent, complete, high-resolution art posters in sequence. Ou
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZgruoLaIAAOcNm.jpg" width="700" alt="Wild Handwritten Emotional Posters">
+<img src="https://image.moge.ai/prompt_media/HZ6Doa6XQAADzmS.jpg" width="700" alt="Inside-the-Object Small-Print Posters">
 </div>
 
 <br>
@@ -147,19 +427,19 @@ Generate four independent, complete, high-resolution art posters in sequence. Ou
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2132502756271518205) | 2026-12-14 |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2134288125346336790) | 2026-12-19 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132502756271518205)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2134288125346336790)**
 
 </div>
 
 ---
 
-### No. 3: Premium 3×3 Brand Identity Grid
+### No. 9: Premium 3×3 Brand Identity Grid
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -232,7 +512,7 @@ No people, no unrelated brand names, no inconsistent logos, no random typography
 
 ---
 
-### No. 4: Science Discovery Editorial Poster
+### No. 10: Science Discovery Editorial Poster
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -299,23 +579,23 @@ FROM rolls, own, mech, copy, space
 
 ---
 
-### No. 5: Hyperrealistic 3D Celebrity Caricature
+### No. 11: Retro Scooter Anime Poster
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates a full-body 3D celebrity caricature with an oversized head, exaggerated yet recognizable features, lifelike skin, and cinematic lighting on a clean white background.
+Creates a retro anime poster illustration featuring a dreamy girl on a vintage scooter, bold coral typography, and a limited pale-yellow and navy palette.
 
 #### 🌟 Prompt
 
-A hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet recognizable facial features, …
+Graphic poster-style anime illustration with flat colors, fine ink linework and bold typographic design. A …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-A hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet recognizable facial features, authentic skin pores, fine wrinkles, natural blemishes, subsurface scattering, realistic eyes, detailed hair strands, [signature outfit], [expressive pose], humorous proportions, lifelike human skin shaders, high-resolution PBR textures, photorealistic CGI rendering, cinematic studio lighting, full-body character, clean white background
+Graphic poster-style anime illustration with flat colors, fine ink linework and bold typographic design. A girl with long dark hair and round glasses stands in profile on the floorboard of a vintage coral-red scooter, gripping the handlebar and gazing upward with a dreamy expression, shown in full body from the side. She wears a navy peacoat with a striped scarf, a gray plaid skirt, black socks and white sneakers with blue accents, and carries a bulky coral-red hiking backpack covered in straps and carabiners. Behind her, huge coral-red block letters and abstract typographic shapes fill a pale yellow background, with small barcode and text details in the corners. Retro-futuristic mood in coral red, pale yellow and navy.
 ```
 
 </details>
@@ -323,7 +603,7 @@ A hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet r
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZfq1zPbgAAjBDi.jpg" width="700" alt="Hyperrealistic 3D Celebrity Caricature">
+<img src="https://image.moge.ai/prompt_media/HZqNa2qbMAA0i6I.jpg" width="700" alt="Retro Scooter Anime Poster">
 </div>
 
 <br>
@@ -332,35 +612,53 @@ A hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet r
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2132431183472742426) | 2026-12-14 |
+| [Kei🍤衣装本舗](https://x.com/AI_Kei75) | [X / Twitter](https://x.com/AI_Kei75/status/2133172885313454289) | 2026-12-16 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132431183472742426)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2133172885313454289)**
 
 </div>
 
 ---
 
-### No. 6: Nightlife Portrait in a Forest-Green Lace Dress
+### No. 12: Golden-Hour Korean Woodland Portrait
 
 ![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
 
 #### 📚 Description
 
-Recreates an ultra-photorealistic direct-flash portrait in a nightlife lounge, preserving the face, pose, chair, and environment while changing the black lace dress to deep forest green.
+Creates a photorealistic editorial portrait of a young Korean woman leaning on a rustic woodland fence, illuminated by warm golden-hour light with windswept hair and a melancholic cinematic mood.
 
 #### 🌟 Prompt
 
-Ultra-photorealistic vertical 9:14 nighttime fashion portrait of a young woman seated in a rounded white …
+Create an ultra-realistic, breathtaking portrait of a naturally beautiful young Korean woman with elegant …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Ultra-photorealistic vertical 9:14 nighttime fashion portrait of a young woman seated in a rounded white lounge chair inside a dim social venue, photographed frontally with direct on-camera flash. Faithfully preserve the reference face, light hazel-green eyes, bronze complexion, center-parted slicked-back dark brunette hair, serious expression, natural anatomy, seated pose, hand placement, French manicure, gold jewelry, perspective, framing, and environment. Change only the black outfit into a deep forest-green #183D30 floral lace corset-style mini dress while retaining the nude lining, lace pattern, structural seams, thin straps, length, coverage, and textile detail. Preserve the wooden railing, background guests, blue-striped shirt, large dark speaker, deep shadows, and authentic consumer digital-camera imperfections.
+Create an ultra-realistic, breathtaking portrait of a naturally beautiful young Korean woman with elegant Korean facial features, delicate facial proportions, luminous natural skin, expressive almond-shaped dark brown eyes, a refined nose, and soft, naturally rosy lips.
+
+Subject & Expression: She has an effortlessly beautiful Korean actress/model appearance, with a gentle, dreamy and slightly melancholic expression. She gazes directly into the camera with a subtle, captivating look.
+
+Hair: Long, silky, naturally black hair with a soft side part. A gentle breeze moves loose strands across her face, partially covering one eye, creating an authentic candid photography moment.
+
+Pose: She leans over a rustic, weathered wooden fence, resting her folded arms on the railing and gently placing her chin near her hands. Her posture is relaxed and graceful.
+
+Outfit: An oversized, chunky-knit dark chocolate brown sweater with a thick knitted texture, long sleeves and a relaxed, slightly off-shoulder neckline.
+
+Background & Environment: A beautiful natural woodland setting with deep emerald-green foliage, rustic wooden fencing and softly blurred autumn leaves in the foreground. The background should feel peaceful, intimate and cinematic.
+
+Lighting: Warm golden-hour sunlight illuminates her face, creating delicate highlights on her skin and beautiful natural shadows. Soft sunlight filters through surrounding trees.
+
+Photography: Vertical 3:4 composition, professional Korean fashion magazine editorial, 85mm portrait lens, f/1.8, shallow depth of field, creamy bokeh, natural skin texture, subtle film grain, realistic hair details and sophisticated cinematic color grading.
+
+Final Aesthetic: The visual appeal of a high-end Korean actress photoshoot, effortlessly elegant, dreamy, feminine, naturally captivating and photorealistic.
+
+Negative Prompt: Westernized facial features, exaggerated makeup, artificial beauty filters, plastic skin, doll-like appearance, over-retouching, distorted facial anatomy, extra fingers, unnatural hands, CGI appearance, cartoon styling, oversaturation, watermarks.
 ```
 
 </details>
@@ -368,7 +666,7 @@ Ultra-photorealistic vertical 9:14 nighttime fashion portrait of a young woman s
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZe1F-YbAAABmGk.jpg" width="700" alt="Nightlife Portrait in a Forest-Green Lace Dress">
+<img src="https://image.moge.ai/prompt_media/HZt1IGmaIAADgrI.jpg" width="700" alt="Golden-Hour Korean Woodland Portrait">
 </div>
 
 <br>
@@ -377,19 +675,19 @@ Ultra-photorealistic vertical 9:14 nighttime fashion portrait of a young woman s
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [filip](https://x.com/filipugc) | [X / Twitter](https://x.com/filipugc/status/2132372091580383673) | 2026-12-14 |
+| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2133427645195104720) | 2026-12-17 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132372091580383673)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2133427645195104720)**
 
 </div>
 
 ---
 
-### No. 7: Premium 3×3 Grid Product Campaign
+### No. 13: Premium 3×3 Grid Product Campaign
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -468,24 +766,65 @@ Output one cohesive 9:16 luxury product campaign containing exactly nine symmetr
 
 ---
 
-### No. 8: 1965 Retrofuturist Symmetrical Film Scene
+### No. 14: Second Glance Optical Illusion Poster Series
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Creates a photorealistic 1960s retrofuturist film scene with symmetrical composition, practical sets, soft cinematic lighting, and 35mm film grain.
+Creates four vertical photographic posters combining double-meaning illusions, saturated monochromatic settings, Swiss typography, and vintage advertising aesthetics.
 
 #### 🌟 Prompt
 
+Create a series of 4 separate, standalone 9:16 vertical optical illusion posters titled “SECOND GLANCE”. …
+
+<details>
+<summary>Show full prompt</summary>
+
 ```
-[Subject and action] in [setting], photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw
+Create a series of 4 separate, standalone 9:16 vertical optical illusion posters titled “SECOND GLANCE”. Generate each poster as an individual full-resolution image. No collage, grid or combined composition.
+
+Combine surreal conceptual photography, bold European cultural poster design, Swiss typography and vintage advertising aesthetics. Each image should reveal a second meaning upon closer inspection.
+
+Use highly saturated monochromatic environments, dramatic directional lighting, elongated shadows, realistic materials, subtle analog film grain and tactile print textures. Integrate oversized condensed sans-serif typography with smaller editorial text. Let typography follow the composition, movement and negative space of each scene.
+
+SUNNY SIDE UP
+
+A perfectly overhead photograph of four adult female dancers wearing enormous irregular ivory-white sculptural skirts and glossy golden-yellow hemispherical hats. From above, they resemble giant fried eggs running across a vivid vermilion floor. Exposed arms, black stockings and polished dance heels reveal the illusion. Dramatic long crimson shadows, swirling fabric and asymmetrical edge cropping. Oversized staggered black typography.
+
+Text: “SUNNY SIDE UP”, “Breakfast in Motion”, “A celebration of food, dance and everyday joy.”
+
+OUT OF ORBIT
+
+An extreme low-angle sports photograph against an electric cobalt-blue studio. A macro orange basketball dominates the foreground, surrounded by a tilted silver metal hoop passing behind and across the sphere, creating the illusion of Saturn. An airborne basketball player in vintage ivory sportswear reaches toward the enormous ball. Extreme forced perspective, detailed rubber texture, metallic reflections and dynamic anatomy. Massive ivory typography across the lower composition.
+
+Text: “OUT OF ORBIT”, “Gravity is a challenge.”, “Movement. Balance. Freedom.”
+
+TAKE FLIGHT
+
+A woman in a flowing cobalt-blue dress tosses four open ivory books into the air against a saturated lemon-yellow wall. Carefully positioned directional lighting transforms their curved pages into enormous flying bird silhouettes through cast shadows alone. A large cropped book in the foreground, ascending diagonal movement and dramatically angled black typography. No actual birds.
+
+Text: “TAKE FLIGHT”, “Open a book. Go somewhere else.”, “A celebration of reading and imagination.”
+
+THE SPACE BETWEEN
+
+Two closely facing adult profiles, a woman and a man wearing sculptural black garments, photographed against vivid emerald green. Their foreheads, noses, lips, chins and shoulders precisely shape a classical goblet entirely through negative space, inspired by Rubin’s vase illusion. Deep photographic silhouettes, subtle copper highlights, realistic skin and velvet textures. Ivory typography distributed across opposite dark corners. No physical vase.
+
+Text: “THE SPACE BETWEEN”, “Two faces. One conversation.”, “What do you see in the silence?”
+
+Include a small “SECOND GLANCE” signature naturally integrated into each composition.
+
+Maintain consistent art direction across all four posters while varying camera angles, spatial relationships, typography placement, visual rhythm and illusion techniques. Every poster must have its own distinctive composition and an immediately recognizable visual surprise.
+
+Avoid generic layouts, repeated templates, artificial CGI, decorative stars, numbering, logos, watermarks and unnecessary text. Render all typography accurately. Generate four independent finished posters.
 ```
+
+</details>
 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZarWnmXIAAWNr4.jpg" width="700" alt="1965 Retrofuturist Symmetrical Film Scene">
+<img src="https://image.moge.ai/prompt_media/HZwSx8lbIAMgAQ2.jpg" width="700" alt="Second Glance Optical Illusion Poster Series">
 </div>
 
 <br>
@@ -494,19 +833,19 @@ Creates a photorealistic 1960s retrofuturist film scene with symmetrical composi
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [MayorkingAI](https://x.com/MayorKingAI) | [X / Twitter](https://x.com/MayorKingAI/status/2132080535690518608) | 2026-12-13 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2133601143158968709) | 2026-12-17 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132080535690518608)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2133601143158968709)**
 
 </div>
 
 ---
 
-### No. 9: Abstract Visual Identity Poster
+### No. 15: Abstract Visual Identity Poster
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -653,7 +992,7 @@ Make it high quality for frame printing at 50 × 70 centimeters.
 
 ---
 
-### No. 10: Versatile Editorial Culture Poster
+### No. 16: Versatile Editorial Culture Poster
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -699,47 +1038,24 @@ Negative Prompt: generic corporate flyer, stock template, predictable centered l
 
 ---
 
-### No. 11: Vintage Modernist Travel Poster
+### No. 17: Paper-Cut Folk Story
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates a collectible travel poster featuring a monumental architectural landmark, flowing ink lines, organic color fields, and a refined vintage print texture.
+Creates a charming full-body character illustration performing a simple action, with layered handmade paper textures and a poetic children’s book atmosphere.
 
 #### 🌟 Prompt
 
-Create a sophisticated collectible travel poster celebrating [CITY], featuring [LANDMARK] as the single …
-
-<details>
-<summary>Show full prompt</summary>
-
 ```
-Create a sophisticated collectible travel poster celebrating [CITY], featuring [LANDMARK] as the single dominant architectural subject.
-
-Illustrate the landmark with exceptionally delicate, flowing black ink contour lines inspired by continuous-line drawing and lyrical modernist abstraction. Preserve its recognizable architectural silhouette and distinctive structural details while allowing long, graceful, autonomous lines to wander, overlap, intersect, and extend beyond the building itself.
-
-Introduce large, irregular, organic fields of flat color that drift independently of the drawn contours. Use a restrained vintage palette of warm peach ivory, muted saffron yellow, dusty slate blue, soft salmon pink, and desaturated sage green.
-
-Compose the landmark on a monumental scale, occupying most of the canvas, with an asymmetrical layout, poetic cropping, and generous breathing space. Incorporate subtle location-specific environmental motifs and a small number of delicately drawn human figures for scale.
-
-Use a warm cream paper background, fine paper grain, subtle matte pigment texture, and the understated tactile quality of vintage art prints.
-
-Add the city name in small, elegant, understated typography, carefully integrated into the composition.
-
-The overall aesthetic should feel like a fusion of mid-century modernist illustration, lyrical abstraction, organic color-field art, and expressive architectural drawing — refined, whimsical, timeless, and gallery-worthy.
-
-Avoid heavy outlines, rigid geometric color blocking, photorealism, conventional watercolor rendering, gradients, three-dimensional effects, excessive architectural detailing, and generic tourist-poster compositions.
-
-Vertical 4:5 aspect ratio, premium fine-art travel poster.
+Paper cut-out animation of a [subject] [simple action], full-body character, layered paper shapes, handmade paper texture, visible cut edges, soft shadows between layers, flat colorful paper tones, slightly imperfect handcrafted details, minimal paper-collage scenery, charming folk story aesthetic, gentle stop-motion feel, poetic children’s book atmosphere, clean white background
 ```
-
-</details>
 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZVs91FaUAAKFKi.jpg" width="700" alt="Vintage Modernist Travel Poster">
+<img src="https://image.moge.ai/prompt_media/HZk0MsyaYAAnvnt.jpg" width="700" alt="Paper-Cut Folk Story">
 </div>
 
 <br>
@@ -748,35 +1064,89 @@ Vertical 4:5 aspect ratio, premium fine-art travel poster.
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2131729953397834055) | 2026-12-12 |
+| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2132793305159397710) | 2026-12-15 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131729953397834055)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132793305159397710)**
 
 </div>
 
 ---
 
-### No. 12: Old-World Tea Portrait with a Black Cat
+### No. 18: Medieval Villains and Character Reference Sheets
 
 ![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
 
 #### 📚 Description
 
-Creates a sophisticated, slightly mysterious portrait of a young woman in a pink dress holding an ornate teacup, with a black cat resting on her lap in an old-world setting.
+Creates cinematic full-body portraits and three-panel photographic reference sheets for a sword-wielding captain, an axeman, and a young crossbowman in grounded medieval dark fantasy.
 
 #### 🌟 Prompt
 
-A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly …
+A full-body photograph of a medieval poacher captain standing alone on the shallow rocky margin of a flooded …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly at the viewer with striking blue eyes and subtle pink makeup. She wears an elegant, high-necked, deep pink dress featuring a lace overlay on the shoulders and arms, and a fitted bodice. She delicately holds a decorative ceramic teacup, rich with gold accents and a classical motif, in her right hand. Seated in what appears to be a richly decorated, old-world setting with a large, ornate gold-framed painting blurred in the background, a glossy black cat with gold eyes rests on her lap, completing this sophisticated and slightly mysterious scene.
+A full-body photograph of a medieval poacher captain standing alone on the shallow rocky margin of a flooded ravine, his entire head and both boots visible. A lean powerful man aged 43, long crooked nose, pale hazel eyes, dark brown hair tied behind his neck, short pointed beard, quietly threatening expression. He wears an oxblood leather brigandine with brass rivets over long charcoal wool sleeves, a short brown shoulder mantle, split leather riding panels and tall leather boots. One broad arming sword held downward in his right hand beside his leg, left hand empty. Damp clothing, traces of mud, believable medieval craftsmanship. Dark water and a dark rocky cliff face behind him, dim natural lighting casting soft shadows, subdued earthy browns and charcoal greys, realistic skin and material texture, grounded live-action dark fantasy, complete figure and sword clearly framed with generous margins.
+
+Create ONE new photographic 16:9 reference sheet for ONLY the POACHER CAPTAIN in FIRST of the three newly attached ravine photographs. Those photos are original identity references, ignore all earlier characters and sheets.
+
+Strict exact likeness of first man: lean older adult, long narrow weathered face, pale blue-gray eyes, receding wet swept-back gray-brown hair with short curly nape, short graying beard, stern calculating expression.
+
+Preserve deep oxblood brass-studded leather brigandine with multiple front buckle closures, dark gray wool sleeves, worn curved steel shoulder plates, brown scarf short shoulder drape, long dark leather skirt panels, belt pouches and original sheathed sidearm at anatomical LEFT front hip, muddy tall dark boots.
+
+Exactly three equal vertical panels thin dark separators: LEFT complete FRONT full body, CENTER TRUE BACK full body same scale baseline pose, RIGHT large frontal face shoulders eyes open.
+
+Sword in anatomical RIGHT hand held low OUTSIDE right leg with continuous steel blade clear of legs and entire tip in frame, preserve original brass curved guard and pommel. Same right hand and pose after rotation. Same front-left sheathed sidearm stays there, never relocate to rear; opaque layers and body naturally occlude it.
+
+Rotate exact costume keeping scarf above plates, belt straps and attachments consistent. Infer unseen rear conservatively no elaborate ornaments. Full boots head weapons inside generous margins.
+
+Real actor tangible practical costume, photographic unretouched skin fine age-appropriate lines subtle color and reflectivity variation, authentic metal thickness woven wool and leather.
+
+Shared neutral mid-gray studio seamless soft off-axis key gentle fill natural contact shadows neutral exposure, no ravine water text labels extra panels CGI illustration smoothing or new gear.
+
+A full-body photograph of a broad-shouldered medieval poacher standing alone on the shallow rocky margin of a flooded ravine, his entire head and both boots visible. A heavily built man aged 35, thick neck, flattened nose, close-cropped fair hair, heavy stubble, naturally shaped ears, impatient threatening expression. He wears a dark iron breastplate over a mustard-brown padded jack, thick folded wool collar, reinforced leather elbow guards, wide leather belt, charcoal trousers and heavy boots. One compact broad-headed axe held downward in his right hand beside his leg, left hand empty. Damp clothing, traces of mud, convincing iron weight and thick stitched seams. Dark water and a dark rocky cliff face behind him, dim natural lighting casting soft shadows, subdued earthy browns and charcoal greys, realistic skin and material texture, grounded live-action dark fantasy, complete figure and axe clearly framed with generous margins.
+
+Create ONE photographic 16:9 reference sheet of ONLY broad-shouldered AXEMAN from SECOND of three latest original ravine photographs, NOT captain or crossbowman.
+
+Exact original face identity: middle-aged heavy muscular adult, extremely short gray buzz cut, thick short salt pepper beard and mustache, broad square face, pale blue eyes, dirt and small forehead abrasions, threatening stern expression.
+
+Preserve BOTH rounded worn steel pauldrons and articulated upper arm plates, dark battered steel breastplate, mustard ochre padded gambeson sleeves and short skirt, thick quilted folded hood collar, rectangular steel forearm splints strapped over padding, broad brown belt long loose strap, dark charcoal quilted trousers and muddy tall boots.
+
+Axe low in anatomical RIGHT hand complete haft and steel head outside leg silhouette; left hand empty; original sheathed dagger on anatomical LEFT front waist remains there naturally occluded from back, no duplicate weapons or added rope.
+
+Exactly three equal vertical panels thin dark lines: LEFT full body FRONT, CENTER full body TRUE BACK same scale baseline stance and right-hand axe grip after rotation, RIGHT large forward face shoulders eyes open. Entire head boots and weapon visible with margins.
+
+Rotate same armor and garment with plausible consistent strap attachments and layer occlusion; conservatively infer simple rear armor and hood shape, no invented ornaments.
+
+Real actor authentic practical costume, photograph living unretouched weathered skin fine pores natural color variation no exaggerated aging, physical steel leather woven padded cloth.
+
+Shared neutral gray seamless studio backdrop broad soft off-axis key gentle fill neutral exposure contact shadows. No scenery water labels text extra views CGI illustration smoothing or identity changes.
+
+A full-body photograph of a medieval crossbowman standing alone on the shallow rocky margin of a flooded ravine, his entire head and both boots visible. A wiry man aged 29, narrow angular face, deep-set brown eyes, straight shoulder-length sandy hair tucked behind his ears, clean-shaven jaw, calculating watchful expression. He wears a moss-brown wool hunting coat with a fitted dark leather shoulder yoke, russet sleeves, small rectangular steel chest plates, a leather bolt case at his right hip, dark hose and knee-high boots. One heavy walnut crossbow held horizontally in both hands at waist height, its steel bow and wooden stock clearly defined. Damp clothing and traces of mud. Dark water and a dark rocky cliff face behind him, dim natural lighting casting soft shadows, subdued earthy browns and charcoal greys, realistic skin and material texture, grounded live-action dark fantasy, complete figure and crossbow clearly framed with generous margins.
+
+Create ONE new photographic 16:9 reference sheet for ONLY YOUNG BLOND CROSSBOWMAN from THIRD of three latest original ravine source photos, not captain axeman or prior generated characters.
+
+Exact source facial identity young adult male slender lean build angular narrow face strong youthful jaw clean-shaven pale gray-blue eyes dirty fair skin, tangled dirty blond hair loosely swept back with loose ear-length strands. Hard wary expression.
+
+Preserve faded ochre tan long tattered coat with rectangular dark steel reinforcement patches down front, dark steel/leather shoulder chest yoke, long tan sleeves reddish-brown forearm wraps, diagonal brown strap and brass buckle, rope and belt, original sheathed knife anatomical LEFT front hip, hollow cylindrical brown bolt case on RIGHT hip and brown pouch/bolts at LEFT hip, dark trousers muddy tall boots.
+
+Exactly three equal panels separated by thin dark lines: LEFT complete full body front, CENTER true full body back same scale baseline stance, RIGHT large frontal head shoulders portrait eyes open.
+
+Entire wooden steel CROSSBOW held horizontally across FRONT waist in both hands matching source, anatomical right hand rests on rear stock viewer-left in front and anatomical left supports fore-end viewer-right, whole stock limbs stirrup string visible with generous margins.
+
+In back view rotate same arm positions: elbows stay bent carrying crossbow at FRONT waist; hands and central weapon physically hidden by torso and opaque coat; only extremities extending beyond body may be visible, never place crossbow on his back or show through coat.
+
+Same anatomical hip gear and consistent straps, no extra props. Match exact source costume and facial likeness, conservative unseen rear construction with plain cloth rear coat not invented all-over metal patches. Entire boots head coat and weapon within canvas.
+
+Real photographed adult actor practical physical costume, unretouched natural skin varied color reflectivity fine pores and individual hair, authentic wood steel leather cloth no plastic surfaces.
+
+Shared neutral mid-gray seamless studio soft off-axis key gentle fill grounded shadows balanced neutral exposure no scenery water text labels extra panels CGI illustration or beauty retouching.
 ```
 
 </details>
@@ -784,7 +1154,7 @@ A captivating portrait of a young woman with short, sleek black hair and a strai
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZaUittaAAAUxIw.jpg" width="700" alt="Old-World Tea Portrait with a Black Cat">
+<img src="https://image.moge.ai/prompt_media/HZlYfdGXkAAxLy1.jpg" width="700" alt="Medieval Villains and Character Reference Sheets">
 </div>
 
 <br>
@@ -793,19 +1163,19 @@ A captivating portrait of a young woman with short, sleek black hair and a strai
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Smiling Khan](https://x.com/AIwithkhan) | [X / Twitter](https://x.com/AIwithkhan/status/2132054810958438754) | 2026-12-13 |
+| [DrSadek](https://x.com/DrSadek_) | [X / Twitter](https://x.com/DrSadek_/status/2132834494768193727) | 2026-12-15 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132054810958438754)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132834494768193727)**
 
 </div>
 
 ---
 
-### No. 13: Vayen Luxury Winter Fashion Campaign
+### No. 19: Vayen Luxury Winter Fashion Campaign
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -850,23 +1220,55 @@ Create an ultra-realistic luxury winter fashion beauty campaign featuring a youn
 
 ---
 
-### No. 14: Honest Excuse Embroidered Sampler
+### No. 20: Experimental Boundaries of the Senses Poster Series
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Creates a minimalist photograph of a hand-embroidered sampler that turns an everyday excuse into a traditional family motto using only four thread colors.
+Creates four vertical contemporary art posters exploring sight, hearing, touch, and smell through poetic photography, experimental bilingual typography, coarse film grain, and contrasting colors.
 
 #### 🌟 Prompt
 
-Close photograph of a hand-embroidered sampler on natural oatmeal linen, vertical 9:16, flat lay, soft …
+Create a series of contemporary experimental art posters with a unified visual language around 【Series …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Close photograph of a hand-embroidered sampler on natural oatmeal linen, vertical 9:16, flat lay, soft daylight, no hoop, no frame. Motif: [YOUR SMALL OBJECT OR SCENE]. Motto on two lines, first line: [LINE ONE], second line: [LINE TWO]. Everything is stitched in thick cotton thread: satin stitch for filled shapes, backstitch outlines, French knots for small dots. Visible individual stitches, thread sheen, slight puckering of the linen, cloth weave clearly visible. Thread colours only: forest green, rust, cream, charcoal. One small motif in the centre, large calm area of bare linen around it, a thin stitched border of tiny rust crosses near the edges like an old family sampler. The motto is stitched in neat charcoal backstitch capitals under the motif, spelled exactly as given, no other text.
+Create a series of contemporary experimental art posters with a unified visual language around 【Series theme:】 and 【Four subthemes:】. The default theme is “The Boundaries of the Senses,” respectively representing sight, hearing, touch, and smell.
+
+Visual style:
+
+Combine poetic art photography, experimental Chinese-English typography, coarse film-grain texture, a high-contrast two-color printing aesthetic, and asymmetrical editorial design. The images should feature rich colors, deep shadows, translucent highlights, authentic material textures, and a dense yet rhythmic amount of information, achieving the design quality of an independent art magazine and a contemporary cultural poster.
+
+Core design:
+
+For each poster, select a photographic subject with a visual metaphor and establish an organic relationship among physical phenomena, material characteristics, and typographic forms. Make the text participate in the composition rather than merely placing it as information over a photographic background.
+
+The four default posters are:
+
+Sight — “Light Has Its Own Language”: ice blue and carmine red; ribbed glass refracting a human silhouette; sections of text are displaced.
+
+Hearing — “Sound Leaves Ripples”: deep purple and amber gold; vibrations across a water surface and expanding ripples; typography with an echo-like sense of movement.
+
+Touch — “Temperature Has a Shape”: coral red and icy mint green; a palm pressing against a translucent film; text deformed in the direction of the applied force.
+
+Smell — “Scent Has No Boundaries”: emerald green and warm orange; plant leaves and backlit mist; text gradually dissipating along the airflow.
+
+Typography and layout:
+
+Use modern Chinese Song or Mincho typefaces with strong contrast between thick and thin strokes, paired with elegant English calligraphic italic serif lettering. Deconstruct the main title into interwoven bilingual typographic groups of varied sizes. Let the long curves of the English lettering extend naturally, echoing the shape and direction of movement of the photographic subject.
+
+Add thematically meaningful bilingual phrases, microtext, semi-transparent geometric color blocks, and delicate guide lines. Use negative space to create an organic layout, establishing a clear visual hierarchy and a rhythmic balance between dense and open areas.
+
+Series consistency:
+
+The four works should maintain a consistent type system, photographic language, print texture, information density, and logic of warm-cool color contrast. However, redesign the composition, palette, subject form, typographic movement, and supporting graphics according to each individual theme. Every poster should possess its own artistic expression and practical application value.
+
+Avoid mechanical templates, regular grids, ordinary image-and-text overlays, cheap neon effects, excessively smooth CGI aesthetics, garbled text, meaningless decoration, numbering, logos, and watermarks.
+
+Directly generate four separate, complete vertical posters in a 9:16 aspect ratio. Output each poster individually; do not combine them into a collage, four-panel grid, or presentation board.
 ```
 
 </details>
@@ -874,7 +1276,7 @@ Close photograph of a hand-embroidered sampler on natural oatmeal linen, vertica
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZV3zP1XgAAvPJd.jpg" width="700" alt="Honest Excuse Embroidered Sampler">
+<img src="https://image.moge.ai/prompt_media/HZrDr_BaQAAZKD8.jpg" width="700" alt="Experimental Boundaries of the Senses Poster Series">
 </div>
 
 <br>
@@ -883,19 +1285,19 @@ Close photograph of a hand-embroidered sampler on natural oatmeal linen, vertica
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131743556754952211) | 2026-12-12 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2133241657357385886) | 2026-12-16 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131743556754952211)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2133241657357385886)**
 
 </div>
 
 ---
 
-### No. 15: Photo-Derived Visual Identity Poster
+### No. 21: Photo-Derived Visual Identity Poster
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -1086,7 +1488,7 @@ The ultimate goal is to extract a unique visual DNA from the photograph and tran
 
 ---
 
-### No. 16: Vintage City Travel Editorial Poster
+### No. 22: Vintage City Travel Editorial Poster
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -1173,23 +1575,23 @@ Ensure all typography, local-language text and requested lettering are correctly
 
 ---
 
-### No. 17: Stylized Animated Film Character
+### No. 23: Hyperrealistic 3D Celebrity Caricature
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates a polished 2D animated-film character illustration with appealing exaggerated proportions, expressive features, and a recognizable identity.
+Creates a full-body 3D celebrity caricature with an oversized head, exaggerated yet recognizable features, lifelike skin, and cinematic lighting on a clean white background.
 
 #### 🌟 Prompt
 
-Design [CHARACTER/SUBJECT] as a stylized animated film character. Use appealing exaggerated proportions, …
+A hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet recognizable facial features, …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Design [CHARACTER/SUBJECT] as a stylized animated film character. Use appealing exaggerated proportions, expressive facial features, clean shape language, carefully designed clothing folds and painterly color transitions. Preserve recognizable identity and signature details. High-quality professional animation development artwork, polished 2D illustration, subtle texture, neutral background. No character sheet, no multiple poses, no text.
+A hyperrealistic 3D caricature of [celebrity], oversized head, exaggerated yet recognizable facial features, authentic skin pores, fine wrinkles, natural blemishes, subsurface scattering, realistic eyes, detailed hair strands, [signature outfit], [expressive pose], humorous proportions, lifelike human skin shaders, high-resolution PBR textures, photorealistic CGI rendering, cinematic studio lighting, full-body character, clean white background
 ```
 
 </details>
@@ -1197,7 +1599,7 @@ Design [CHARACTER/SUBJECT] as a stylized animated film character. Use appealing 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZQ4ihwaAAA1TG3.jpg" width="700" alt="Stylized Animated Film Character">
+<img src="https://image.moge.ai/prompt_media/HZfq1zPbgAAjBDi.jpg" width="700" alt="Hyperrealistic 3D Celebrity Caricature">
 </div>
 
 <br>
@@ -1206,49 +1608,35 @@ Design [CHARACTER/SUBJECT] as a stylized animated film character. Use appealing 
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Aleena Amir](https://x.com/aleenaamiir) | [X / Twitter](https://x.com/aleenaamiir/status/2131390708234027164) | 2026-12-11 |
+| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2132431183472742426) | 2026-12-14 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131390708234027164)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132431183472742426)**
 
 </div>
 
 ---
 
-### No. 18: Flash Portrait of a Woman and a Jumping Cat
+### No. 24: Ivory Monolith Fashion Portrait
 
 ![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
 
 #### 📚 Description
 
-Creates an ultra-realistic direct-flash snapshot of a young woman in close-up and a tabby cat frozen midair during a jump.
+Creates a minimalist fashion editorial portrait of a woman in a structured ivory suit against a monolithic wall, illuminated by bold diagonal sunlight and geometric shadows.
 
 #### 🌟 Prompt
 
-A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward …
+Minimalist architectural studio editorial portrait of a young woman with sleek pulled-back dark hair and …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward the ceiling of a small room.
-
-WOMAN: A woman in her twenties with a small oval face, almond-shaped light brown eyes with soft double eyelids, straight thin brows, a slim straight nose, full lips with a natural rosy tint. Short, layered, chin-length bob in soft dark brown, flung hard toward the left side of the frame, strands separated and frozen mid-motion by the flash, a few flyaway strands standing up from the crown. She leans in close to the camera from the bottom edge of the frame, head tilted slightly forward, chin lowered, eyes looking straight into the lens. A deadpan, slightly sultry blank expression, lips closed and relaxed in a soft pout, heavy-lidded eyes. Small sparkling stud earrings. A fitted black sleeveless turtleneck top in a fine knit, with a high folded collar covering her neck and collarbones, leaving her shoulders bare. Only her head, turtleneck-covered neck, and bare shoulders are in frame.
-
-CAT: A chubby brown tabby cat with dark mackerel stripes and a pale cream belly, caught at the peak of a jump in the upper right of the frame, level with her head or slightly higher, a little farther from the camera than she is. Its belly faces the camera, all four legs are flung outward with toes spread and claws slightly out, and the tail hangs straight down. Its ears are up and its wide-open eyes, with large dark pupils, stare into the lens. Its mouth is open, with a pink tongue visible. Dense, individual fur strands, slightly ruffled by the jump, and whiskers catching the flash. Around its neck is a thin black leather collar with a small round brushed-steel tag hanging at its chest; the word "NEKO" is engraved into the metal in recessed letters, the cut grooves catching the flash.
-
-COMPOSITION: Her face sits left of center in the lower half of the frame, cropped at the upper chest; the airborne cat fills the upper right. Behind them is a plain off-white painted ceiling and the corner where it meets the upper walls, with a simple molding line. The ceiling edges bend slightly from wide-angle distortion. Deep focus, so her face and the cat are both sharp.
-
-LIGHTING: A single hard, direct flash from the camera, positioned slightly to the right of the lens, freezing the flying hair and the jumping cat. Flat, frontal light on her face with crisp specular highlights on the tip of her nose, her lips and her earrings. The cat casts a hard, dark shadow onto the wall behind it, offset to the left. The flash falls off toward the edges, darkening the corners and the lower left of the frame; the room beyond the flash's reach goes grey.
-
-SKIN: ultra-realistic bare skin, visible pores, subtle freckles, natural skin luminance, dewy texture, uneven skin tone, natural flush on cheeks, no retouching, no AI smoothing, no plastic skin, authentic skin imperfections.
-
-COLOR: Cool, neutral white balance, muted and slightly desaturated colors, a grey-white ceiling, soft contrast, the tonal feel of a film flash snapshot.
-
-no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no motion blur on the cat, no watermark, no text other than "NEKO" on the tag.
+Minimalist architectural studio editorial portrait of a young woman with sleek pulled-back dark hair and sharp features looking directly into the camera, wearing a structured cream ivory tailored suit, standing against a massive smooth ivory monolith wall with one bold diagonal shaft of warm sunlight and hard geometric shadow, hyperrealistic skin texture with visible pores, calm confident expression, luxury fashion magazine photography, shot on an 85mm lens, ultra detailed, 8K.
 ```
 
 </details>
@@ -1256,7 +1644,7 @@ no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no motio
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZaGCwRbUAA2Q_4.jpg" width="700" alt="Flash Portrait of a Woman and a Jumping Cat">
+<img src="https://image.moge.ai/prompt_media/HZe1XWQbQAAjWs9.jpg" width="700" alt="Ivory Monolith Fashion Portrait">
 </div>
 
 <br>
@@ -1265,19 +1653,19 @@ no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no motio
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [LOOPY](https://x.com/VibeEverything) | [X / Twitter](https://x.com/VibeEverything/status/2132040258556694547) | 2026-12-13 |
+| [Ozair AI](https://x.com/Ozayrr_irl) | [X / Twitter](https://x.com/Ozayrr_irl/status/2132681005681217810) | 2026-12-15 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132040258556694547)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132681005681217810)**
 
 </div>
 
 ---
 
-### No. 19: ’90s Nike Tennis Fashion Editorial
+### No. 25: ’90s Nike Tennis Fashion Editorial
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -1322,24 +1710,37 @@ Creates campaign imagery in a vintage American tennis club, blending heritage sp
 
 ---
 
-### No. 20: Space Concept Visual
+### No. 26: Worm’s-Eye Riso Collage Poster
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Creates an open-ended and imaginative visual interpretation of outer space.
+Creates a vertical editorial collage poster featuring a person in motion from ground level, an exaggerated foreground object, three-ink photocopy texture, and scattered fragments of everyday life.
 
 #### 🌟 Prompt
 
+Vertical 9:16 editorial collage poster on warm off-white paper. Hero: a real photographed {PERSON} caught …
+
+<details>
+<summary>Show full prompt</summary>
+
 ```
-Space
+Vertical 9:16 editorial collage poster on warm off-white paper. Hero: a real photographed {PERSON} caught mid-motion, {ACTION}, seen from an extreme worm's-eye view at ground level with strong wide-angle foreshortening, so that {GIANT_OBJECT} bursts toward the camera and fills the lower third while the head is small and far away. The whole figure is treated as a coarse photocopy halftone: heavy black grain in the shadows, and flat fills of exactly {PALETTE}, like a three-ink risograph over a xerox. Cut out with a thin uneven white edge, no background scene.
+
+Around the figure, scattered loosely with generous empty paper between them, {N} small sticker-like fragments in deliberately mixed media, all about {THEME}: {STICKERS}. Each fragment is small, flat, slightly rotated, some with a thin white sticker border, a few tiny hand-drawn pen doodles and arrows between them.
+
+Headline: the words "{HEADLINE}" hand-lettered in thick dry black brush marker, rough and uneven, curving along the motion of the body near the top. No other large text.
+
+Style anchors: coarse halftone xerox grain, flat saturated spot inks, off-white paper, sticker-sheet collage, extreme low-angle foreshortening. Exclude: 3D render, glossy gradients, realistic full-colour photo, tidy grid layout, brand logos, watermarks.
 ```
+
+</details>
 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZVFnqBXAAAfb5W.jpg" width="700" alt="Space Concept Visual">
+<img src="https://image.moge.ai/prompt_media/HZlr0lzXUAAlami.jpg" width="700" alt="Worm’s-Eye Riso Collage Poster">
 </div>
 
 <br>
@@ -1348,19 +1749,19 @@ Space
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131686644575297961) | 2026-12-12 |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2132855048757457097) | 2026-12-15 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131686644575297961)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132855048757457097)**
 
 </div>
 
 ---
 
-### No. 21: Traditional Chinese Baoyu Seal
+### No. 27: Traditional Chinese Baoyu Seal
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -1406,7 +1807,7 @@ Before drawing, list the components that make up each character and specify wher
 
 ---
 
-### No. 22: Ancient Pottery Pattern Lecture Poster
+### No. 28: Ancient Pottery Pattern Lecture Poster
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -1453,80 +1854,39 @@ Turn it into a poster for a public lecture on ancient pottery patterns. Use mine
 
 ---
 
-### No. 23: Hand-Drawn Manga Character Sheet
+### No. 29: Vintage Modernist Travel Poster
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates a hand-drawn character sheet with multiple angles and expressive facial variations, using sharp pencil and ballpoint linework with a soft pastel palette.
+Creates a collectible travel poster featuring a monumental architectural landmark, flowing ink lines, organic color fields, and a refined vintage print texture.
 
 #### 🌟 Prompt
 
-```
-Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.
-```
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZQOEfZbQAAvjLn.jpg" width="700" alt="Hand-Drawn Manga Character Sheet">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2131344046346158299) | 2026-12-11 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131344046346158299)**
-
-</div>
-
----
-
-### No. 24: Santorini Blue Hour Haute Couture
-
-![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
-
-#### 📚 Description
-
-Creates a high-fashion editorial portrait of an athletic muse in a silver chainmesh couture dress on moonlit stone steps in Santorini.
-
-#### 🌟 Prompt
-
-Theme: Nocturnal Aegean high-fashion atmosphere. Composition · Camera: Vertical medium-format framing uses a …
+Create a sophisticated collectible travel poster celebrating [CITY], featuring [LANDMARK] as the single …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Theme:
-Nocturnal Aegean high-fashion atmosphere.
+Create a sophisticated collectible travel poster celebrating [CITY], featuring [LANDMARK] as the single dominant architectural subject.
 
-Composition · Camera:
-Vertical medium-format framing uses a low-angle perspective on stone stairs.
+Illustrate the landmark with exceptionally delicate, flowing black ink contour lines inspired by continuous-line drawing and lyrical modernist abstraction. Preserve its recognizable architectural silhouette and distinctive structural details while allowing long, graceful, autonomous lines to wander, overlap, intersect, and extend beyond the building itself.
 
-Background · Light:
-Moonlight and indigo tones fill the white architecture.
+Introduce large, irregular, organic fields of flat color that drift independently of the drawn contours. Use a restrained vintage palette of warm peach ivory, muted saffron yellow, dusty slate blue, soft salmon pink, and desaturated sage green.
 
-Texture · Style:
-High-contrast realism highlights metallic glints against matte stone.
+Compose the landmark on a monumental scale, occupying most of the canvas, with an asymmetrical layout, poetic cropping, and generous breathing space. Incorporate subtle location-specific environmental motifs and a small number of delicately drawn human figures for scale.
 
-Subject:
-A twenty-five year old European fashion muse with a deep sun-bronzed complexion and a powerful athletic silhouette pauses mid-movement. She is captured in a dynamic feline crouch that emphasizes an extreme spinal arch and dramatic physical tension against the minimalist Grecian background.
+Use a warm cream paper background, fine paper grain, subtle matte pigment texture, and the understated tactile quality of vintage art prints.
 
-Person · Expression:
-Her face features chiseled cheekbones and a sharp jawline framed by multi-tonal honey blonde beach waves cascading over her shoulder. Intense sapphire-blue eyes lock onto the camera with a magnetic gaze while her glossy lips remain slightly parted in a look of dominant poise. Realistic dermal details including subsurface scattering and fine vellus hair are visible where the light grazing the skin reveals microscopic pore texture.
+Add the city name in small, elegant, understated typography, carefully integrated into the composition.
 
-Clothing · Pose:
-She wears an ultra-backless haute couture dress crafted from glacier ice-blue sequins woven onto a liquid silver chainmesh foundation. The garment features thin halter straps and a perilous plunge diving unbroken to the base of the spine while clinging tightly to her frame. She is crouched low on the balls of her bare feet with one arm resting on a higher step for stability while her torso twists aggressively toward the lens to showcase the metallic shimmer.
+The overall aesthetic should feel like a fusion of mid-century modernist illustration, lyrical abstraction, organic color-field art, and expressive architectural drawing — refined, whimsical, timeless, and gallery-worthy.
+
+Avoid heavy outlines, rigid geometric color blocking, photorealism, conventional watercolor rendering, gradients, three-dimensional effects, excessive architectural detailing, and generic tourist-poster compositions.
+
+Vertical 4:5 aspect ratio, premium fine-art travel poster.
 ```
 
 </details>
@@ -1534,7 +1894,7 @@ She wears an ultra-backless haute couture dress crafted from glacier ice-blue se
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZGLjZYW8AAFEuB.jpg" width="700" alt="Santorini Blue Hour Haute Couture">
+<img src="https://image.moge.ai/prompt_media/HZVs91FaUAAKFKi.jpg" width="700" alt="Vintage Modernist Travel Poster">
 </div>
 
 <br>
@@ -1543,19 +1903,64 @@ She wears an ultra-backless haute couture dress crafted from glacier ice-blue se
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Dominus Pellissier](https://x.com/iamdomprompt) | [X / Twitter](https://x.com/iamdomprompt/status/2130637545411166603) | 2026-12-09 |
+| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2131729953397834055) | 2026-12-12 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2130637545411166603)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131729953397834055)**
 
 </div>
 
 ---
 
-### No. 25: Branded Concept Product Study
+### No. 30: Nightlife Portrait in a Forest-Green Lace Dress
+
+![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
+
+#### 📚 Description
+
+Recreates an ultra-photorealistic direct-flash portrait in a nightlife lounge, preserving the face, pose, chair, and environment while changing the black lace dress to deep forest green.
+
+#### 🌟 Prompt
+
+Ultra-photorealistic vertical 9:14 nighttime fashion portrait of a young woman seated in a rounded white …
+
+<details>
+<summary>Show full prompt</summary>
+
+```
+Ultra-photorealistic vertical 9:14 nighttime fashion portrait of a young woman seated in a rounded white lounge chair inside a dim social venue, photographed frontally with direct on-camera flash. Faithfully preserve the reference face, light hazel-green eyes, bronze complexion, center-parted slicked-back dark brunette hair, serious expression, natural anatomy, seated pose, hand placement, French manicure, gold jewelry, perspective, framing, and environment. Change only the black outfit into a deep forest-green #183D30 floral lace corset-style mini dress while retaining the nude lining, lace pattern, structural seams, thin straps, length, coverage, and textile detail. Preserve the wooden railing, background guests, blue-striped shirt, large dark speaker, deep shadows, and authentic consumer digital-camera imperfections.
+```
+
+</details>
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZe1F-YbAAABmGk.jpg" width="700" alt="Nightlife Portrait in a Forest-Green Lace Dress">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [filip](https://x.com/filipugc) | [X / Twitter](https://x.com/filipugc/status/2132372091580383673) | 2026-12-14 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132372091580383673)**
+
+</div>
+
+---
+
+### No. 31: Branded Concept Product Study
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -1617,34 +2022,50 @@ A seamless, impeccably clean studio cyclorama background in a pure, ultra-light 
 
 ---
 
-### No. 26: Split-Panel Photography and Paper-Cut Editorial Poster
+### No. 32: Wild Handwritten Emotional Posters
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Creates a premium vertical editorial poster that pairs a realistic photograph of the subject with an intricate 3D paper-cut diorama, botanical motifs, geometric graphics, and restrained vintage serif typography.
+Creates a four-poster vertical series combining emotional film photography, fluorescent expressionist handwriting, and independent magazine-style editorial layouts.
 
 #### 🌟 Prompt
 
-Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY …
+Create a series of emotional art posters based on the concept “wild handwritten typography × film …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [ACCENT COLOR] as the dominant palette.
-Upper panel — Photographic reality (50%)
-Display the original reference photograph, preserving the subject's identity, outfit, pose, proportions, accessories and distinctive visual features. Use realistic textures, soft natural lighting, balanced composition and premium editorial photography.
-Lower panel — Artistic reinterpretation (50%)
-Reimagine the same subject as an intricate handcrafted 3D paper-cut diorama inside an organic scalloped window. Surround the subject with layered paper sculptures inspired by [ENVIRONMENT OR THEME].
-Preserve recognizable details, colors and silhouette. Use curved paper edges, realistic paper thickness, tactile textures, overlapping layers and delicate ambient shadows.
-Graphic design details
-Use a warm ivory textured paper background, thin circular construction lines, geometric registration marks, miniature illustrated icons representing the subject, small color swatches, subtle botanical motifs and restrained vintage serif typography.
-Add a small title reading [TITLE] and edition number [EDITION NUMBER].
-Maintain a cohesive visual relationship between both panels.
-Mood: [EMOTIONAL TONE]. Premium contemporary editorial design, handcrafted paper engineering, sophisticated art direction, museum-quality collectible print.
-Negative prompt: No watermarks, random text, distorted anatomy, unnecessary objects or cluttered composition.
+Create a series of emotional art posters based on the concept “wild handwritten typography × film photography.”
+
+【Series theme】: Verbs of Life / VERBS OF LIFE
+【Number of images】: 4
+【Aspect ratio】: 9:16 vertical
+【Text language】: Chinese main title + English subtitle
+【Example themes】: Disorder, Breathe, Stay, and Strive — these may be replaced.
+
+The four posters should respectively depict:
+
+1. Disorder: a dancer spinning freely under intense red lighting, with fluorescent mint-cyan strokes swirling along the movement path of the body. Main title: “You Don’t Have to Live Within Standard Answers.”
+2. Breathe: a person rising through deep-blue seawater toward the bright surface, with fluorescent rose-pink strokes freely expanding with the current. Main title: “Return Yourself to the Freedom of Breathing.”
+3. Stay: an open meadow in violet-pink twilight, with a person standing still and feeling the evening breeze while bright apricot-yellow strokes flow horizontally with the wind. Main title: “Slow Down; the World Won’t Go Away.”
+4. Strive: a desert road under orange-violet twilight, with a young person running toward the distance while fluorescent yellow-green strokes extend along the road’s perspective. Main title: “Where the Heart Leads, Keep Moving Forward.”
+
+Use full-bleed, realistic emotional photography as the background, combining it with oversized expressionist handwritten typography, fluorescent contrasting colors, 35mm film grain, rough printed-ink texture, and an independent magazine-style editorial layout.
+
+The Chinese main title should use free, untamed handwritten letterforms with natural pressure variation, dry-brush gaps, strong thick-to-thin contrast, and exaggerated extended strokes. Break the conventional writing baseline through shifts in scale, staggered placement, tilting, and asymmetrical composition. Let the text grow naturally with the person’s movement, the direction of the environment, and the emotion, becoming a central part of the visual composition.
+
+Set the English subtitle in bold, compact, narrow, italic, sans-serif uppercase lettering, creating a contrast between order and the wild freedom of the handwriting. Add theme-related short phrases in Chinese and English, small editorial information, a series wordmark, and a limited number of freehand strokes to form a complete, rich, and layered poster design.
+
+The photography should preserve authentic human poses, natural light and shadow, saturated colors, delicate film grain, and a distinct emotional atmosphere. Use dark photographic environments to emphasize the bright, contrasting text. The typography should have a dense, physical printed-ink texture, without neon glow effects.
+
+All four works should maintain a consistent typographic language, photographic texture, color logic, and editorial layout. However, independently design the composition, human action, text direction, and relationship between image and typography for each theme.
+
+Avoid ordinary photography with text simply overlaid, standard calligraphy fonts, mechanical layouts, excessive minimalism, a cheap motivational-poster look, artificial CGI textures, meaningless decoration, illegible or garbled text, watermarks, and artwork numbering.
+
+Generate four independent, complete, high-resolution art posters in sequence. Output each poster separately, with no collage or four-panel grid.
 ```
 
 </details>
@@ -1652,7 +2073,7 @@ Negative prompt: No watermarks, random text, distorted anatomy, unnecessary obje
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZT5Ey1XYAEiFQy.jpg" width="700" alt="Split-Panel Photography and Paper-Cut Editorial Poster">
+<img src="https://image.moge.ai/prompt_media/HZgruoLaIAAOcNm.jpg" width="700" alt="Wild Handwritten Emotional Posters">
 </div>
 
 <br>
@@ -1661,19 +2082,19 @@ Negative prompt: No watermarks, random text, distorted anatomy, unnecessary obje
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2131602577074577627) | 2026-12-12 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2132502756271518205) | 2026-12-14 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131602577074577627)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132502756271518205)**
 
 </div>
 
 ---
 
-### No. 27: Brand Logo Exploration Sheet
+### No. 33: Brand Logo Exploration Sheet
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -1773,7 +2194,7 @@ The finished image should resemble a sophisticated logo exploration page from an
 
 ---
 
-### No. 28: Vintage Halftone Editorial Photo Poster
+### No. 34: Vintage Halftone Editorial Photo Poster
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -1844,60 +2265,23 @@ Output only one finished poster. Do not present it as a collage or mockup.
 
 ---
 
-### No. 29: Poetic Landscape Poster Series
+### No. 35: Stylized Animated Film Character
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates four collectible vertical art posters combining monumental landscapes, tiny human silhouettes, expressive colors, and elegant poetic typography.
+Creates a polished 2D animated-film character illustration with appealing exaggerated proportions, expressive features, and a recognizable identity.
 
 #### 🌟 Prompt
 
-Create a cohesive series of four independent 9:16 vertical poetic art posters. Artwork Themes: 1. A Silent …
+Design [CHARACTER/SUBJECT] as a stylized animated film character. Use appealing exaggerated proportions, …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Create a cohesive series of four independent 9:16 vertical poetic art posters.
-
-Artwork Themes:
-
-1. A Silent Orbit: A colossal ringed planet above a solitary figure and coral-pink twilight clouds.
-“Somewhere, the universe is listening.”
-
-2. The Last Ember: A giant golden sun behind crimson mountains, with two figures walking hand in hand.
-“We carried the last light into the night.”
-
-3. Letters to the Sky: Ivory envelopes drifting through a golden sunset as a tiny figure reaches toward them.
-“May the wind deliver what words cannot.”
-
-4. The Sky Sail: A monumental sail-shaped cloud rising above a lavender-blue ocean, watched by a solitary figure.
-“Some dreams were born to sail beyond the sea.”
-
-Art Direction:
-
-Combine romantic landscape painting, expressive color-block illustration, stylized animation aesthetics, and refined editorial design.
-
-Use large, cohesive color masses, organic silhouettes, matte gouache textures, restrained brushwork, and expansive chromatic negative space. Emphasize rich colors, luminous highlights, deep colored shadows, and the dramatic scale contrast between tiny human silhouettes and monumental scenery.
-
-Prioritize artistic abstraction, elegant shapes, and emotional storytelling over realistic detail.
-
-Typography & Layout: Integrate warm ivory typography naturally into the composition:
-
-- Top: “WHERE THE WORLD BECOMES POETRY” in delicate, widely spaced uppercase lettering.
-- Lower section: Each artwork’s title in elegant, flowing handwritten calligraphy.
-- Beneath: Its corresponding poetic subtitle in refined italic serif typography.
-- Bottom: A thin horizontal line and “A POETIC LANDSCAPE” in small uppercase lettering.
-
-Maintain generous margins, refined spacing, and consistent typography while varying compositions, palettes, and emotional atmosphere.
-
-Create collectible fine-art posters with the sophistication of poetry book covers, not ordinary anime wallpapers.
-
-Avoid photorealism, 3D rendering, excessive detail, fragmented brushwork, digital glow, and visual clutter.
-
-Generate four separate, complete 9:16 posters. No collages, grids, numbering, borders, logos, or watermarks.
+Design [CHARACTER/SUBJECT] as a stylized animated film character. Use appealing exaggerated proportions, expressive facial features, clean shape language, carefully designed clothing folds and painterly color transitions. Preserve recognizable identity and signature details. High-quality professional animation development artwork, polished 2D illustration, subtle texture, neutral background. No character sheet, no multiple poses, no text.
 ```
 
 </details>
@@ -1905,7 +2289,7 @@ Generate four separate, complete 9:16 posters. No collages, grids, numbering, bo
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZMHM-qa8AAnYlp.jpg" width="700" alt="Poetic Landscape Poster Series">
+<img src="https://image.moge.ai/prompt_media/HZQ4ihwaAAA1TG3.jpg" width="700" alt="Stylized Animated Film Character">
 </div>
 
 <br>
@@ -1914,41 +2298,35 @@ Generate four separate, complete 9:16 posters. No collages, grids, numbering, bo
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2131055672704020688) | 2026-12-10 |
+| [Aleena Amir](https://x.com/aleenaamiir) | [X / Twitter](https://x.com/aleenaamiir/status/2131390708234027164) | 2026-12-11 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131055672704020688)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131390708234027164)**
 
 </div>
 
 ---
 
-### No. 30: Emerald Royal Fantasy Fashion Portrait
+### No. 36: Old-World Tea Portrait with a Black Cat
 
 ![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
 
 #### 📚 Description
 
-Creates an ultra-photorealistic fantasy fashion portrait of an elegant woman in an ornate emerald velvet dress, royal jewelry, and golden veils under warm cinematic lighting.
+Creates a sophisticated, slightly mysterious portrait of a young woman in a pink dress holding an ornate teacup, with a black cat resting on her lap in an old-world setting.
 
 #### 🌟 Prompt
 
-Create an original, ultra-photorealistic luxury fantasy fashion portrait of a beautiful adult woman with fair …
+A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Create an original, ultra-photorealistic luxury fantasy fashion portrait of a beautiful adult woman with fair skin, delicate facial features, captivating hazel-brown eyes, naturally pink lips, and long, softly wavy dark brown hair. She poses gracefully in a three-quarter side profile, looking toward the camera with a calm, elegant expression.
-
-She wears a luxurious deep emerald-green velvet dress featuring intricate golden floral embroidery, delicate beadwork, and shimmering embellishments. The dress is modest and fully covered, with a high neckline, covered shoulders, back, chest, and waist, without revealing skin in these areas.
-
-Adorn her with exquisite emerald and gold earrings, pearl jewelry, an elegant forehead ornament, and a delicate golden face veil with fine dangling chains and tiny pearls. A flowing, translucent ivory-gold head veil with intricate floral embroidery drapes gracefully over her hair.
-
-Soft beige blurred background, warm golden lighting, realistic natural skin texture, subtle makeup, royal elegance, cinematic depth of field, professional luxury fashion photography, 85mm portrait lens, sharp facial details, rich emerald and gold color contrast, ultra-detailed fabric textures, natural beauty, photorealistic, 8K quality, vertical portrait, aspect ratio 4:5.
+A captivating portrait of a young woman with short, sleek black hair and a straight fringe, looking directly at the viewer with striking blue eyes and subtle pink makeup. She wears an elegant, high-necked, deep pink dress featuring a lace overlay on the shoulders and arms, and a fitted bodice. She delicately holds a decorative ceramic teacup, rich with gold accents and a classical motif, in her right hand. Seated in what appears to be a richly decorated, old-world setting with a large, ornate gold-framed painting blurred in the background, a glossy black cat with gold eyes rests on her lap, completing this sophisticated and slightly mysterious scene.
 ```
 
 </details>
@@ -1956,7 +2334,7 @@ Soft beige blurred background, warm golden lighting, realistic natural skin text
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZEaeCTaYAAy492.jpg" width="700" alt="Emerald Royal Fantasy Fashion Portrait">
+<img src="https://image.moge.ai/prompt_media/HZaUittaAAAUxIw.jpg" width="700" alt="Old-World Tea Portrait with a Black Cat">
 </div>
 
 <br>
@@ -1965,19 +2343,19 @@ Soft beige blurred background, warm golden lighting, realistic natural skin text
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Letty](https://x.com/LettyVesper) | [X / Twitter](https://x.com/LettyVesper/status/2130513216933675355) | 2026-12-09 |
+| [Smiling Khan](https://x.com/AIwithkhan) | [X / Twitter](https://x.com/AIwithkhan/status/2132054810958438754) | 2026-12-13 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2130513216933675355)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132054810958438754)**
 
 </div>
 
 ---
 
-### No. 31: Sculptural Product Transformations
+### No. 37: Sculptural Product Transformations
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -2034,57 +2412,24 @@ A premium conceptual photograph of a sophisticated wristwatch appearing to trans
 
 ---
 
-### No. 32: Blue Poetics Film Poster Series
+### No. 38: 1965 Retrofuturist Symmetrical Film Scene
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Creates four standalone vertical posters in an East Asian auteur-film style, combining analog imagery, handmade paper textures, a matte blue palette, and experimental typography.
+Creates a photorealistic 1960s retrofuturist film scene with symmetrical composition, practical sets, soft cinematic lighting, and 35mm film grain.
 
 #### 🌟 Prompt
 
-【Design theme】: East Asian art-film posters · Blue Poetics 【Poster themes】: The Letter Never Sent, Beyond the …
-
-<details>
-<summary>Show full prompt</summary>
-
 ```
-【Design theme】: East Asian art-film posters · Blue Poetics
-【Poster themes】: The Letter Never Sent, Beyond the Door Is the Sea, Summer Is Not Over, Plants Have a Voice (may be replaced)
-【Aspect ratio】: 9:16
-【Output quantity】: 4 standalone posters
-
-Create a series of artistic posters with the sensibility of East Asian auteur cinema, combining independent-film graphic design, everyday analog film imagery, experimental photography, handmade paper art, and literary typography. Emphasize flat graphic composition, understated storytelling, matte color ranges, and fine-art print textures rather than the polished lighting effects of commercial cinematic photography.
-
-Design an independent composition for each theme:
-
-- The Letter Never Sent: translucent blue letter paper, traces of handwriting, and a peripheral figure gradually fading away, paired with a pale carmine-pink artistic Song typeface and vertical literary text. Create a visual expression between abstract painting and experimental photography.
-- Beyond the Door Is the Sea: an old house in deep indigo, a half-open wooden door, a calm sea in the distance, faint warm light, and everyday objects. Use the architecture’s natural framing to create geometric poetry, paired with free, expansive white calligraphy.
-- Summer Is Not Over: a large flat field of cobalt-blue sky, a dimly lit residential rooftop, hanging laundry, and tiny figures. Add enormous blue-green English serif letters close to the image edges, staggered Chinese calligraphy, and refined editorial small text.
-- Plants Have a Voice: cyanotype botanical impressions, natural paper fibers, pigment seepage, and irregularly layered color fields transitioning naturally from deep blue to warm white paper, paired with a simple, warm horizontal title of a literary character.
-
-Use a rich blue spectrum including cobalt blue, indigo, mineral blue, and mist blue, supplemented with small amounts of stone blue, carmine pink, faded red, and ivory white. The colors should be saturated but not dazzling, hazy but not muddy, with the artistic quality of matte ink, natural pigments, and printed paper.
-
-Emphasize the flattening, abstraction, and everyday quality of the photographic imagery. Preserve natural film grain, slight underexposure, soft edges, paper fibers, and incomplete visual details. Find poetry in ordinary scenes, natural materials, and everyday objects, creating an understated and quiet East Asian art-film aesthetic with intentional narrative ambiguity and open space.
-
-Use experimental Chinese and English art typography, combining classic English serif typefaces, custom artistic Song typefaces, freehand calligraphy, and refined auxiliary small text. Make typography part of the graphic composition through edge-aligned placement, dramatic scale contrasts, vertical and horizontal text, staggered writing, asymmetrical balance, and the contrast between locally dense information and expansive negative space.
-
-For each work, design accurate Chinese and English film titles, short literary phrases, and meaningful supporting information. Maintain the authentic information hierarchy of an independent-film poster and a professional level of design completion.
-
-Prioritize artistic graphic design over photographic precision, color relationships over lighting effects, and literary quality over dramatic spectacle. Maintain a unified aesthetic across the series while giving each work its own compositional mechanism, artistic medium, and narrative value.
-
-Avoid HDR, hyperrealistic commercial photography, exaggerated lighting effects, highly glossy materials, a digital CG appearance, excessive sharpening, standardized typography, mechanical text-and-image layouts, meaningless text, fictional awards, numbering, and watermarks.
-
-Generate 4 complete, standalone vertical art posters in a 9:16 format consecutively. Output each poster separately; do not stitch or merge them and do not create a four-panel grid.
+[Subject and action] in [setting], photorealistic Wes Anderson film still, 1965 retrofuturism, symmetrical framing, practical sets, soft cinematic light, 35mm film grain --ar 4:5 --raw
 ```
-
-</details>
 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZL9sOSbwAASm4l.jpg" width="700" alt="Blue Poetics Film Poster Series">
+<img src="https://image.moge.ai/prompt_media/HZarWnmXIAAWNr4.jpg" width="700" alt="1965 Retrofuturist Symmetrical Film Scene">
 </div>
 
 <br>
@@ -2093,19 +2438,19 @@ Generate 4 complete, standalone vertical art posters in a 9:16 format consecutiv
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2131044776044896283) | 2026-12-10 |
+| [MayorkingAI](https://x.com/MayorKingAI) | [X / Twitter](https://x.com/MayorKingAI/status/2132080535690518608) | 2026-12-13 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131044776044896283)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132080535690518608)**
 
 </div>
 
 ---
 
-### No. 33: Four-Direction Brand Logo Exploration
+### No. 39: Four-Direction Brand Logo Exploration
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -2217,7 +2562,7 @@ The final image should resemble a mature, clean, professional Logo Exploration S
 
 ---
 
-### No. 34: Japanese Art Exhibition Poster Series
+### No. 40: Japanese Art Exhibition Poster Series
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -2307,31 +2652,24 @@ Generate four separate, independent, high-resolution 9:16 posters. No collages o
 
 ---
 
-### No. 35: Oversized Cold Hands Editorial Poster
+### No. 41: Hand-Drawn Manga Character Sheet
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates a vertical editorial poster featuring a stylized character whose hands or another body part are dramatically enlarged to express how they react to the cold.
+Creates a hand-drawn character sheet with multiple angles and expressive facial variations, using sharp pencil and ballpoint linework with a soft pastel palette.
 
 #### 🌟 Prompt
 
-Use case: stylized-concept. Create one finished 9:16 vertical editorial character poster in the Chromatic …
-
-<details>
-<summary>Show full prompt</summary>
-
 ```
-Use case: stylized-concept. Create one finished 9:16 vertical editorial character poster in the Chromatic Gesture Characters visual system. This is a standalone raster artwork, edge-to-edge off-white paper, with no surrounding mockup. PRIORITIZED STYLE: [CORE] Build a monumental, asymmetric character silhouette from few interlocking circles, flattened capsules, wedges, tapered limbs and large flowing contour cuts; enlarge anatomy according to the emotional gesture. [CORE] Use nearly black, radically reduced facial marks and weight-bearing accents; eyes, brows and mouth read as deliberately cut graphic shapes rather than detailed drawing. [CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground. [CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic. [CORE] Let the character-object interaction carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space. [FLEX] Change pose, gaze, crop, size relationships and title location to make the action legible; a full body, profile crop, enclosing gesture or reclining arrangement are equally valid. [FLEX] Recompose portrait and landscape around their available width and height; preserve the case's conceptual relationship while changing overlaps and focal placement. SUBJECT: {SUBJECT_WITH_ONE_HUGE_BODY_PART} ACTION AND EMOTION: {WHAT_THE_HANDS_DO} DESIGN INTENTION: {DESIGN_INTENTION} COLOR ROLES: {COLOR_ROLES} COMPOSITION: {COMPOSITION} TEXT: Render exactly "{TWO_OR_THREE_WORDS}" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline. Flexible line breaks in a meaningful empty pocket. No other text or logo. PRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, about 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and black shapes, very faint in the off-white background. Dark grain concentrates in shaded overlaps. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms; no glossy 3D rendering or coarse distress. EXCLUSIONS: no additional words, signatures, logos, watermark, steam puffs beyond those described, extra fingers or limbs, realistic skin, outlined cartoon look, 3D plastic, photographic set, border, dense background, oversized headline or gratuitous decoration. Every hand has one thumb and four fingers, with a clear wrist and palm.
+Character sheet sketch of a [subject], featuring multiple angles and expressive facial variations, drawn in pencil and ballpoint pen on a clean white background. Soft pastel color palette, sharp linework, high contrast, hand-drawn manga style.
 ```
-
-</details>
 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZLjX2sXwAAkFnu.jpg" width="700" alt="Oversized Cold Hands Editorial Poster">
+<img src="https://image.moge.ai/prompt_media/HZQOEfZbQAAvjLn.jpg" width="700" alt="Hand-Drawn Manga Character Sheet">
 </div>
 
 <br>
@@ -2340,52 +2678,49 @@ Use case: stylized-concept. Create one finished 9:16 vertical editorial characte
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131019004479156563) | 2026-12-10 |
+| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2131344046346158299) | 2026-12-11 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131019004479156563)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131344046346158299)**
 
 </div>
 
 ---
 
-### No. 36: Intimate Couple Macro Portrait
+### No. 42: Flash Portrait of a Woman and a Jumping Cat
 
 ![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
 
 #### 📚 Description
 
-Creates an ultra-photorealistic macro portrait of a couple gently touching noses, with highly detailed natural skin and warm golden-hour lighting.
+Creates an ultra-realistic direct-flash snapshot of a young woman in close-up and a tabby cat frozen midair during a jump.
 
 #### 🌟 Prompt
 
-Create an ultra-photorealistic extreme close-up DSLR beauty portrait of a couple sharing a sweet, intimate …
+A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Create an ultra-photorealistic extreme close-up DSLR beauty portrait of a couple sharing a sweet, intimate nose-to-nose moment. Their noses gently touch at the tips, with their foreheads almost meeting, capturing a quiet moment of affection, comfort, and genuine connection.
+A candid direct-flash snapshot taken at very close range with an ultra-wide lens, looking slightly upward toward the ceiling of a small room.
 
-IDENTITY & SKIN DETAILS:
-Preserve both individuals' exact facial identities, facial proportions, distinctive features, and natural appearance from the reference photos. Make the skin texture exceptionally detailed and realistic on BOTH faces: visible pores, tiny peach fuzz, fine facial hairs, natural skin creases, subtle freckles, and authentic skin texture. No artificial smoothing, plastic skin, beauty filters, or excessive retouching.
+WOMAN: A woman in her twenties with a small oval face, almond-shaped light brown eyes with soft double eyelids, straight thin brows, a slim straight nose, full lips with a natural rosy tint. Short, layered, chin-length bob in soft dark brown, flung hard toward the left side of the frame, strands separated and frozen mid-motion by the flash, a few flyaway strands standing up from the crown. She leans in close to the camera from the bottom edge of the frame, head tilted slightly forward, chin lowered, eyes looking straight into the lens. A deadpan, slightly sultry blank expression, lips closed and relaxed in a soft pout, heavy-lidded eyes. Small sparkling stud earrings. A fitted black sleeveless turtleneck top in a fine knit, with a high folded collar covering her neck and collarbones, leaving her shoulders bare. Only her head, turtleneck-covered neck, and bare shoulders are in frame.
 
-POSE & EXPRESSION:
-Frame both faces extremely close together, viewed from a slightly diagonal side angle. Their noses gently touch tip-to-tip. Eyes softly closed or gazing tenderly at each other. Natural relaxed expressions with the faintest genuine smiles. Capture the spontaneous sweetness of the moment rather than a staged romantic pose.
+CAT: A chubby brown tabby cat with dark mackerel stripes and a pale cream belly, caught at the peak of a jump in the upper right of the frame, level with her head or slightly higher, a little farther from the camera than she is. Its belly faces the camera, all four legs are flung outward with toes spread and claws slightly out, and the tail hangs straight down. Its ears are up and its wide-open eyes, with large dark pupils, stare into the lens. Its mouth is open, with a pink tongue visible. Dense, individual fur strands, slightly ruffled by the jump, and whiskers catching the flash. Around its neck is a thin black leather collar with a small round brushed-steel tag hanging at its chest; the word "NEKO" is engraved into the metal in recessed letters, the cut grooves catching the flash.
 
-LIGHTING:
-Soft golden-hour light falling across their faces, creating delicate highlights on the nose bridge, cheeks, and skin texture. Gentle shadows add depth without hiding details. Warm, dreamy atmosphere.
+COMPOSITION: Her face sits left of center in the lower half of the frame, cropped at the upper chest; the airborne cat fills the upper right. Behind them is a plain off-white painted ceiling and the corner where it meets the upper walls, with a simple molding line. The ceiling edges bend slightly from wide-angle distortion. Deep focus, so her face and the cat are both sharp.
 
-CAMERA & COMPOSITION:
-Professional 100mm macro portrait lens, f/2.8, extremely shallow depth of field. Both faces and the touching nose tips in crisp focus, with a beautifully blurred neutral background. Ultra-close crop with faces occupying almost the entire frame.
+LIGHTING: A single hard, direct flash from the camera, positioned slightly to the right of the lens, freezing the flying hair and the jumping cat. Flat, frontal light on her face with crisp specular highlights on the tip of her nose, her lips and her earrings. The cat casts a hard, dark shadow onto the wall behind it, offset to the left. The flash falls off toward the edges, darkening the corners and the lower left of the frame; the room beyond the flash's reach goes grey.
 
-STYLE:
-Luxury skincare campaign meets intimate fine-art couple photography. Natural human skin, extraordinary micro-detail, realistic facial anatomy, cinematic warmth, authentic emotion, professional DSLR quality, photorealistic 8K.
+SKIN: ultra-realistic bare skin, visible pores, subtle freckles, natural skin luminance, dewy texture, uneven skin tone, natural flush on cheeks, no retouching, no AI smoothing, no plastic skin, authentic skin imperfections.
 
-Vertical 9:13 composition. No text, no watermark, no artificial facial alterations.
+COLOR: Cool, neutral white balance, muted and slightly desaturated colors, a grey-white ceiling, soft contrast, the tonal feel of a film flash snapshot.
+
+no film border, no scan artifacts, no HDR, no AI enhancement, no bokeh, no motion blur on the cat, no watermark, no text other than "NEKO" on the tag.
 ```
 
 </details>
@@ -2393,7 +2728,7 @@ Vertical 9:13 composition. No text, no watermark, no artificial facial alteratio
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HY1wiVGboAAYv_9.jpg" width="700" alt="Intimate Couple Macro Portrait">
+<img src="https://image.moge.ai/prompt_media/HZaGCwRbUAA2Q_4.jpg" width="700" alt="Flash Portrait of a Woman and a Jumping Cat">
 </div>
 
 <br>
@@ -2402,19 +2737,19 @@ Vertical 9:13 composition. No text, no watermark, no artificial facial alteratio
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Ozair AI](https://x.com/Ozayrr_irl) | [X / Twitter](https://x.com/Ozayrr_irl/status/2129481964591911268) | 2026-12-06 |
+| [LOOPY](https://x.com/VibeEverything) | [X / Twitter](https://x.com/VibeEverything/status/2132040258556694547) | 2026-12-13 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2129481964591911268)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2132040258556694547)**
 
 </div>
 
 ---
 
-### No. 37: Photo and Enamel Pin Comparison
+### No. 43: Photo and Enamel Pin Comparison
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -2470,120 +2805,23 @@ Position the pin flat on a soft, cream-colored backing card. Place a small gold 
 
 ---
 
-### No. 38: Surreal Sculptural Scale Diptych
+### No. 44: Honest Excuse Embroidered Sampler
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Transforms an everyday photograph into a luxury editorial diptych contrasting reality with surrealism by enlarging one distinctive element to a monumental, photorealistic scale.
+Creates a minimalist photograph of a hand-embroidered sampler that turns an everyday excuse into a traditional family motto using only four thread colors.
 
 #### 🌟 Prompt
 
-Using the uploaded photograph, create an exceptionally beautiful, surreal, and sophisticated editorial art …
+Close photograph of a hand-embroidered sampler on natural oatmeal linen, vertical 9:16, flat lay, soft …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Using the uploaded photograph, create an exceptionally beautiful, surreal, and sophisticated editorial art poster in a vertical 3:4 aspect ratio. Transform an ordinary photograph into an extraordinary visual experience through dramatic scale manipulation, realistic photography, imaginative storytelling, luxurious typography, and contemporary magazine art direction.
-The final artwork should feel like a collectible art poster created for a prestigious international design exhibition or a luxury creative campaign.
-
-01 — Intelligent Image Analysis
-Carefully analyze the uploaded photograph and identify its:
-Most distinctive subject and secondary visual elements.
-Emotional atmosphere and underlying visual story.
-Natural relationship between subjects.
-Dominant colors, textures, lighting, and environmental details.
-Most interesting element that could be dramatically enlarged to create a surreal visual contrast.
-Automatically develop a unique artistic concept based on the photograph itself. Do not apply the same transformation to every image.
-
-02 — Vertical Diptych Composition
-Divide the vertical 3:4 canvas into two connected photographic sections.
-Upper section — 42%: Original photographic reality.
-Lower section — 58%: Surreal sculptural reinterpretation.
-Separate both sections using a single thin, elegant horizontal line.
-Both sections must extend naturally to the edges of the canvas. Do not use external frames, rounded corners, decorative borders, collage effects, or artificial paper shadows.
-
-03 — Upper Section: Original Reality
-Faithfully preserve the uploaded photograph in the upper section.
-Maintain the original subject's facial identity, expression, body proportions, clothing, hairstyle, animal characteristics, environmental details, perspective, and natural relationships between objects.
-Only apply subtle professional color grading, exposure correction, and natural cropping or background extension when necessary.
-Keep this section completely photographic and free from typography.
-
-04 — Lower Section: The Extraordinary World
-Reimagine the original photograph through a dramatic and visually captivating transformation of scale.
-Select the most conceptually interesting element from the original photograph and enlarge it approximately 4–10 times its natural size, depending on the composition.
-The enlarged subject should become a magnificent sculptural presence while remaining completely photorealistic.
-For example:
-A child holding a kitten becomes a child embracing an enormous cat.
-A woman holding a flower stands beside a monumental flower.
-A person holding a butterfly encounters a gigantic butterfly.
-A small coffee cup becomes an enormous porcelain sculpture.
-A person holding an umbrella stands beneath a monumental umbrella.
-A tiny bird becomes a majestic oversized companion.
-A small seashell becomes an extraordinary architectural sculpture.
-Preserve the recognizable identity, shape, colors, materials, and distinctive details of the enlarged element.
-Keep the remaining subjects at their natural scale to emphasize the extraordinary contrast.
-Naturally adapt their poses and physical interactions when necessary so they appear to genuinely coexist with the enlarged subject.
-The transformation must feel magical, emotionally meaningful, and visually believable rather than humorous, grotesque, or artificially exaggerated.
-
-05 — Photorealistic Integration
-Maintain visual continuity between the original photograph and its surreal reinterpretation.
-Preserve the original environment, atmospheric conditions, lighting direction, and dominant color palette.
-Ensure physically convincing contact shadows, realistic depth of field, accurate perspective, natural reflections, detailed textures, and believable interactions between subjects.
-The enlarged element must feel physically present within the environment rather than digitally pasted into the scene.
-Prioritize exquisite photographic details such as individual strands of hair, animal fur, flower petals, fabric fibers, skin texture, glass reflections, and natural surface imperfections.
-
-06 — Oversized Editorial Typography
-Automatically generate a short, powerful English title containing approximately one to three words that reflects the surreal transformation.
-Possible examples include:
-GIANT CAT · WILD BLOOM · LITTLE WONDER · GENTLE GIANT · BEYOND SCALE · SOFT WORLD · INFINITE NATURE · THE COLOSSAL
-Place the title across the upper portion of the lower section using enormous, elegant, high-contrast italic Didone serif typography inspired by luxury fashion magazines.
-The typography should occupy approximately 85–95% of the canvas width.
-Position the enlarged photographic subject partially in front of the typography, naturally obscuring selected letters and creating sophisticated visual depth.
-The title must remain recognizable and readable.
-Choose a refined typography color inspired by the photograph, such as warm ivory, champagne cream, muted gold, soft white, or deep charcoal.
-
-07 — Intelligent Editorial Storytelling
-Generate a short, poetic English subtitle based on the emotional relationship and visual narrative discovered within the uploaded photograph.
-Do not simply describe what is visible. Capture the deeper feeling behind the transformation.
-Examples:
-Small hands. Infinite love.
-Some friendships are larger than life.
-Where little things become extraordinary.
-Nature beyond imagination.
-The extraordinary within the ordinary.
-Position the subtitle elegantly within available negative space using small, refined, widely spaced typography.
-Add a discreet editorial issue number such as No. 01 and a minimal three-word conceptual classification inspired by the image.
-For example:
-REALITY × SURREAL × SCALE
-NATURE × WONDER × IMAGINATION
-MEMORY × FORM × EMOTION
-Use delicate horizontal rules and carefully balanced spacing to create a sophisticated collectible magazine-cover aesthetic.
-
-08 — Luxury Color and Art Direction
-Automatically extract a harmonious two-to-three-color palette from the uploaded photograph.
-Maintain rich photographic colors while introducing subtle cinematic contrast and refined tonal balance.
-The overall aesthetic should combine:
-Luxury fashion magazine photography.
-Surreal conceptual art.
-Monumental sculptural installations.
-Contemporary fine-art photography.
-Sophisticated European editorial design.
-Cinematic realism and imaginative visual storytelling.
-Every poster must feel individually art-directed rather than generated from a repetitive template.
-
-09 — Strict Visual Requirements
-Preserve the original subject's identity. Avoid facial distortion, anatomical errors, unnatural expressions, duplicated subjects, excessive retouching, artificial CGI textures, cartoon aesthetics, cluttered typography, unrelated decorative elements, random text, misspelled words, logos, signatures, and watermarks.
-Do not enlarge every object. Select one dominant element to establish a clear and powerful contrast of scale.
-The upper photograph must represent reality, while the lower photograph must reveal an extraordinary reinterpretation of that same reality.
-
-10 — Final Output
-Generate one complete, ultra-high-resolution, vertical 3:4 surreal sculptural scale diptych art poster.
-The result should be emotionally captivating, visually unexpected, luxurious, photorealistic, and worthy of being printed as a collectible fine-art piece.
-One photograph. Two realities. An extraordinary transformation of scale.
-This is a universal prompt. You only need to upload one photograph. The AI will automatically decide which element to enlarge, what title to generate, what poetic text to include, and how to compose the surreal artwork while preserving the original photograph in the upper section.
+Close photograph of a hand-embroidered sampler on natural oatmeal linen, vertical 9:16, flat lay, soft daylight, no hoop, no frame. Motif: [YOUR SMALL OBJECT OR SCENE]. Motto on two lines, first line: [LINE ONE], second line: [LINE TWO]. Everything is stitched in thick cotton thread: satin stitch for filled shapes, backstitch outlines, French knots for small dots. Visible individual stitches, thread sheen, slight puckering of the linen, cloth weave clearly visible. Thread colours only: forest green, rust, cream, charcoal. One small motif in the centre, large calm area of bare linen around it, a thin stitched border of tiny rust crosses near the edges like an old family sampler. The motto is stitched in neat charcoal backstitch capitals under the motif, spelled exactly as given, no other text.
 ```
 
 </details>
@@ -2591,7 +2829,7 @@ This is a universal prompt. You only need to upload one photograph. The AI will 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HY3clD7awAAW_GS.jpg" width="700" alt="Surreal Sculptural Scale Diptych">
+<img src="https://image.moge.ai/prompt_media/HZV3zP1XgAAvPJd.jpg" width="700" alt="Honest Excuse Embroidered Sampler">
 </div>
 
 <br>
@@ -2600,19 +2838,19 @@ This is a universal prompt. You only need to upload one photograph. The AI will 
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2129602487602872478) | 2026-12-06 |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131743556754952211) | 2026-12-12 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2129602487602872478)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131743556754952211)**
 
 </div>
 
 ---
 
-### No. 39: Name to Signature Design Sheet
+### No. 45: Name to Signature Design Sheet
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -2691,7 +2929,7 @@ Do not add watermarks, numbering, decorative borders, stars, crowns, excessive h
 
 ---
 
-### No. 40: Luxury Tennis Fashion Collage
+### No. 46: Luxury Tennis Fashion Collage
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -2743,61 +2981,60 @@ Give like this with different text
 
 ---
 
-### No. 41: Abstract Watercolor Drift
+### No. 47: Poetic Landscape Poster Series
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates an airy abstract watercolor illustration of any subject using loose oversized brushstrokes, bleeding pigments, simplified forms, and a white background.
+Creates four collectible vertical art posters combining monumental landscapes, tiny human silhouettes, expressive colors, and elegant poetic typography.
 
 #### 🌟 Prompt
 
-```
-Abstract watercolor wash of a [subject], loose oversized brushstrokes, broad flowing color shapes, minimal detail, soft pigment bleeding, expressive wet-on-wet texture, simplified forms, airy composition, no linework, no outlines, white background
-```
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZLEQJOagAAo3Gt.jpg" width="700" alt="Abstract Watercolor Drift">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2130981390586155505) | 2026-12-10 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2130981390586155505)**
-
-</div>
-
----
-
-### No. 42: Cat Mask Fashion Portrait
-
-![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
-
-#### 📚 Description
-
-Creates a black-and-white editorial portrait of a woman wearing a glossy cat mask, diamond choker, and lace glove under soft studio lighting.
-
-#### 🌟 Prompt
-
-A black-and-white studio portrait of a woman wearing a glossy black cat mask with prominent ears and a …
+Create a cohesive series of four independent 9:16 vertical poetic art posters. Artwork Themes: 1. A Silent …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-A black-and-white studio portrait of a woman wearing a glossy black cat mask with prominent ears and a sparkling diamond choker necklace. Subject: A young woman with long dark hair, fair skin, and a direct, confident gaze. Clothing: She wears a black lace glove on her left hand and a multi-row diamond or crystal choker around her neck; the rest of her attire is bare shoulders. Action: Her head is tilted slightly to the side, and her gloved hand rests gently against her collarbone in a poised gesture. Environment: A plain, neutral gray studio background with no distinct objects or scenery. Camera: Close-up framing focusing on the face and upper chest, utilizing a shallow depth of field that keeps the eyes sharp while softening the hair edges. Lighting: Soft, diffused studio lighting creates gentle shadows and highlights the sheen on the mask and the sparkle of the jewelry without harsh contrast. Style Details: High-contrast black-and-white photography with a polished, high-fashion aesthetic.
+Create a cohesive series of four independent 9:16 vertical poetic art posters.
+
+Artwork Themes:
+
+1. A Silent Orbit: A colossal ringed planet above a solitary figure and coral-pink twilight clouds.
+“Somewhere, the universe is listening.”
+
+2. The Last Ember: A giant golden sun behind crimson mountains, with two figures walking hand in hand.
+“We carried the last light into the night.”
+
+3. Letters to the Sky: Ivory envelopes drifting through a golden sunset as a tiny figure reaches toward them.
+“May the wind deliver what words cannot.”
+
+4. The Sky Sail: A monumental sail-shaped cloud rising above a lavender-blue ocean, watched by a solitary figure.
+“Some dreams were born to sail beyond the sea.”
+
+Art Direction:
+
+Combine romantic landscape painting, expressive color-block illustration, stylized animation aesthetics, and refined editorial design.
+
+Use large, cohesive color masses, organic silhouettes, matte gouache textures, restrained brushwork, and expansive chromatic negative space. Emphasize rich colors, luminous highlights, deep colored shadows, and the dramatic scale contrast between tiny human silhouettes and monumental scenery.
+
+Prioritize artistic abstraction, elegant shapes, and emotional storytelling over realistic detail.
+
+Typography & Layout: Integrate warm ivory typography naturally into the composition:
+
+- Top: “WHERE THE WORLD BECOMES POETRY” in delicate, widely spaced uppercase lettering.
+- Lower section: Each artwork’s title in elegant, flowing handwritten calligraphy.
+- Beneath: Its corresponding poetic subtitle in refined italic serif typography.
+- Bottom: A thin horizontal line and “A POETIC LANDSCAPE” in small uppercase lettering.
+
+Maintain generous margins, refined spacing, and consistent typography while varying compositions, palettes, and emotional atmosphere.
+
+Create collectible fine-art posters with the sophistication of poetry book covers, not ordinary anime wallpapers.
+
+Avoid photorealism, 3D rendering, excessive detail, fragmented brushwork, digital glow, and visual clutter.
+
+Generate four separate, complete 9:16 posters. No collages, grids, numbering, borders, logos, or watermarks.
 ```
 
 </details>
@@ -2805,7 +3042,7 @@ A black-and-white studio portrait of a woman wearing a glossy black cat mask wit
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYbxnaua4AAtx7v.jpg" width="700" alt="Cat Mask Fashion Portrait">
+<img src="https://image.moge.ai/prompt_media/HZMHM-qa8AAnYlp.jpg" width="700" alt="Poetic Landscape Poster Series">
 </div>
 
 <br>
@@ -2814,19 +3051,83 @@ A black-and-white studio portrait of a woman wearing a glossy black cat mask wit
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [dreamy digital arts](https://x.com/dreamydigiarts) | [X / Twitter](https://x.com/dreamydigiarts/status/2128149694182572079) | 2026-12-02 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2131055672704020688) | 2026-12-10 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2128149694182572079)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131055672704020688)**
 
 </div>
 
 ---
 
-### No. 43: Levitating Ingredients Product Ad
+### No. 48: Santorini Blue Hour Haute Couture
+
+![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
+
+#### 📚 Description
+
+Creates a high-fashion editorial portrait of an athletic muse in a silver chainmesh couture dress on moonlit stone steps in Santorini.
+
+#### 🌟 Prompt
+
+Theme: Nocturnal Aegean high-fashion atmosphere. Composition · Camera: Vertical medium-format framing uses a …
+
+<details>
+<summary>Show full prompt</summary>
+
+```
+Theme:
+Nocturnal Aegean high-fashion atmosphere.
+
+Composition · Camera:
+Vertical medium-format framing uses a low-angle perspective on stone stairs.
+
+Background · Light:
+Moonlight and indigo tones fill the white architecture.
+
+Texture · Style:
+High-contrast realism highlights metallic glints against matte stone.
+
+Subject:
+A twenty-five year old European fashion muse with a deep sun-bronzed complexion and a powerful athletic silhouette pauses mid-movement. She is captured in a dynamic feline crouch that emphasizes an extreme spinal arch and dramatic physical tension against the minimalist Grecian background.
+
+Person · Expression:
+Her face features chiseled cheekbones and a sharp jawline framed by multi-tonal honey blonde beach waves cascading over her shoulder. Intense sapphire-blue eyes lock onto the camera with a magnetic gaze while her glossy lips remain slightly parted in a look of dominant poise. Realistic dermal details including subsurface scattering and fine vellus hair are visible where the light grazing the skin reveals microscopic pore texture.
+
+Clothing · Pose:
+She wears an ultra-backless haute couture dress crafted from glacier ice-blue sequins woven onto a liquid silver chainmesh foundation. The garment features thin halter straps and a perilous plunge diving unbroken to the base of the spine while clinging tightly to her frame. She is crouched low on the balls of her bare feet with one arm resting on a higher step for stability while her torso twists aggressively toward the lens to showcase the metallic shimmer.
+```
+
+</details>
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZGLjZYW8AAFEuB.jpg" width="700" alt="Santorini Blue Hour Haute Couture">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [Dominus Pellissier](https://x.com/iamdomprompt) | [X / Twitter](https://x.com/iamdomprompt/status/2130637545411166603) | 2026-12-09 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2130637545411166603)**
+
+</div>
+
+---
+
+### No. 49: Levitating Ingredients Product Ad
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -2864,143 +3165,24 @@ A premium advertising photograph of [PRODUCT] surrounded by its essential ingred
 
 ---
 
-### No. 44: Photography as an Editorial Essay
+### No. 50: Space Concept Visual
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Transforms any uploaded photograph into a sophisticated editorial poster through visual analysis, contextual typography, delicate annotations, subtle geometry, and poetic storytelling.
+Creates an open-ended and imaginative visual interpretation of outer space.
 
 #### 🌟 Prompt
 
-Using the uploaded photograph, create an exceptionally sophisticated, intellectually engaging, and …
-
-<details>
-<summary>Show full prompt</summary>
-
 ```
-Using the uploaded photograph, create an exceptionally sophisticated, intellectually engaging, and aesthetically refined editorial art poster in a vertical 3:4 aspect ratio.
-
-The photograph itself must become a visual canvas for meaningful storytelling through intelligent typography, conceptual annotations, subtle illustrations, and artistic graphic design.
-
-01 — Intelligent Image Analysis
-Before designing the poster, deeply analyze the uploaded photograph and identify:
-The primary subject and its distinctive characteristics.
-The emotional atmosphere and visual symbolism.
-The relationship between the subject and its surroundings.
-Interesting scientific, cultural, philosophical, or artistic associations.
-Subtle details that an ordinary viewer might overlook.
-The dominant colors, textures, lighting, and compositional direction.
-Determine what makes this particular photograph meaningful, beautiful, or intellectually interesting.
-Never apply generic motivational quotes or unrelated text. Every written element must have a meaningful connection to the photograph.
-
-02 — Photograph as the Canvas
-Use the original photograph as a full-bleed background covering the entire poster.
-Preserve the original subject, facial identity where applicable, natural proportions, environmental relationships, authentic textures, and photographic realism.
-Apply subtle cinematic color grading inspired by premium independent art magazines and contemporary museum publications.
-Do not place the photograph inside a rectangular frame or separate it from the typography.
-The text and graphic elements must exist directly within the photographic environment.
-
-03 — Intelligent Headline Generation
-Automatically generate a powerful, original English headline containing approximately three to seven words, inspired by the deeper meaning of the photograph.
-The headline should encourage the viewer to see the subject from an entirely different perspective.
-For example:
-Butterfly: BECOMING IS A BEAUTIFUL PROCESS
-Ocean: THE ARCHITECTURE OF ENDLESS MOTION
-Old tree: TIME WRITES WITHOUT WORDS
-Flower: THE GEOMETRY OF GROWTH
-Mountain: THE SILENCE THAT OUTLIVES US
-Architecture: SPACE IS A FORM OF LANGUAGE
-Human portrait: A THOUSAND UNWRITTEN STORIES
-These are conceptual examples only. Generate completely original wording for each uploaded photograph.
-Use a sophisticated combination of oversized high-contrast serif typography and delicate italic lettering.
-Allow selected letters to pass naturally behind the photographic subject while other letters remain in front, creating an immersive sense of visual depth.
-
-04 — The Language of Details
-Identify three to five visually interesting details within the photograph.
-Connect these details to small, beautifully arranged editorial annotations using exceptionally thin lines, miniature circles, delicate arrows, and understated reference numbers.
-Each annotation should reveal something meaningful about the selected detail.
-Depending on the photograph, these may include:
-Scientific observations.
-Natural patterns and geometry.
-Material characteristics.
-Artistic interpretations.
-Environmental relationships.
-Philosophical symbolism.
-Keep factual information accurate. Do not invent scientific measurements, species identifications, historical dates, or technical claims.
-Use poetic interpretations when factual identification is uncertain.
-
-05 — Typography That Follows Nature
-Do not arrange all text in conventional horizontal blocks.
-Instead, allow selected words and short sentences to follow the natural contours, movement, and structural direction of the photographic subject.
-For example, typography may curve around flower petals, follow the movement of ocean waves, trace the silhouette of a mountain, travel along architectural curves, or follow the graceful movement of fabric.
-The typography should feel as though it belongs to the photograph rather than being placed on top of it afterward.
-Maintain exceptional readability and elegant spacing.
-
-06 — The Invisible Geometry
-Extract the hidden visual patterns from the original photograph and selectively reveal them through delicate graphic overlays.
-Depending on the subject, incorporate organic growth lines, circular rhythms, botanical structures, architectural axes, flowing movement paths, or naturally occurring geometric relationships.
-Use extremely fine lines, translucent ink, subtle dotted patterns, and delicate hand-drawn contours.
-These overlays should help the viewer understand the photograph from a new perspective.
-Never add arbitrary mathematical diagrams or decorative geometry without a meaningful visual connection.
-
-07 — The Editorial Story
-Generate a short, original English paragraph of approximately 25–40 words that captures the photograph's deeper significance.
-Combine intelligent observation with poetic storytelling.
-Place this paragraph directly over a visually quiet portion of the photograph using a refined, small serif or monospaced typeface.
-The paragraph should feel like an excerpt from an exceptionally beautiful art book, philosophical essay, or natural history publication.
-Avoid clichés, repetitive language, and generic inspirational statements.
-
-08 — A Handwritten Human Touch
-Introduce one short handwritten sentence containing approximately four to eight words.
-The sentence should express the most intimate or unexpected interpretation of the photograph.
-Use elegant, naturally imperfect handwritten lettering, as though an artist has personally annotated the photograph inside a private visual journal.
-Position it organically near a meaningful photographic detail.
-Keep this handwritten element subtle and emotionally expressive.
-
-09 — Adaptive Color and Typography
-Extract three to five dominant colors directly from the uploaded photograph.
-Automatically select typography colors that create beautiful contrast while remaining harmonious with the original scene.
-Use combinations of warm ivory, muted gold, deep charcoal, faded cream, or photograph-inspired accent colors where appropriate.
-For dark photographs, use luminous ivory typography and delicate pale annotations.
-For bright photographs, use rich dark typography and restrained colored accents.
-Adapt the entire graphic composition to the photograph rather than forcing every image into the same design template.
-
-10 — Editorial Color Palette Archive
-Near one corner of the poster, introduce a miniature horizontal arrangement of four small color swatches extracted directly from the photograph.
-Give each color an original, poetic name inspired by its appearance and emotional atmosphere.
-For example:
-Morning Mist · Silent Moss · Faded Sun · Earth Memory
-Use exceptionally small, refined typography beneath the swatches.
-The palette should resemble a sophisticated visual research note rather than a conventional color chart.
-
-11 — Authentic Print Aesthetics
-Introduce subtle tactile printing qualities throughout the composition:
-Fine photographic film grain.
-Delicate paper texture.
-Vintage ink absorption.
-Extremely subtle halftone patterns.
-Softly faded editorial markings.
-Fine engraved illustration details.
-Preserve the photographic clarity and realism of the original subject.
-Avoid excessive vintage filters, artificial distressing, heavy textures, or effects that obscure important details.
-
-12 — Final Art Direction
-Combine the aesthetics of Swiss editorial design, Japanese art magazines, contemporary museum exhibition posters, antique scientific journals, luxury fashion publications, and conceptual photographic storytelling.
-The finished poster must feel like an intelligent visual essay in which photography, typography, knowledge, emotion, and artistic interpretation coexist seamlessly.
-Establish a clear visual hierarchy between the main headline, photographic subject, educational annotations, poetic paragraph, and handwritten details.
-Every written word must be accurately spelled, meaningful, and specifically generated for the uploaded photograph.
-No generic quotes, fixed templates, meaningless text, random illustrations, excessive decoration, watermarks, borders, or presentation mockups.
-Output only one exceptionally refined, high-resolution editorial art poster in a vertical 3:4 aspect ratio.
+Space
 ```
-
-</details>
 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HY1YxHCbAAE5xir.jpg" width="700" alt="Photography as an Editorial Essay">
+<img src="https://image.moge.ai/prompt_media/HZVFnqBXAAAfb5W.jpg" width="700" alt="Space Concept Visual">
 </div>
 
 <br>
@@ -3009,19 +3191,19 @@ Output only one exceptionally refined, high-resolution editorial art poster in a
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2129456256448692273) | 2026-12-06 |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131686644575297961) | 2026-12-12 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2129456256448692273)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131686644575297961)**
 
 </div>
 
 ---
 
-### No. 45: Sketch-to-Can Packaging Prototype
+### No. 51: Sketch-to-Can Packaging Prototype
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -3097,7 +3279,7 @@ Exactly one can. No ingredients, no splash, no hands, no people, no additional c
 
 ---
 
-### No. 46: Japanese Craft Exhibition Poster Series
+### No. 52: Japanese Craft Exhibition Poster Series
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -3184,93 +3366,23 @@ Generate four separate, independent, high-resolution 9:16 posters. No collages, 
 
 ---
 
-### No. 47: Magical Storybook Reading Illustration
+### No. 53: Oversized Cold Hands Editorial Poster
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates a poetic children’s book illustration of a girl reading on a rug as castles, stars, and whales float magically above her.
+Creates a vertical editorial poster featuring a stylized character whose hands or another body part are dramatically enlarged to express how they react to the cold.
 
 #### 🌟 Prompt
 
-```
-a girl lying on a rug reading a book, with scenes from the story floating above her castles, stars, whales illustrated in soft pastel tones with delicate pencil and airbrush details, magical and poetic children's book style --v 9
-```
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZIAYapXMAAMCYO.jpg" width="700" alt="Magical Storybook Reading Illustration">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [OscarAI](https://x.com/Artedeingenio) | [X / Twitter](https://x.com/Artedeingenio/status/2130766174203883543) | 2026-12-09 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2130766174203883543)**
-
-</div>
-
----
-
-### No. 48: Haute Couture Reflection on a Black Lake
-
-![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
-
-#### 📚 Description
-
-Creates a perfectly symmetrical black-and-white fashion portrait of a woman standing on a mirror-like black lake, with a surreal reflection that appears more intense than reality.
-
-#### 🌟 Prompt
-
-Aspect Ratio: 4:5 An award-winning ultra-cinematic black-and-white fine art fashion portrait with perfect …
+Use case: stylized-concept. Create one finished 9:16 vertical editorial character poster in the Chromatic …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Aspect Ratio: 4:5
-
-An award-winning ultra-cinematic black-and-white fine art fashion portrait with perfect mirror symmetry.
-
-The camera is positioned only a few centimetres above the surface of an endless mirror-like black lake using an ultra-low water-level perspective. The composition is perfectly centred, creating an almost identical upper and lower half.
-
-A beautiful woman stands on the surface of an endless black mirror lake captured in a powerful modern high-fashion movement pose. She appears as if she has just taken a slow, elegant step forward — one leg slightly ahead with the heel subtly lifted above the water, creating a feeling of motion and confidence.
-
-Her body has a graceful natural twist at the waist, creating a sculptural feminine silhouette. One hand gently gathers the flowing fabric of her couture gown while the other arm hangs naturally with effortless elegance. Her shoulders are relaxed, chin slightly raised, and her face turns toward the camera with a calm, mysterious expression.
-
-The pose feels like a luxury fashion campaign captured at the exact moment between movement and stillness — confident, modern, sensual and unforgettable. Not a traditional dance pose, but an effortless editorial fashion moment.
-
-Her dramatic couture gown flows sideways as if moved by an invisible wind, creating beautiful waves of fabric that extend into the darkness. The flowing fabric creates a powerful connection between the real woman and her reflection below.
-
-The water is flawlessly smooth like polished obsidian glass, producing a razor-sharp, full-length reflection that occupies nearly the entire lower half of the frame.
-
-The reflection is the visual hero of the image. The woman's silhouette, forward step, flowing gown, elegant posture and subtle body movement are perfectly mirrored without distortion, creating an impossible symmetrical illusion. The reflection appears slightly more dramatic and expressive than reality, as if the water contains a more powerful version of her.
-
-Tiny concentric ripples gently spread outward from her touching foot while preserving the crystal-clear reflection.
-
-The environment is swallowed in absolute velvet-black darkness. There are no walls, no background, no landscape — only infinite darkness and endless mirror water.
-
-The ONLY light source comes from the glossy black water itself. Soft silver reflections rise naturally from the surface, delicately illuminating only her eyes, eyelashes, the bridge of her nose and subtle cheekbone contours. Everything else — hair, lips, forehead, jawline, neck and clothing — melts into deep black shadow.
-
-A thin layer of cinematic mist floats just above the water, catching only the faintest silver highlights without hiding the reflection. The atmosphere feels dreamlike, surreal and timeless.
-
-Extreme chiaroscuro, perfect bilateral symmetry, negative space, museum-quality fine art photography, luxury fashion editorial, Vogue Italia aesthetic, Hasselblad X2D medium-format camera, 80mm lens, ultra-high dynamic range, Kodak Tri-X monochrome film, deep analogue blacks, luminous silver highlights, impossible realism, award-winning composition, visually unforgettable.
-
-Negative Prompt:
-
-traditional ballet pose, stiff standing pose, static posture, awkward hands, unnatural body position, ocean, waves, shoreline, visible background, extra light sources, cropped reflection, broken reflection, distorted reflection, duplicate subject, colour, text, logo, watermark, CGI, low quality, blurry reflection, bad anatomy, asymmetrical composition.
-
-The reflected woman has slightly wider, brighter eyes and a more intense expression, looking directly at the viewer, while the real woman remains calm, elegant and mysterious — creating a surreal contrast between reality and reflection.
+Use case: stylized-concept. Create one finished 9:16 vertical editorial character poster in the Chromatic Gesture Characters visual system. This is a standalone raster artwork, edge-to-edge off-white paper, with no surrounding mockup. PRIORITIZED STYLE: [CORE] Build a monumental, asymmetric character silhouette from few interlocking circles, flattened capsules, wedges, tapered limbs and large flowing contour cuts; enlarge anatomy according to the emotional gesture. [CORE] Use nearly black, radically reduced facial marks and weight-bearing accents; eyes, brows and mouth read as deliberately cut graphic shapes rather than detailed drawing. [CORE] Pair a dominant hot pink or magenta color field with one adjacent warm red or coral gradient and two saturated cool counterweights, on an open off-white paper ground. [CORE] Keep most shapes flat and crisply bounded, with localized dark-to-color airbrushed shading at overlaps or bends and the specified fine print texture; depth must remain graphic. [CORE] Let the character-object interaction carry the poster; sparse small bold black uppercase sans-serif copy occupies a useful pocket of negative space. [FLEX] Change pose, gaze, crop, size relationships and title location to make the action legible; a full body, profile crop, enclosing gesture or reclining arrangement are equally valid. [FLEX] Recompose portrait and landscape around their available width and height; preserve the case's conceptual relationship while changing overlaps and focal placement. SUBJECT: {SUBJECT_WITH_ONE_HUGE_BODY_PART} ACTION AND EMOTION: {WHAT_THE_HANDS_DO} DESIGN INTENTION: {DESIGN_INTENTION} COLOR ROLES: {COLOR_ROLES} COMPOSITION: {COMPOSITION} TEXT: Render exactly "{TWO_OR_THREE_WORDS}" once, without quotation marks or punctuation. Plain bold black uppercase grotesk sans-serif, small editorial caption rather than headline. Flexible line breaks in a meaningful empty pocket. No other text or logo. PRINT FINISH: Fine, low-contrast stochastic halftone-like ink stipple and paper tooth, about 1 to 3 pixels at a 1500-pixel short edge, most visible inside saturated and black shapes, very faint in the off-white background. Dark grain concentrates in shaded overlaps. Crisp silhouette edges; selective soft dark-to-color spray gradients inside overlapping shapes. Matte ink, predominantly flat graphic forms; no glossy 3D rendering or coarse distress. EXCLUSIONS: no additional words, signatures, logos, watermark, steam puffs beyond those described, extra fingers or limbs, realistic skin, outlined cartoon look, 3D plastic, photographic set, border, dense background, oversized headline or gratuitous decoration. Every hand has one thumb and four fingers, with a clear wrist and palm.
 ```
 
 </details>
@@ -3278,7 +3390,7 @@ The reflected woman has slightly wider, brighter eyes and a more intense express
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYJlFMhbwAAZsmO.jpg" width="700" alt="Haute Couture Reflection on a Black Lake">
+<img src="https://image.moge.ai/prompt_media/HZLjX2sXwAAkFnu.jpg" width="700" alt="Oversized Cold Hands Editorial Poster">
 </div>
 
 <br>
@@ -3287,19 +3399,70 @@ The reflected woman has slightly wider, brighter eyes and a more intense express
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Anika](https://x.com/Just_Anika_Here) | [X / Twitter](https://x.com/Just_Anika_Here/status/2126503847342256592) | 2026-11-28 |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131019004479156563) | 2026-12-10 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2126503847342256592)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131019004479156563)**
 
 </div>
 
 ---
 
-### No. 49: Vintage Motorsport Editorial Poster
+### No. 54: Emerald Royal Fantasy Fashion Portrait
+
+![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
+
+#### 📚 Description
+
+Creates an ultra-photorealistic fantasy fashion portrait of an elegant woman in an ornate emerald velvet dress, royal jewelry, and golden veils under warm cinematic lighting.
+
+#### 🌟 Prompt
+
+Create an original, ultra-photorealistic luxury fantasy fashion portrait of a beautiful adult woman with fair …
+
+<details>
+<summary>Show full prompt</summary>
+
+```
+Create an original, ultra-photorealistic luxury fantasy fashion portrait of a beautiful adult woman with fair skin, delicate facial features, captivating hazel-brown eyes, naturally pink lips, and long, softly wavy dark brown hair. She poses gracefully in a three-quarter side profile, looking toward the camera with a calm, elegant expression.
+
+She wears a luxurious deep emerald-green velvet dress featuring intricate golden floral embroidery, delicate beadwork, and shimmering embellishments. The dress is modest and fully covered, with a high neckline, covered shoulders, back, chest, and waist, without revealing skin in these areas.
+
+Adorn her with exquisite emerald and gold earrings, pearl jewelry, an elegant forehead ornament, and a delicate golden face veil with fine dangling chains and tiny pearls. A flowing, translucent ivory-gold head veil with intricate floral embroidery drapes gracefully over her hair.
+
+Soft beige blurred background, warm golden lighting, realistic natural skin texture, subtle makeup, royal elegance, cinematic depth of field, professional luxury fashion photography, 85mm portrait lens, sharp facial details, rich emerald and gold color contrast, ultra-detailed fabric textures, natural beauty, photorealistic, 8K quality, vertical portrait, aspect ratio 4:5.
+```
+
+</details>
+
+#### 🌁 Generated Image
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZEaeCTaYAAy492.jpg" width="700" alt="Emerald Royal Fantasy Fashion Portrait">
+</div>
+
+<br>
+
+<div align="center">
+
+| Author | Source | Published |
+| :---: | :---: | :---: |
+| [Letty](https://x.com/LettyVesper) | [X / Twitter](https://x.com/LettyVesper/status/2130513216933675355) | 2026-12-09 |
+
+</div>
+
+<div align="center">
+
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2130513216933675355)**
+
+</div>
+
+---
+
+### No. 55: Vintage Motorsport Editorial Poster
 
 ![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
 
@@ -3418,92 +3581,34 @@ Display the correct manufacturer name prominently behind the vehicle. The final 
 
 ---
 
-### No. 50: The World Within
+### No. 56: Split-Panel Photography and Paper-Cut Editorial Poster
 
 ![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
 
 #### 📚 Description
 
-Transforms an ordinary photograph into a collectible vertical editorial poster combining monumental typography, photographic portals, delicate engravings, and authentic vintage printing.
+Creates a premium vertical editorial poster that pairs a realistic photograph of the subject with an intricate 3D paper-cut diorama, botanical motifs, geometric graphics, and restrained vintage serif typography.
 
 #### 🌟 Prompt
 
-The World Within Using the uploaded photograph, create an exceptionally artistic, conceptual vintage …
+Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-The World Within
-
-Using the uploaded photograph, create an exceptionally artistic, conceptual vintage editorial poster in a vertical 3:4 aspect ratio. Combine realistic photography, oversized typography, delicate botanical-style illustrations, and sophisticated vintage color printing into one seamless visual composition.
-
-01 — Conceptual Interpretation
-Carefully analyze the uploaded photograph and identify its most distinctive subject, emotional atmosphere, visual symbolism, and environmental details.
-Choose one meaningful English word containing approximately 3–7 letters that captures the deeper essence of the photograph, rather than simply describing its subject.
-For example: BLOOM, STILL, ESCAPE, WONDER, ROOTS, DRIFT, or ECHO.
-
-02 — Typography as a Photographic Portal
-Place the selected word across the central area of the poster using enormous uppercase high-contrast Didone serif typography, occupying approximately 85–90% of the canvas width.
-Instead of filling the letters with solid colors, transform their interiors into photographic windows revealing the original environment.
-The photograph must remain spatially continuous across the letters, as though the typography is a series of openings into another world.
-Use the negative spaces between the letters to create an elegant contrast against the warm ivory paper background.
-
-03 — Breaking the Boundaries
-Allow the photograph’s most recognizable subject to emerge naturally from inside the typography and extend beyond the letter boundaries into the surrounding negative space.
-Create a gradual visual transformation across three artistic states:
-Inside the letters: authentic, realistic photography with rich environmental details.
-Crossing the letter boundaries: realistic photographic textures combined with fine vintage halftone printing.
-Beyond the typography: delicate hand-drawn engraved illustrations, intricate ink contours, and subtle stippling.
-The transformation must follow the subject’s natural anatomy, contours, structure, and direction. Never stretch, distort, duplicate, or unnaturally reposition the subject.
-For example, a real flower may gradually transform into an antique botanical engraving, a bird’s feathers may become delicate ink illustrations, or an architectural structure may dissolve into precise architectural line drawings.
-
-04 — The Invisible World
-Introduce subtle illustrated details inspired exclusively by the original photograph, revealing its hidden visual language.
-These may include delicate botanical structures, feather patterns, water ripples, architectural contours, organic growth lines, or environmental textures.
-Arrange these illustrations asymmetrically around the typography, allowing some details to disappear naturally into the surrounding paper.
-Do not introduce unrelated objects or decorative elements.
-
-05 — Poetic Micro-Typography
-In the upper-left corner, place a short, original two-line English poem inspired by the emotional atmosphere of the photograph.
-Use a small vintage typewriter font with generous line spacing.
-Example:
-Some worlds are never seen,
-until we look beyond the surface.
-Near the bottom, add a discreet editorial annotation consisting of three meaningful words separated by small dots, reflecting the photograph’s conceptual qualities.
-Example: MEMORY · NATURE · TIME
-Keep all text minimal, accurate, and visually subordinate to the main composition.
-
-06 — Original Photograph Archive
-Place a small thumbnail of the complete original photograph in the lower-right corner, approximately 14–16% of the canvas width.
-Preserve its original aspect ratio, colors, and composition without cropping.
-Surround it with a thin archival border and add a small monospaced label:
-“FIG. 01 — ORIGINAL”
-Make it resemble a carefully catalogued reference from an antique artist’s visual journal.
-
-07 — Intelligent Color Palette
-Extract three or four dominant colors directly from the original photograph.
-Use these colors for the photographic interiors, engraved illustrations, halftone dots, and editorial typography.
-Maintain a warm ivory paper background, approximately #F5EFE3.
-Avoid arbitrary colors, oversaturation, artificial neon effects, and modern digital gradients.
-
-08 — Authentic Vintage Printing
-Reproduce the tactile appearance of a beautifully preserved vintage art publication.
-Incorporate:
-Fine circular CMYK halftone dots.
-Delicate copperplate-style engravings.
-Intricate cross-hatching and stippling.
-Subtle ink misregistration.
-Natural ink absorption into uncoated paper.
-Dense printing dots in shadows and sparse dots in highlights.
-Preserve the realistic photographic quality of the original subject while making the illustrated transformation visually convincing.
-
-09 — Overall Art Direction
-Combine the aesthetics of Swiss editorial design, antique scientific journals, vintage botanical publications, surrealist photographic typography, and contemporary museum exhibition posters.
-The composition should feel intellectual, poetic, mysterious, minimal, and collectible.
-Maintain approximately 35–40% clean negative space. Establish a strong visual hierarchy and a seamless relationship between photography, typography, and illustration.
-No rectangular collage boundaries, artificial cutout edges, unnecessary decorations, excessive text, watermarks, mockups, or multiple poster variations.
-Output only one exceptionally refined, high-resolution finished poster in a vertical 3:4 aspect ratio.
+Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [ACCENT COLOR] as the dominant palette.
+Upper panel — Photographic reality (50%)
+Display the original reference photograph, preserving the subject's identity, outfit, pose, proportions, accessories and distinctive visual features. Use realistic textures, soft natural lighting, balanced composition and premium editorial photography.
+Lower panel — Artistic reinterpretation (50%)
+Reimagine the same subject as an intricate handcrafted 3D paper-cut diorama inside an organic scalloped window. Surround the subject with layered paper sculptures inspired by [ENVIRONMENT OR THEME].
+Preserve recognizable details, colors and silhouette. Use curved paper edges, realistic paper thickness, tactile textures, overlapping layers and delicate ambient shadows.
+Graphic design details
+Use a warm ivory textured paper background, thin circular construction lines, geometric registration marks, miniature illustrated icons representing the subject, small color swatches, subtle botanical motifs and restrained vintage serif typography.
+Add a small title reading [TITLE] and edition number [EDITION NUMBER].
+Maintain a cohesive visual relationship between both panels.
+Mood: [EMOTIONAL TONE]. Premium contemporary editorial design, handcrafted paper engineering, sophisticated art direction, museum-quality collectible print.
+Negative prompt: No watermarks, random text, distorted anatomy, unnecessary objects or cluttered composition.
 ```
 
 </details>
@@ -3511,7 +3616,7 @@ Output only one exceptionally refined, high-resolution finished poster in a vert
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYyZBl1WMAAz4e2.jpg" width="700" alt="The World Within">
+<img src="https://image.moge.ai/prompt_media/HZT5Ey1XYAEiFQy.jpg" width="700" alt="Split-Panel Photography and Paper-Cut Editorial Poster">
 </div>
 
 <br>
@@ -3520,19 +3625,19 @@ Output only one exceptionally refined, high-resolution finished poster in a vert
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [kold Coffee](https://x.com/sipteaandcoffee) | [X / Twitter](https://x.com/sipteaandcoffee/status/2129245249939611938) | 2026-12-05 |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2131602577074577627) | 2026-12-12 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2129245249939611938)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2131602577074577627)**
 
 </div>
 
 ---
 
-### No. 51: 3D Inflated Logo Poster
+### No. 57: 3D Inflated Logo Poster
 
 ![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
 
@@ -3610,7 +3715,7 @@ STRICT RULES: 9:16 only, off-white grunge background, one main inflated logo onl
 
 ---
 
-### No. 52: Japanese Art Poster with Eastern Poetic Aesthetics
+### No. 58: Japanese Art Poster with Eastern Poetic Aesthetics
 
 ![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
 
@@ -3695,31 +3800,24 @@ Directly output a high-definition art poster with accurate text, a complete comp
 
 ---
 
-### No. 53: Oversized Little Winter Comforts
+### No. 59: Abstract Watercolor Drift
 
 ![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Creates a warm risograph poster in which a normal-sized person interacts with one small everyday winter comfort drawn at an exaggeratedly large scale.
+Creates an airy abstract watercolor illustration of any subject using loose oversized brushstrokes, bleeding pigments, simplified forms, and a white background.
 
 #### 🌟 Prompt
 
-Create ONE finished {ASPECT\_RATIO} risograph illustration poster, warm cute everyday winter life. PRINT: …
-
-<details>
-<summary>Show full prompt</summary>
-
 ```
-Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm cute everyday winter life. PRINT: strict three inks on cream paper #F4EBDD: warm orange #FF6C2F, olive green #5E6B3A, near-black #1E1E1E. Brown appears only where orange overprints olive. Skin is pale orange halftone. Black only for hair, tiny eyes, the label and shoes. It must look physically printed: slight misregistration between inks, fine ink grain with patchy coverage, coarse halftone dots for all shading, matte ink on fibrous paper. No blue, no pink, no smooth gradients, no 3D, no glow, no photorealism. CHARACTER: one ordinary person with a rounded blocky body, soft thick limbs, small head, big soft hands, {HAIR}, minimal face with closed curved eyes, small nose and a gentle smile, wearing {ORANGE_AND_OLIVE_CLOTHES} and black shoes. ACTION: {WHAT_THE_PERSON_DOES_AND_WHERE}. THE ONE OVERSIZED OBJECT: {THE_SMALL_COMFORT_DRAWN_FAR_TOO_BIG_AND_WHICH_EDGES_IT_RUNS_OFF}. Only this one object is oversized; the person and everything else stay at normal size. SETTING: open cream paper, {ONE_SMALL_PROP}, a soft stipple ground shadow. The person and the object together fill about 70 percent of the poster, with calm empty cream space. One person only. TEXT: exactly one tiny bold black sans-serif uppercase label in the {CORNER} corner reading "{TWO_OR_THREE_WORDS}" in two lines, very small. No other text, no headline, no logo, no border.
+Abstract watercolor wash of a [subject], loose oversized brushstrokes, broad flowing color shapes, minimal detail, soft pigment bleeding, expressive wet-on-wet texture, simplified forms, airy composition, no linework, no outlines, white background
 ```
-
-</details>
 
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZGZSxsXAAAb3am.jpg" width="700" alt="Oversized Little Winter Comforts">
+<img src="https://image.moge.ai/prompt_media/HZLEQJOagAAo3Gt.jpg" width="700" alt="Abstract Watercolor Drift">
 </div>
 
 <br>
@@ -3728,41 +3826,52 @@ Create ONE finished {ASPECT_RATIO} risograph illustration poster, warm cute ever
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2130656360027062313) | 2026-12-09 |
+| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2130981390586155505) | 2026-12-10 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2130656360027062313)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2130981390586155505)**
 
 </div>
 
 ---
 
-### No. 54: Golden-Hour Window-Shadow Portrait
+### No. 60: Intimate Couple Macro Portrait
 
 ![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
 
 #### 📚 Description
 
-Creates a warm, realistic portrait of a woman against a beige wall, featuring golden window light, soft elongated curtain shadows, and an ivory, honey-gold, and warm-beige palette.
+Creates an ultra-photorealistic macro portrait of a couple gently touching noses, with highly detailed natural skin and warm golden-hour lighting.
 
 #### 🌟 Prompt
 
-Style: Golden-Hour Window Shadow Shot: Medium shot, 85mm, warm low sun, long soft curtain shadows on the wall …
+Create an ultra-photorealistic extreme close-up DSLR beauty portrait of a couple sharing a sweet, intimate …
 
 <details>
 <summary>Show full prompt</summary>
 
 ```
-Style: Golden-Hour Window Shadow
-Shot: Medium shot, 85mm, warm low sun, long soft curtain shadows on the wall
-Hair/outfit: Young woman in her mid-20s, blonde hair in a loose half-up style with strands blowing, ivory knit sleeveless midi dress with a boat neckline under an open oversized cream linen shirt slipping off her shoulders, a tiny gold pendant
-Pose/face expression: Leaning back against a wall with her shoulders relaxed and her hair lifted by the breeze (pose 5). Soft far-away gaze, lips lightly parted
-Setting/light: Beige wall with striped golden sunlight and a clear shadow of her silhouette
-Palette/framing: Ivory, honey gold, warm beige. Vertical 3:4.
-Negative: no text, no watermark, no signature, no extra fingers, no cartoon look.
+Create an ultra-photorealistic extreme close-up DSLR beauty portrait of a couple sharing a sweet, intimate nose-to-nose moment. Their noses gently touch at the tips, with their foreheads almost meeting, capturing a quiet moment of affection, comfort, and genuine connection.
+
+IDENTITY & SKIN DETAILS:
+Preserve both individuals' exact facial identities, facial proportions, distinctive features, and natural appearance from the reference photos. Make the skin texture exceptionally detailed and realistic on BOTH faces: visible pores, tiny peach fuzz, fine facial hairs, natural skin creases, subtle freckles, and authentic skin texture. No artificial smoothing, plastic skin, beauty filters, or excessive retouching.
+
+POSE & EXPRESSION:
+Frame both faces extremely close together, viewed from a slightly diagonal side angle. Their noses gently touch tip-to-tip. Eyes softly closed or gazing tenderly at each other. Natural relaxed expressions with the faintest genuine smiles. Capture the spontaneous sweetness of the moment rather than a staged romantic pose.
+
+LIGHTING:
+Soft golden-hour light falling across their faces, creating delicate highlights on the nose bridge, cheeks, and skin texture. Gentle shadows add depth without hiding details. Warm, dreamy atmosphere.
+
+CAMERA & COMPOSITION:
+Professional 100mm macro portrait lens, f/2.8, extremely shallow depth of field. Both faces and the touching nose tips in crisp focus, with a beautifully blurred neutral background. Ultra-close crop with faces occupying almost the entire frame.
+
+STYLE:
+Luxury skincare campaign meets intimate fine-art couple photography. Natural human skin, extraordinary micro-detail, realistic facial anatomy, cinematic warmth, authentic emotion, professional DSLR quality, photorealistic 8K.
+
+Vertical 9:13 composition. No text, no watermark, no artificial facial alterations.
 ```
 
 </details>
@@ -3770,7 +3879,7 @@ Negative: no text, no watermark, no signature, no extra fingers, no cartoon look
 #### 🌁 Generated Image
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYHwe_3agAAWdq4.jpg" width="700" alt="Golden-Hour Window-Shadow Portrait">
+<img src="https://image.moge.ai/prompt_media/HY1wiVGboAAYv_9.jpg" width="700" alt="Intimate Couple Macro Portrait">
 </div>
 
 <br>
@@ -3779,359 +3888,13 @@ Negative: no text, no watermark, no signature, no extra fingers, no cartoon look
 
 | Author | Source | Published |
 | :---: | :---: | :---: |
-| [Antrospike](https://x.com/antrospike) | [X / Twitter](https://x.com/antrospike/status/2126247159922405496) | 2026-11-27 |
+| [Ozair AI](https://x.com/Ozayrr_irl) | [X / Twitter](https://x.com/Ozayrr_irl/status/2129481964591911268) | 2026-12-06 |
 
 </div>
 
 <div align="center">
 
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2126247159922405496)**
-
-</div>
-
----
-
-### No. 55: Premium Beverage Advertising Campaign
-
-![Category: Commercial & Product](https://img.shields.io/badge/Category-Commercial%20%26%20Product-lightgrey)
-
-#### 📚 Description
-
-Creates a vertical, photorealistic premium beverage poster combining a lifestyle model, hero drink, specified ingredients, brand identity, and editorial typography.
-
-#### 🌟 Prompt
-
-Task: Create a premium, photorealistic commercial beverage advertising poster using the user's custom inputs. …
-
-<details>
-<summary>Show full prompt</summary>
-
-```
-Task: Create a premium, photorealistic commercial beverage advertising poster using the user's custom inputs. Format: vertical 3:4, ultra-high resolution, with the visual style of a luxury beverage campaign, cinematic lifestyle photography, and premium editorial art direction. Inputs: brand name and tagline; uploaded image or subject description; subject gender, outfit, and pose; beverage name and flavor; fruits or ingredients; environment; headline; optional color palette. Creative direction: Build an eye-catching premium campaign with a distinctive lifestyle photography aesthetic. Combine a prominent human subject, hero beverage, oversized typography, and carefully arranged ingredients in a sophisticated advertising layout. Develop a distinctive identity around the supplied brand name, including a minimal botanical or custom logo used consistently on the poster and beverage packaging. Use sophisticated typography, realistic product styling, premium photography, and balanced graphic elements. Subject: When a reference image is supplied, preserve recognizable facial characteristics and a natural appearance. Follow the requested pose exactly; if none is given, invent a completely different, natural editorial pose. Options include confidently standing with the drink, walking outdoors, sitting casually on a modern café chair, leaning against a balcony or architectural structure, sipping while looking away, holding the beverage toward the camera, a relaxed over-the-shoulder pose, sitting on outdoor steps with the product, a dynamic mid-stride pose, or looking into the camera with the drink at waist level. Use a natural, confident, relaxed editorial expression and contemporary premium styling suited to the campaign. Product: Show a beautifully designed transparent cup or glass filled with the specified drink, with the exact brand name clearly printed on it. Include realistic condensation, visible ice, natural beverage color, a fresh ingredient garnish, convincing liquid transparency, premium commercial product photography, and accurate hand-to-cup proportions. Make the drink a major focal point without obscuring the subject. Ingredients and environment: Use only the requested fruits, herbs, and ingredients and arrange them naturally around the beverage. Build a visually rich setting based on the specified location, including realistic environmental details, foliage, atmospheric depth, subtle reflections, and complementary decoration. Do not repeat the same ingredient arrangement, background, or composition across versions. Layout: Place the custom logo and tagline at the top; use a large expressive headline; include a product area with a new-product badge, product name, flavor, and ingredient information; add four or five compact benefit cards with elegant minimal icons; include a large lifestyle photograph; integrate oversized brand lettering subtly into the background; and use a minimal footer. Do not include QR codes, barcodes, or fake scannable graphics. Typography: Use a bold editorial serif or expressive handwritten style for the headline, a strong uppercase modern sans-serif for the product name, distinctive premium logo typography for the brand, and clean, readable, professionally aligned supporting copy. Preserve the exact supplied brand and product names and avoid random characters or unnecessary text. Photography: Photorealistic luxury commercial photography with a 35mm or 50mm editorial lens look, natural sunlight, soft cinematic highlights, realistic shadows, natural skin texture and complexion without plastic skin or excessive retouching, controlled depth of field, realistic background separation, and balanced premium natural color grading. Avoid repeated poses, generic stock photography, plastic-looking skin, overprocessed faces, distorted hands, extra fingers, incorrect brand spelling, random typography, fake QR codes, unrequested ingredients, floating objects without realistic interaction, poor product proportions, flat lighting, cluttered compositions, watermarks, unnecessary decorative graphics, and low resolution. Final instruction: Generate a complete, professionally art-directed beverage advertising poster. Treat every user-defined field as an important creative constraint and intelligently invent complementary design details. For every requested variation, prioritize a genuinely different pose, subject placement, camera angle, environment, and composition. Do not merely recolor or rearrange an existing poster. Maintain premium commercial realism, sophisticated branding, and excellent visual hierarchy.
-```
-
-</details>
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HYiXca9bgAAYENn.jpg" width="700" alt="Premium Beverage Advertising Campaign">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [Maercih](https://x.com/Maercihh) | [X / Twitter](https://x.com/Maercihh/status/2128117483643252890) | 2026-12-02 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2128117483643252890)**
-
-</div>
-
----
-
-### No. 56: Embroidered Memory Poster
-
-![Category: Creative Visuals](https://img.shields.io/badge/Category-Creative%20Visuals-lightgrey)
-
-#### 📚 Description
-
-Transforms each uploaded image into a vertical poster split between the original artwork and a minimalist embroidered appliqué interpretation on linen.
-
-#### 🌟 Prompt
-
-Create a separate poster for each of the original images I have uploaded—one poster per image. Use a 3:4 …
-
-<details>
-<summary>Show full prompt</summary>
-
-```
-Create a separate poster for each of the original images I have uploaded—one poster per image. Use a 3:4 vertical aspect ratio, dividing the composition horizontally into two equal halves (50% top, 50% bottom). If a style reference image is provided, use it solely as a guide for the layout and the texture of the embroidery.
-
-Top Half | Retain the Original Image
-Preserve the subject’s identity, proportions, pose, expression, and relative positioning. For photographs, maintain the authentic texture, natural lighting, and original color palette; for illustrations, keep the original line work, color blocks, and character design. Apply only subtle color adjustments to evoke the print quality of an independent magazine. If necessary to fit the vertical format, the background environment may be naturally extended on the sides while maintaining the subject's original proportions.
-
-Bottom Half | Stitching the Most Memorable Details
-Using appliqué on warm-white or light-beige linen, recreate the most recognizable outlines, actions, or interactions from the original image. Select one or two details that make the image instantly identifiable—such as the profiles of two characters looking in the same direction, a raised ringed tail, or the cuff of a coat caught in the wind. Cut shapes from larger fabric pieces, leaving the edges slightly uneven to reveal the fabric weave, frayed edges, and a few loose threads. Secure the edges with thick cotton thread using stitches such as a running stitch, backstitch, chain stitch, or cross-stitch. Ensure the stitches are distinct enough to remain visible even when viewed from a distance.
-
-Position the embroidered element off-center, leaving a large expanse of plain fabric surrounding it. The background should contain, at most, one small element related to the subject. Use only 2–3 of the most representative, low-saturation colors from the original image for the embroidery, accented by dark gray or black stitching. If text is required, a small fabric label can be stitched into the negative space, featuring a date, a serial number, or a short phrase. The overall aesthetic should be quiet and rustic, possessing the warmth of a handcrafted collectible.
-
-Negative Prompts
-Detailed digital painting, aesthetic storybook style, smooth gradients, sleek vector graphics, excessive lace ornamentation, overly fine or dense stitching, invisible fabric texture, exact background replication, subject filling the entire frame, high-saturation multi-color palette, 3D rendering, commercial template, plastic-like texture.
-```
-
-</details>
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HYsH8BcbcAA5y92.jpg" width="700" alt="Embroidered Memory Poster">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2128804061277474959) | 2026-12-04 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2128804061277474959)**
-
-</div>
-
----
-
-### No. 57: Black & White Fluid Fiber Logo
-
-![Category: Branding & Interface](https://img.shields.io/badge/Category-Branding%20%26%20Interface-lightgrey)
-
-#### 📚 Description
-
-Transforms a logo into a macro relief of viscous glossy filaments in strict black and white while preserving the original shape.
-
-#### 🌟 Prompt
-
-[MATERIAL COLOR = STRICT BLACK &amp; WHITE] [SOURCE MODE = ATTACHED IMAGE] Create a highly tactile macro …
-
-<details>
-<summary>Show full prompt</summary>
-
-```
-[MATERIAL COLOR = STRICT BLACK & WHITE]
-[SOURCE MODE = ATTACHED IMAGE]
-Create a highly tactile macro visualization using a continuous viscous fiber-flow relief system.
-
-Preserve the attached reference exactly as it is—same silhouette, proportions, geometry, spacing, and recognizable details. Do not redesign, distort, simplify, or modify the shape.
-
-The main form must be deep black with a crisp, continuous pure-white outline following its exact outer contour. No text or additional elements.
-
-Transform the entire image into one continuous field of densely packed elongated glossy filaments, like wet black lacquer. Use long coherent streamlines, subtle ridges and valleys, shallow relief, and controlled white anisotropic highlights.
-
-Strict palette: black and white only. No other colors, gradients, neon, glow, or colored reflections.
-
-Macro camera, nearly perpendicular, minimal perspective distortion, sharp detailed surface, photorealistic viscous material.
-
-NEGATIVE: altered shape, distorted proportions, text, extra elements, broken/fuzzy outline, colored outline, other colors, extrusion, embossing, engraving, chrome, marble, fabric, fur, random strokes, chaotic turbulence, liquid splash, large waves, neon, excessive bokeh, particles.
-```
-
-</details>
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HSEg5tCaUAAFYle.jpg" width="700" alt="Black &amp; White Fluid Fiber Logo">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [Shami](https://x.com/ShamiWeb3) | [X / Twitter](https://x.com/ShamiWeb3/status/2098997284990247106) | 2026-09-13 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2098997284990247106)**
-
-</div>
-
----
-
-### No. 58: Vintage Botanical Editorial Poster
-
-![Category: Marketing Materials](https://img.shields.io/badge/Category-Marketing%20Materials-lightgrey)
-
-#### 📚 Description
-
-Transforms an uploaded image into a 1970s-inspired botanical editorial poster with a photorealistic subject, monumental serif typography, textured paper, and an analog print finish.
-
-#### 🌟 Prompt
-
-Task: Transform the uploaded image into a vintage editorial botanical poster while preserving the identity of …
-
-<details>
-<summary>Show full prompt</summary>
-
-```
-Task: Transform the uploaded image into a vintage editorial botanical poster while preserving the identity of the original subject. Use the uploaded image as the primary source. Preserve the original subject, object, flower, fruit, plant, or scene, but completely redesign its presentation. Style: a retro botanical editorial magazine poster with vintage print design and 1970s-inspired art direction. Use warm cream paper texture, visible fine grain, halftone dots, subtle ink imperfections, and analog print noise. The subject should appear as highly realistic photography with natural textures, detailed surface imperfections, and authentic lighting, without an artificial CGI appearance. Use warm ivory, deep plum or burgundy, muted blue, natural greens, and colors harmonizing with the original subject. Composition: 3:4 vertical editorial poster. The upper portion is warm cream textured paper, transitioning into a softly textured contrasting background behind the main subject. Place a large, highly realistic version of the uploaded subject prominently in the lower two-thirds. Across the middle-upper area behind it, place an enormous uppercase serif word that is extremely large, tightly spaced, elegant, high contrast, and partially obscured by the subject. Use deep purple, burgundy, or a complementary contrasting color. Add a short poetic phrase at the top left and another at the upper right. Add a small rectangular inset in the top-right corner showing the original subject in a simple photographic composition, framed by a thin border matching the headline color and labeled “ORIGINAL.” The main subject must overlap the oversized typography to create layered editorial composition and realistic depth. Typography: use a high-contrast vintage Didone serif similar to Bodoni or fashion magazine typography. The headline should be oversized uppercase, elegant, bold, and slightly distressed with halftone printing. Use a typewriter-style serif or vintage monospaced serif for the small text, set in lowercase with restrained, widely spaced placement. Use a deep saturated complementary text color. Ensure all text is clean, legible, correctly spelled, and visually integrated. Lighting: natural direct sunlight with subtle directional shadows and realistic highlights that emphasize natural texture. The mood should be warm, nostalgic, artistic, quiet, and tactile. Quality: high photorealism, extremely detailed subject textures, fine analog film grain, visible vintage print halftone, a sharp subject, and a subtly textured background. Automatically identify the uploaded subject and generate a suitable one-word oversized headline, two understated poetic phrases, a complementary background color, and a harmonious poster palette. Do not change the subject’s identity, shape, defining characteristics, or recognizable details. Maintain generous negative space in the upper cream area while allowing the subject and typography to dominate. Avoid modern minimalist design, flat vector illustration, cartoons, 3D renders, plastic textures, overly clean digital graphics, generic stock photography, incorrect anatomy, distorted or unnecessary objects, cluttered layouts, tiny headlines, illegible or misspelled text, watermarks, logos, low resolution, over-sharpening, excessive HDR, glossy CGI, artificial smoothness, and excessive saturation.
-```
-
-</details>
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HX-UFQ_aYAAfusK.jpg" width="700" alt="Vintage Botanical Editorial Poster">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [Maercih](https://x.com/Maercihh) | [X / Twitter](https://x.com/Maercihh/status/2125580413108371664) | 2026-11-25 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2125580413108371664)**
-
-</div>
-
----
-
-### No. 59: Vintage Destination Christmas Postcard
-
-![Category: Illustration & IP](https://img.shields.io/badge/Category-Illustration%20%26%20IP-lightgrey)
-
-#### 📚 Description
-
-Creates a hand-painted vertical Christmas travel poster featuring a destination’s signature landmark, authentic local culture, festive markets, and a nostalgic postcard aesthetic.
-
-#### 🌟 Prompt
-
-Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most …
-
-<details>
-<summary>Show full prompt</summary>
-
-```
-Create a beautifully detailed miniature Christmas world inspired by [PLACE NAME]. Feature its most recognisable landmark, famous location or architectural symbol as the central focal point. Surround it with charming streets, festive decorations, glowing windows, Christmas markets and beautifully illuminated surroundings.
-
-PLACE IDENTITY
-
-Incorporate authentic elements that make [PLACE NAME] instantly recognisable:
-
-* Famous landmarks and distinctive architecture.
-* Local culture, traditions and regional details.
-* Authentic buildings, streets and landscapes.
-* Traditional festive customs where applicable.
-* Subtle regional or national flag details.
-* Tiny people enjoying the Christmas atmosphere.
-
-CHRISTMAS ELEMENTS
-
-Include beautifully decorated Christmas trees, golden fairy lights, wrapped presents, vintage ornaments, red ribbons, snowflakes, wreaths, glowing lanterns, festive shop windows and charming Christmas market stalls.
-
-EDITORIAL DESIGN
-
-At the top, write the destination name in elegant vintage typography:
-
-“CHRISTMAS IN [PLACE NAME]”
-
-Add a delicate handwritten subtitle:
-
-“A Little Winter Magic From [PLACE NAME]”
-
-Include vintage postcard stamps, handwritten travel notes and subtle aged-paper textures.
-
-ART STYLE
-
-Exquisite hand-painted vintage Christmas travel illustration, nostalgic collectible postcard aesthetic, delicate watercolor and colored-pencil textures, intricate architectural details, charming miniature storytelling, warm golden lighting, gentle snowfall and sophisticated festive atmosphere.
-
-Use a unique colour palette inspired by the destination, blending its local identity with elegant Christmas colours.
-
-FINAL PRESENTATION
-
-Premium vintage Christmas travel poster, beautifully balanced editorial composition, rich details, authentic landmarks, visually captivating and nostalgic.
-
-FORMAT: Full-screen vertical 9:16 smartphone wallpaper, high resolution, edge-to-edge artwork, no borders, no empty margins, no distorted landmarks, no generic fantasy architecture.
-```
-
-</details>
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HY6JjAebkAAhkOY.jpg" width="700" alt="Vintage Destination Christmas Postcard">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [simeon-sanai](https://x.com/Naiknelofar788) | [X / Twitter](https://x.com/Naiknelofar788/status/2129790917641187490) | 2026-12-07 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2129790917641187490)**
-
-</div>
-
----
-
-### No. 60: Moody Minimalist Beauty Portrait
-
-![Category: Photography & Imagery](https://img.shields.io/badge/Category-Photography%20%26%20Imagery-lightgrey)
-
-#### 📚 Description
-
-Creates an intimate editorial portrait of a young blonde woman with natural side lighting, deep shadows, and a minimalist cinematic atmosphere.
-
-#### 🌟 Prompt
-
-Style: Moody Minimalist Editorial, cinematic beauty portrait Shot: Close-up portrait, 85mm, eye-level, …
-
-<details>
-<summary>Show full prompt</summary>
-
-```
-Style: Moody Minimalist Editorial, cinematic beauty portrait
-
-Shot: Close-up portrait, 85mm, eye-level, shallow depth of field, realistic skin texture, subtle film grain
-
-Hair/outfit: Young woman in her mid-20s, tousled short champagne-blonde bob with dark roots, messy wispy strands falling across her face, strapless black structured top with a softly curved neckline
-
-Pose/face expression: Head slightly tilted, chin lowered, looking directly into the camera through loose strands of hair. Relaxed lips, calm mysterious expression
-
-Setting/light: Minimalist interior with a muted grey wall and a narrow cool-white window light from the right. Soft natural side lighting, deep shadows on the opposite side
-
-Palette/framing: Muted charcoal, cool grey, natural warm skin tones and champagne blonde. Intimate editorial composition, vertical 3:4
-
-Negative: No extra people, no excessive retouching, no plastic skin, no distorted anatomy, no text, no watermark.
-```
-
-</details>
-
-#### 🌁 Generated Image
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HYEuKGOaAAA1BeV.jpg" width="700" alt="Moody Minimalist Beauty Portrait">
-</div>
-
-<br>
-
-<div align="center">
-
-| Author | Source | Published |
-| :---: | :---: | :---: |
-| [Antrospike](https://x.com/antrospike) | [X / Twitter](https://x.com/antrospike/status/2126141461850653032) | 2026-11-27 |
-
-</div>
-
-<div align="center">
-
-**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2126141461850653032)**
+**[👉 View full prompt & copy →](https://moge.ai/prompt/image/2129481964591911268)**
 
 </div>
 
