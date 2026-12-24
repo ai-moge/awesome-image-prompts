@@ -29,13 +29,315 @@ Texte complet du prompt · images d'aperçu · **10 langues**
 
 > ℹ️ Cette page présente les 60 prompts les plus récents parmi plus de 4800 prompts sélectionnés. Les prompts proviennent de publications publiques et créditent leurs auteurs. Pour toute demande de retrait, écrivez à **team@moge.ai**.
 >
-> 📊 Dernière mise à jour : 2026-12-21.
+> 📊 Dernière mise à jour : 2026-12-24.
 
 ---
 
 ## 🎩 Derniers prompts sélectionnés
 
-### No. 1: Campagne de mode de golf de luxe
+### No. 1: Affiche éditoriale de wontons du Sichuan
+
+![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
+
+#### 📚 Description
+
+Crée une affiche gastronomique verticale haut de gamme où des wontons à l’huile pimentée interagissent avec une typographie monumentale à empattements et une photographie publicitaire hyperréaliste.
+
+#### 🌟 Prompt
+
+Créez une affiche éditoriale verticale 9:16 consacrée à la cuisine traditionnelle du Sichuan, avec des …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Créez une affiche éditoriale verticale 9:16 consacrée à la cuisine traditionnelle du Sichuan, avec des wontons artisanaux à l’huile pimentée. Adoptez une esthétique éditoriale chinoise contemporaine haut de gamme, une photographie culinaire commerciale ultraphotoréaliste et une direction artistique publicitaire luxueuse associée à une typographie de magazine de haute couture. Fond ivoire chaud #F7F1E6 avec texture subtile de papier premium, transitions tonales douces et espace négatif équilibré. Palette : rouge laque #A92322, orange piment #E65324, vert jade #267052 et or sésame #D3A44D. Disposez verticalement l’immense titre “WONTON” dans une police Didone/Bodoni rouge laque, avec fort contraste des traits, empattements nets, espacement raffiné et lettres parfaitement reconnaissables. Reproduisez exactement : “CHINA • SICHUAN CUISINE” en haut ; “Sichuan Chili Oil Wontons” ; “Delicate handmade wontons dressed in fragrant chili oil, fresh garlic and the unmistakable tingle of Sichuan pepper.” ; et “CHILI OIL • GARLIC • SICHUAN PEPPER” en bas. N’ajoutez aucun texte. Montrez plusieurs wontons délicatement pliés, légèrement translucides et humides, nappés d’huile rouge rubis, flottant en cascade devant, derrière et entre les lettres. Ajoutez ciboule vert jade, sésame doré, flocons de piment, poivre du Sichuan et ail haché. Un ruban continu d’huile translucide doit traverser les ouvertures des deux O, envelopper certains bords et se fragmenter en gouttes suspendues avec une gravité et une tension superficielle réalistes. Préservez la lisibilité de chaque lettre grâce à des occultations, des ombres de contact et une profondeur tridimensionnelle crédibles. De fines baguettes en bois sombre entrent depuis l’angle supérieur droit et soulèvent un wonton, avec une goutte d’huile suspendue dessous. Éclairage doux de studio depuis le haut gauche, remplissage chaud, contre-jour délicat, reflets contrôlés et légère vapeur. Objectif macro 85 mm, f/8, vue frontale, détails nets, mouvement figé, 8K, 4320 × 7680 px, finition de couverture de magazine culinaire premium et cible 300 DPI. Évitez illustration, aspect plastique, physique irréaliste, éclaboussures excessives, déformations, texte illisible ou erroné, lettres absentes ou répétées, texte aléatoire, dragons, lanternes, accessoires inutiles, encombrement, ombres dures, sursaturation, lumière plate, filigranes, logos, bordures, basse résolution et flou.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HaJUBDIbcAEpr8Q.jpg" width="700" alt="Affiche éditoriale de wontons du Sichuan">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2135361995885187102) | 2026-12-22 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2135361995885187102)**
+
+</div>
+
+---
+
+### No. 2: Affiche photo et illustration géométrique
+
+![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
+
+#### 📚 Description
+
+Crée une affiche verticale comparative associant la photo originale du sujet à une interprétation géométrique sérigraphiée, enrichie de détails techniques bronze et d'une typographie sérif minimaliste.
+
+#### 🌟 Prompt
+
+En utilisant ma photo importée comme unique sujet, créez une affiche comparative verticale au format 3:4 …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+En utilisant ma photo importée comme unique sujet, créez une affiche comparative verticale au format 3:4 intitulée « Photographie × Illustration géométrique ». Divisez la composition en deux sections horizontales de même largeur, reliées sans rupture le long d'une ligne horizontale droite, sans bordure ni espace.
+
+Section supérieure (environ 48 %)
+
+Affichez la photo originale en plein cadre, sans marges. Préservez les proportions, l'orientation, la pose, l'éclairage et les couleurs d'origine du sujet. Si la photo originale est en orientation portrait, prolongez naturellement l'arrière-plan à l'horizontale chaque fois que possible, sans déformer le sujet ni rogner d'éléments importants. N'ajoutez aucun texte à la photographie.
+
+Section inférieure (environ 52 %)
+
+Utilisez un fond en papier ivoire chaud, légèrement texturé. Supprimez l'arrière-plan de la photo originale et recréez le même sujet sous la forme d'une illustration géométrique multicolore en sérigraphie.
+
+Commencez par identifier les contours, les mouvements et les couleurs dominantes les plus reconnaissables du sujet. Décomposez ensuite sa structure en formes colorées superposées et semi-transparentes.
+
+- Pour les personnes, préservez les expressions faciales, les coiffures et les poses.
+- Pour les animaux, créez des formes en éventail suivant la direction de leurs plumes ou de leurs nageoires.
+- Pour les plantes, utilisez des formes ovales afin de représenter leurs schémas naturels de croissance.
+- Pour l'architecture, divisez la composition en blocs de couleurs géométriques suivant les façades et la structure des fenêtres du bâtiment.
+
+Utilisez uniquement une technique d'illustration qui corresponde naturellement au sujet de la photographie originale.
+
+Faites se chevaucher les formes colorées comme des feuilles de papier translucides traversées par la lumière. Les zones superposées doivent naturellement s'assombrir et produire de nouvelles couleurs mélangées. Conservez des bords nets et précis, avec de subtiles fibres de papier et un grain fin de sérigraphie.
+
+Centrez l'illustration, qui doit occuper environ les deux tiers de la hauteur de la section inférieure, en laissant un espace blanc généreux autour d'elle.
+
+En suivant les contours et la direction du mouvement du sujet, ajoutez de délicates lignes de construction couleur bronze, des arcs concentriques, de petites flèches et quelques motifs en pointillés comme détails décoratifs.
+
+Typographie et placement du texte
+
+Créez deux groupes de courtes expressions en anglais, chacun composé de 2 à 4 mots, inspirés par l'ambiance et l'atmosphère de l'image.
+
+Placez une expression dans l'espace vide en haut à gauche de l'illustration et l'autre dans l'espace vide à droite.
+
+Utilisez une petite typographie sérif élégante en majuscules, de couleur brun olive profond, avec un espacement généreux entre les lettres. Disposez chaque expression sur deux lignes et ajoutez une courte ligne horizontale ocre sous chacune d'elles.
+
+À éviter :
+
+Texte superflu, signatures, filigranes, contours noirs épais, ombres 3D et tout effet de filtre photographique.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HaM2hD5a8AEflss.jpg" width="700" alt="Affiche photo et illustration géométrique">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Sairah](https://x.com/Sairah_0) | [X / Twitter](https://x.com/Sairah_0/status/2135610603423052119) | 2026-12-23 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2135610603423052119)**
+
+</div>
+
+---
+
+### No. 3: Icône 3D révélant la vraie personnalité de l’application
+
+![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
+
+#### 📚 Description
+
+Crée une icône d’application 3D carrée et amusante qui révèle sa vraie personnalité à travers une blague simple et un minimum d’éléments.
+
+#### 🌟 Prompt
+
+```
+Créez uniquement une icône d’application 3D carrée et amusante pour [nom de l’application]. Un design simple et épuré, une seule blague honnête, un minimum d’accessoires, le nom en dessous et un fond uni.
+```
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HaChQG_WkAAdF88.jpg" width="700" alt="Icône 3D révélant la vraie personnalité de l’application">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2134883673614811611) | 2026-12-21 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134883673614811611)**
+
+</div>
+
+---
+
+### No. 4: Affiche surréaliste de danseuses-parapluies
+
+![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
+
+#### 📚 Description
+
+Crée une affiche publicitaire française vintage vue du dessus, où sept danseuses portant des robes écarlates en forme de parapluie composent une illusion d’optique sur un fond jaune moutarde.
+
+#### 🌟 Prompt
+
+Titre : « LET IT RAIN ». Format 3:4, orientation verticale. Style : photographie conceptuelle surréaliste, …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Titre : « LET IT RAIN ». Format 3:4, orientation verticale. Style : photographie conceptuelle surréaliste, conception audacieuse d’affiche culturelle européenne, typographie suisse, esthétique de publicité française vintage et photographie éditoriale du milieu du XXe siècle. Concept : une illusion d’optique sophistiquée dotée d’un second sens humoristique ; première impression : sept parapluies rouges ouverts dispersés sur une surface jaune moutarde ; sens caché : sept danseuses portant des robes sculpturales en forme de parapluie. Sujets : sept danseuses adultes saisies dans un mouvement dynamique. Costumes : immenses robes circulaires, légèrement plissées et rouge écarlate, avec de fines coutures radiales, une tension réaliste du tissu et des silhouettes sculpturales ; petits chapeaux centraux surélevés évoquant des pointes de parapluie ; bas noirs et chaussures de danse noires vernies. Détails visibles : bras nus, jambes tendues, aperçus occasionnels des visages, gestes naturels des mains et tissu fluide. Environnement : sol monochrome jaune moutarde fortement saturé ; plusieurs grands objets allongés, brillants, bleu cobalt et en forme de gouttes de pluie, dispersés sur le sol ; atmosphère ludique, sophistiquée, fantaisiste et visuellement inattendue. Composition : vue parfaitement verticale à 90 degrés ; les danseuses se précipitent dans différentes directions au milieu d’une tempête invisible ; mouvement diagonal spectaculaire, silhouettes circulaires superposées, recadrage asymétrique sur les bords, espace négatif équilibré et espacement volontairement irrégulier. Éclairage : forte lumière de studio directionnelle, longues ombres orange brûlé nettement délimitées, reflets brillants sur les gouttes et subtils reflets sur le tissu. Palette : rouge écarlate #E32119, jaune moutarde #F2BC24, bleu cobalt #1648D8, orange brûlé #B85016 et noir profond #101010. Typographie : sans serif suisse condensée et surdimensionnée, en noir profond ; texte diagonal traversant l’espace négatif et reprenant la direction de la pluie. Hiérarchie : titre « LET IT RAIN », sous-titre « An Unexpected Forecast » et texte éditorial « A little rain never stopped the dance. » Exiger une orthographe exacte, une hiérarchie éditoriale forte, une intégration parfaite à la composition et des caractères nets et très lisibles. Finition : matériaux photoréalistes, grain argentique subtil, texture tactile de papier vintage, repérage d’encre légèrement imparfait, couleurs riches et saturées et direction artistique haut de gamme. Éviter : véritables parapluies, pluie littérale, illustration de dessin animé, tissu d’aspect plastique, CGI excessif, anatomie déformée, membres supplémentaires, fautes d’orthographe, composition encombrée, filigranes, logos de marque et bordures.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HaKABGZXQAARjUn.jpg" width="700" alt="Affiche surréaliste de danseuses-parapluies">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2135410392419451222) | 2026-12-22 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2135410392419451222)**
+
+</div>
+
+---
+
+### No. 5: Portrait de personnage en géométrie organique irisée
+
+![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
+
+#### 📚 Description
+
+Crée une affiche verticale minimaliste représentant un personnage à l’aide de grandes formes organiques sans contour, de superpositions translucides, de dégradés nacrés et de traits délicats.
+
+#### 🌟 Prompt
+
+【PERSONNAGE】, conservez la silhouette la plus reconnaissable de la coiffure, les traits du visage, les …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+【PERSONNAGE】, conservez la silhouette la plus reconnaissable de la coiffure, les traits du visage, les contours des vêtements, les couleurs emblématiques et les accessoires essentiels, puis reconstruisez la figure à l’aide de cercles, d’ellipses, d’éventails et de surfaces courbes libres. Réduisez les cheveux, le corps et les vêtements à un petit nombre de grandes masses colorées, souples et généreuses, reliées en une silhouette complète par emboîtement, entrelacement et partage des limites. Représentez le visage uniquement avec quelques arcs, points et espaces négatifs, et concevez la pose selon la personnalité du personnage.
+
+Utilisez des formes sans contours. Appliquez un dégradé doux à chaque grande masse colorée et superposez les surfaces voisines avec de la transparence afin que leurs intersections produisent naturellement de nouvelles couleurs mélangées. Ajoutez ponctuellement une lueur irisée semblable à la nacre ainsi qu’une texture mate délicate, tout en conservant la légèreté d’une illustration plane.
+
+Prélevez 3 à 5 couleurs dans le design d’origine et choisissez pour l’arrière-plan une teinte claire harmonieuse offrant un contraste de luminosité avec le sujet. Affiche verticale en pied au format 9:16, avec la tête et les pieds entièrement visibles et une quantité modérée d’espace négatif. Cachez de minuscules oreilles de chat en forme de V aux jonctions des surfaces. Dans le coin inférieur droit, ajoutez la minuscule inscription manuscrite « voxCAT », accompagnée d’un petit point bleu lapis-lazuli.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HaIbMG4asAAX4X_.jpg" width="700" alt="Portrait de personnage en géométrie organique irisée">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [VoxCat](https://x.com/VoxcatAI) | [X / Twitter](https://x.com/VoxcatAI/status/2135299083795358025) | 2026-12-22 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2135299083795358025)**
+
+</div>
+
+---
+
+### No. 6: Portrait beauté baigné de soleil
+
+![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
+
+#### 📚 Description
+
+Crée un portrait beauté réaliste en gros plan d’une jeune femme aux cheveux foncés ondulés, à la peau parsemée de taches de rousseur et aux lèvres rouge brique, éclairée par une douce lumière solaire devant un mur neutre texturé.
+
+#### 🌟 Prompt
+
+Portrait beauté en lumière naturelle d’une jeune femme aux longs cheveux brun foncé ondulés retombant sur les …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Portrait beauté en lumière naturelle d’une jeune femme aux longs cheveux brun foncé ondulés retombant sur les deux épaules, avec une raie au milieu, face à l’objectif et arborant une expression douce et sensuelle, lèvres closes; peau chaude hâlée par le soleil avec des taches de rousseur naturelles, rouge à lèvres brillant d’un rouge brique profond, haut rouge côtelé à épaules dénudées; devant un mur uni en stuc beige-gris texturé, parcouru de douces ombres tachetées produites par le soleil; lumière solaire directionnelle, chaude et douce, venant de l’avant gauche et créant de délicats reflets ainsi qu’un dégradé naturel des ombres, palette chaude de rouge terre cuite, brun miel et tons de peau réchauffés par le soleil, équilibrée par un arrière-plan neutre et froid; prise de vue avec un objectif portrait de 85 mm à f/2.2, faible profondeur de champ, composition verticale en gros plan, angle à hauteur des yeux, cadrage serré à partir des épaules; peau lumineuse réchauffée par le soleil avec pores et taches de rousseur visibles, diffusion sous-cutanée subtile, lèvres brillantes richement pigmentées, cheveux ondulés finement détaillés avec de légers cheveux rebelles, texture discrète de maille côtelée, rendu en lumière naturelle propre, net et en haute résolution, ultradétaillé, 8K.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZ_OQgeWkAAHcqM.jpg" width="700" alt="Portrait beauté baigné de soleil">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Ozair AI](https://x.com/Ozayrr_irl) | [X / Twitter](https://x.com/Ozayrr_irl/status/2134671959959159181) | 2026-12-20 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134671959959159181)**
+
+</div>
+
+---
+
+### No. 7: Campagne de mode de golf de luxe
 
 ![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
 
@@ -80,38 +382,111 @@ Campagne de mode de golf luxueuse à l'heure dorée sur un parcours de golf haut
 
 ---
 
-### No. 2: Diptyque photographique surréaliste
+### No. 8: Affiches architecturales en espace négatif
 
 ![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
 
 #### 📚 Description
 
-Transforme une photographie importée en une affiche éditoriale verticale associant l’image originale à une caricature pop-art surréaliste et à une typographie d’exposition.
+Crée une série cohérente de quatre affiches verticales de thriller où le ciel entre les bâtiments dessine les silhouettes d’un visage, d’une hirondelle, d’un trou de serrure et d’un requin.
 
 #### 🌟 Prompt
 
-Transformez la photographie importée en une affiche diptyque — une composition en deux parties — à l’aide …
+Générez exactement quatre affiches de film verticales 9:16, originales et distinctes, chacune livrée sous la …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Transformez la photographie importée en une affiche diptyque — une composition en deux parties — à l’aide d’une approche photographique expérimentale, dans un format vertical 3:4.
+Générez exactement quatre affiches de film verticales 9:16, originales et distinctes, chacune livrée sous la forme d’un fichier image individuel en pleine résolution. Générez les quatre dans cette unique requête. Ne les combinez jamais en grille, collage, planche-contact ou composition à plusieurs panneaux.
 
-Divisez l’image en deux moitiés égales, supérieure et inférieure, le long d’une ligne centrale horizontale, chaque moitié occupant 50 % de l’ensemble. Raccordez les sections supérieure et inférieure de manière parfaitement continue, sans ligne blanche, bordure ni transition.
+Créez une série cohérente d’affiches architecturales en espace négatif, inspirée des thrillers d’espionnage vintage, des illusions d’optique intelligentes et du graphisme expérimental.
 
-La moitié supérieure conserve la photographie originale telle quelle, en préservant fidèlement le sujet, l’arrière-plan, les couleurs, les proportions ainsi que la lumière et les ombres naturelles. Seuls de légers ajustements de tonalité et des prolongements naturels de l’arrière-plan sont autorisés, sans ajout de texte.
+Le concept visuel central consiste à regarder droit vers le haut depuis le fond d’un étroit canyon urbain, où le ciel bleu vide entre les immeubles vertigineux révèle une silhouette inattendue et immédiatement reconnaissable.
 
-La moitié inférieure réinvente entièrement le sujet original sous la forme d’une caricature pop-art audacieuse et surréaliste. Transformez ses caractéristiques les plus distinctives en proportions spectaculairement exagérées, formes asymétriques expressives, détails surdimensionnés et formes organiques inattendues. Introduisez des distorsions visuelles ludiques, des silhouettes allongées, une anatomie non conventionnelle et des expressions faciales saisissantes, tout en conservant de subtils indices visuels du sujet original.
-Utilisez des surfaces illustrées lisses, des contours nets, des ombres graphiques, des reflets brillants sélectifs et une palette de couleurs limitée mais éclatante, inspirée de la photographie originale. Remplacez l’environnement d’origine par un fond épuré et monochrome contrastant fortement avec le sujet.
-Conservez une composition compacte, visuellement saisissante et entourée d’un espace négatif généreux. Le résultat doit évoquer une illustration éditoriale surréaliste contemporaine, dotée d’une personnalité espiègle et d’une identité artistique affirmée.
-Évitez la reproduction photographique, les proportions réalistes, les filtres de dessin animé ordinaires, les arrière-plans complexes, les objets inutiles, la géométrie fragmentée, les textures excessives et l’encombrement décoratif.
+Construisez chaque silhouette exclusivement à l’aide de l’architecture environnante. Chaque contour doit être formé par de véritables toits, balcons, angles en saillie, retraits et structures architecturales. Conservez un ciel parfaitement plat et ininterrompu, à l’exception de quelques câbles soigneusement placés et de minuscules silhouettes humaines. Ne dessinez ni ne superposez jamais le sujet sur le ciel.
 
-Générez un titre artistique en anglais de 2 à 4 mots correspondant à l’atmosphère de la photographie, accompagné d’un court sous-titre et d’une petite quantité de microtexte de style éditorial. Associez une police à empattements de style Didone, une police sans empattements moderne et une typographie expérimentale de style suisse, en mettant l’accent sur l’équilibre asymétrique, le rythme spatial et la tension visuelle.
+DIRECTION ARTISTIQUE
 
-Finalisez l’ensemble sous la forme d’une affiche raffinée, sobre et hautement artistique destinée à une exposition internationale de photographie.
+Utilisez une contre-plongée extrême avec un raccourci architectural spectaculaire. Les bâtiments s’étendent vers l’intérieur depuis les bords du cadre, créant une impression écrasante de hauteur et de tension psychologique.
 
-Produisez uniquement une œuvre finalisée.
+Limitez la palette à un noir d’encre profond, un bleu marine nocturne, un bleu poudré atténué et une typographie ivoire chaud. Préservez les textures architecturales complexes dans les ombres, notamment le béton patiné, la brique, les reflets du verre, les trames de fenêtres, les escaliers de secours, les garde-corps et les machines installées sur les toits.
+
+Associez une photographie architecturale très contrastée à une sérigraphie vintage, des ombres noires bouchées, de subtils motifs en demi-teinte, un fin grain de papier et une absorption imparfaite de l’encre.
+
+Utilisez une typographie grotesque suisse expressive, opposant des caractères gras à des caractères légers. Intégrez chaque titre à la perspective architecturale en suivant l’orientation des murs, corniches, poutres structurelles ou balcons incurvés.
+
+Créez quatre compositions nettement différentes dans l’ordre suivant.
+
+THE WITNESS
+
+Le ciel bleu forme une immense tête humaine de profil tournée vers la droite, le menton légèrement relevé.
+
+Des immeubles d’habitation patinés à gauche définissent l’arrière du crâne. Des balcons décalés et des toits en saillie à droite dessinent avec précision le front, l’arcade sourcilière, le nez, les lèvres, le menton et la mâchoire. L’ouverture se resserre vers le bas pour former le cou.
+
+Suspendez une minuscule silhouette humaine noire à une fine corde verticale, exactement à l’emplacement de l’œil. Cette figure devient le seul trait du visage.
+
+Placez le titre ivoire « THE WITNESS » le long de la forte perspective diagonale de la façade située en bas à gauche. Rendez « WITNESS » immense et gras, avec un « THE » beaucoup plus petit au-dessus.
+
+Ajoutez la petite mention « A FILM BY IRIS VALE » sous le titre.
+
+L’atmosphère doit être intime, paranoïaque et inquiétante.
+
+FREE FALL
+
+Le ciel bleu forme une gigantesque hirondelle plongeant en diagonale vers le coin inférieur gauche.
+
+Créez un bec pointu et tranchant, deux immenses ailes rabattues vers l’arrière s’étendant vers les bords opposés du cadre, ainsi qu’une queue caractéristique profondément fourchue se prolongeant vers le coin supérieur droit.
+
+Utilisez des gratte-ciel anguleux en verre et de sombres tours de bureaux contemporaines pour sculpter la silhouette. Appliquez un angle hollandais agressif et une forte perspective diagonale. De fins câbles suspendus suivent parallèlement la trajectoire de l’oiseau. Une minuscule nacelle de nettoyage de vitres est suspendue à la tour de droite.
+
+Intégrez « FREE FALL » à la façade droite fortement inclinée, avec des lettres massives, grasses et très serrées pour « FREE », et des lettres hautes et légères pour « FALL ».
+
+Ajoutez la petite mention « A FILM BY IRIS VALE ».
+
+La composition doit communiquer la vitesse, la liberté et le vertige.
+
+LOCKED IN
+
+Le ciel bleu forme un immense trou de serrure immédiatement reconnaissable, incliné d’environ 16 degrés dans le sens horaire.
+
+Une cour résidentielle circulaire crée l’ouverture ronde supérieure grâce à des balcons courbes concentriques, des fenêtres répétitives et des garde-corps patinés. L’architecture se resserre vers l’intérieur pour former un étroit passage avant de s’ouvrir sur un long conduit triangulaire de ciel bleu s’étendant vers le coin inférieur gauche.
+
+Tendez un unique câble délicat au point le plus étroit. Placez dessus un minuscule funambule se maintenant en équilibre avec une longue perche.
+
+Utilisez une perspective radiale spectaculaire pour donner l’impression d’être enfermé dans un gigantesque mécanisme architectural.
+
+Courbez le titre ivoire « LOCKED IN » autour du rebord du balcon supérieur droit, en faisant pivoter chaque lettre individuellement pour suivre l’architecture circulaire. Utilisez des caractères gras pour « LOCKED » et fins pour « IN ».
+
+Ajoutez la petite mention « A FILM BY IRIS VALE » le long de la perspective inférieure.
+
+L’atmosphère doit être claustrophobe, mystérieuse et discrètement dangereuse.
+
+UNDERTOW
+
+Le ciel bleu forme la silhouette latérale immédiatement reconnaissable d’un immense grand requin blanc surgissant en diagonale du coin inférieur gauche vers le coin supérieur droit.
+
+Modelez son large museau pointu, son corps puissant et profilé, sa nageoire dorsale triangulaire proéminente, ses nageoires pectorales déployées, la base effilée de sa queue et sa nageoire caudale asymétrique en croissant exclusivement à l’aide des vides architecturaux.
+
+Utilisez de sombres bâtiments industriels brutalistes, des viaducs en béton, des toits d’usines anguleux, des structures de ventilation et des poutres d’acier en saillie pour définir l’anatomie du requin.
+
+Placez une minuscule personne solitaire sur une échelle de maintenance en saillie, près du museau du requin qui approche. Quelques fins câbles aériens renforcent la sensation d’échelle.
+
+Disposez le titre ivoire condensé et gras « UNDERTOW » le long d’une poutre en béton fuyante dans le coin supérieur gauche, avec la petite mention « A FILM BY IRIS VALE » en dessous.
+
+Créez une impression de mouvement prédateur et de danger imminent sans montrer d’eau réelle.
+
+EXIGENCES FINALES
+
+Conservez une identité visuelle cohérente sur les quatre affiches tout en variant le cadre architectural, la rotation de la caméra, l’orientation de la silhouette, les points de fuite, le rythme visuel et le placement de la typographie.
+
+Chaque silhouette en espace négatif doit être immédiatement reconnaissable au format vignette et révéler des détails architecturaux supplémentaires lorsqu’on l’examine de plus près.
+
+Privilégiez des relations figure-fond fortes, une construction architecturale crédible, un contraste d’échelle spectaculaire et une narration cinématographique sophistiquée.
+
+Aucun sujet illustré flottant dans le ciel. Aucun visage, oiseau, objet en forme de clé ou requin littéral ajouté par-dessus l’architecture. Aucun nuage, dégradé, contour lumineux, étoile décorative, effet néon, texte superflu, numérotation, logo, filigrane, bordure ou mockup.
+
+Rendez quatre affiches verticales finalisées, à fond perdu et de qualité d’impression, sous la forme de quatre fichiers image 9:16 indépendants.
 ```
 
 </details>
@@ -119,7 +494,7 @@ Produisez uniquement une œuvre finalisée.
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZ-NXo5W8AA-mUF.jpg" width="700" alt="Diptyque photographique surréaliste">
+<img src="https://image.moge.ai/prompt_media/HaJ7DO4bAAAoWxL.jpg" width="700" alt="Affiches architecturales en espace négatif">
 </div>
 
 <br>
@@ -128,19 +503,19 @@ Produisez uniquement une œuvre finalisée.
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2134581137745850610) | 2026-12-20 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2135404607472042375) | 2026-12-22 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134581137745850610)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2135404607472042375)**
 
 </div>
 
 ---
 
-### No. 3: Macro luxueuse d’une identité de marque embossée
+### No. 9: Macro luxueuse d’une identité de marque embossée
 
 ![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
 
@@ -195,42 +570,23 @@ Optique macro extrême et éclairage : Capturée à la distance minimale de mise
 
 ---
 
-### No. 4: Couverture printanière bleue et blanche
+### No. 10: Couverture de Magazine Sapphire Mood
 
 ![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
 
 #### 📚 Description
 
-Crée une couverture éditoriale printanière et réaliste montrant une femme sous un ciel bleu, entourée de petites fleurs, d'ombres végétales marquées et d'une typographie minimaliste.
+Crée une couverture éditoriale sophistiquée mettant en scène une femme en tailleur bleu saphir sur un fond monochrome avec une typographie argentée audacieuse.
 
 #### 🌟 Prompt
 
-Thème : Couverture avec ciel bleu et fleurs blanches. Sujet : Une femme adulte d'une vingtaine d'années. Dans …
+Une couverture de magazine de haute couture pour ELAN, mettant en scène une femme élégante aux cheveux foncés …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Thème :
-Couverture avec ciel bleu et fleurs blanches.
-
-Sujet :
-Une femme adulte d'une vingtaine d'années. Dans une mise en page éditoriale verticale, placez-la à droite du centre, les épaules ouvertes face à l'appareil, le cou allongé et le menton relevé vers le ciel bleu.
-
-Personne et expression :
-Ses deux yeux sont fermés ; l'arête du nez, sur laquelle se projettent des ombres de fleurs, est orientée vers le haut, tandis que ses lèvres brillantes aux contours arrondis sont légèrement entrouvertes. Une fine frange brune tombe sur son front. De petites fleurs blanches et quelques fleurs bleu pâle se déploient le long des ondulations de ses cheveux qui bougent près des épaules. Le menton et les clavicules présentent un teint clair et chaud. Le soleil intense projette des ombres florales autour des yeux et crée une ombre nette sous le menton, se prolongeant sur le cou.
-
-Tenue et pose :
-Caraco brillant bleu foncé, doté de fines bretelles bleues et d'un tissu torsadé au centre de la poitrine. Depuis les épaules, l'extérieur des bras descend vers les bords du cadre vertical. Les mains et les jambes restent hors champ.
-
-Arrière-plan et lumière :
-Sur le fond de ciel bleu, ajoutez de fines lignes blanches, des cercles, un carré bleu semi-transparent ainsi que les textes « BLOOM » et « VOL.03 SPRING EDITION ». À gauche, une large bande couleur papier écru porte le titre bleu marine « LUMI », lisible de bas en haut, avec un code-barres dans l'angle inférieur gauche.
-
-Composition et caméra :
-Composition verticale frontale en contre-plongée, regardant vers le visage et la poitrine, et montrant le dessous du nez et du menton. Conservez jusqu'au bord l'intégralité de la bande typographique placée à gauche de la personne.
-
-Texture et style :
-Associez le contraste du bleu vif et de la teinte du papier à de fines ombres de branches sur la peau, à des reflets satinés et à de délicates lignes éditoriales.
+Une couverture de magazine de haute couture pour ELAN, mettant en scène une femme élégante aux cheveux foncés et lisses coiffés en un chignon bas impeccable, vêtue d'un tailleur bleu saphir profond à boutons argentés et de plusieurs colliers en argent superposés, adoptant une pose assurée tout en regardant l'objectif. Fond de studio uni bleu saphir profond, avec le texte SAPPHIRE MOOD derrière elle dans une grande police à empattements argentée et audacieuse. Le titre ELAN en haut en lettres blanches à empattements, de petites accroches de couverture sur les côtés et un code-barres dans le coin inférieur. Éclairage de studio, photographie éditoriale ultradétaillée, texture de peau détaillée, format vertical 4:5.
 ```
 
 </details>
@@ -238,7 +594,7 @@ Associez le contraste du bleu vif et de la teinte du papier à de fines ombres d
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZcGsjIbsAAvlpy.jpg" width="700" alt="Couverture printanière bleue et blanche">
+<img src="https://image.moge.ai/prompt_media/HaHxrXUaoAAao9w.jpg" width="700" alt="Couverture de Magazine Sapphire Mood">
 </div>
 
 <br>
@@ -247,73 +603,35 @@ Associez le contraste du bleu vif et de la teinte du papier à de fines ombres d
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Prompt アトリエ｜AI画像プロンプト](https://x.com/CyberTotal2026) | [X / Twitter](https://x.com/CyberTotal2026/status/2133448607848382706) | 2026-12-17 |
+| [Ozair AI](https://x.com/Ozayrr_irl) | [X / Twitter](https://x.com/Ozayrr_irl/status/2135253437550051579) | 2026-12-22 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133448607848382706)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2135253437550051579)**
 
 </div>
 
 ---
 
-### No. 5: Esquisse au crayon en flou artistique
+### No. 11: Paysage hivernal à l’aquarelle dans la brume
 
 ![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Crée une illustration rêveuse et éthérée avec des lignes douces et floutées, des ombres subtiles et des traits de crayon en deux couleurs délicatement mélangées.
+Crée un paysage hivernal paisible à l’aquarelle, composé de montagnes enneigées, de cottages noyés dans la brume et d’une rivière calme, dans un style minimaliste inspiré du lavis chinois.
 
 #### 🌟 Prompt
 
-```
-[SUBJECT] représenté dans une esquisse en flou artistique, avec des lignes douces et floutées ainsi que des ombres subtiles. Créez une atmosphère rêveuse et éthérée en mélangeant des traits de crayon [COLOR1] et [COLOR2].
-```
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZ-PFuZXMAAVtml.jpg" width="700" alt="Esquisse au crayon en flou artistique">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [LudovicCreator](https://x.com/LudovicCreator) | [X / Twitter](https://x.com/LudovicCreator/status/2134582090121277634) | 2026-12-20 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134582090121277634)**
-
-</div>
-
----
-
-### No. 6: Portrait de Mode Minimaliste en Coulisses
-
-![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
-
-#### 📚 Description
-
-Crée une photographie de mode en pied, dans un style coulisses, montrant une femme à la très longue tresse vêtue d'une tenue noire et de bottes de combat dans un intérieur minimaliste.
-
-#### 🌟 Prompt
-
-Photographie de mode en pied dans un style coulisses : une femme mince et athlétique se tient au centre du …
+Paysage horizontal à l’aquarelle sur papier blanc pressé à froid, au grain visible. Une chaîne de montagnes …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Photographie de mode en pied dans un style coulisses : une femme mince et athlétique se tient au centre du cadre devant un mur lisse blanc crème, doté d'une plinthe blanche, avec un sol gris clair. Ses cheveux sont tirés en arrière et rassemblés en une seule longue et épaisse tresse qui passe par-dessus son épaule et retombe sur sa poitrine ; la tresse est très longue. Son visage est tourné de trois quarts, son regard dirigé sur le côté, avec une expression calme et concentrée ainsi qu'un maquillage prononcé. Elle porte un haut noir ajusté sans manches à encolure ronde, un short noir taille haute et une ceinture noire munie d'une grande boucle rectangulaire dorée. Sur ses hanches se trouvent des lanières porte-jarretelles en cuir noir avec de petites poches plaquées fixées sur les côtés ; elle porte une montre noire au poignet. Ses jambes sont écartées dans une posture stable, ses bras pendent librement le long du corps, avec un léger contrapposto. À ses pieds, elle porte des bottes de combat noires montant jusqu'aux genoux et ornées de boucles. L'éclairage est doux, diffus et frontal, créant une ombre délicate sur le mur derrière le personnage. La palette est sobre : noir, crème, une touche dorée et des tons de peau chauds. Appareil photo à hauteur des yeux, composition verticale, mise au point nette sur le personnage, intérieur minimaliste et atmosphère de reportage de mode.
+Paysage horizontal à l’aquarelle sur papier blanc pressé à froid, au grain visible. Une chaîne de montagnes enneigées s’étend sur la moitié gauche : le plus haut sommet présente des crêtes ponctuées d’encre et de sombres marques au faîte, tandis que des contreforts brumeux bleu-gris s’estompent dans la brume à l’arrière-plan. Au milieu à droite se trouve un groupe de petits cottages aux épais toits chargés de neige, avec des fenêtres figurées par des points sombres et des arbres nus et tortueux; des roseaux saupoudrés de neige bordent la rive, tandis qu’un second hameau minuscule, à l’extrême gauche, se dissout dans le brouillard. Une large rivière immobile, peinte dans un lavis bleu-gris pâle, remplit le premier plan avec des ondulations blanches horizontales, de faibles reflets des toits et un îlot bas et enneigé en bas à gauche. De généreuses zones de papier blanc vierge en haut et en bas. Délicate retenue du lavis chinois, palette froide et sourde, douce texture de papier, nombreux espaces négatifs, sans texte, sans lettres, sans signature, sans sceau, sans filigrane, sans cadre, sans bordure; l’œuvre remplit toute l’image.
 ```
 
 </details>
@@ -321,7 +639,7 @@ Photographie de mode en pied dans un style coulisses : une femme mince et athlé
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZuJoUubgAEzIdN.jpg" width="700" alt="Portrait de Mode Minimaliste en Coulisses">
+<img src="https://image.moge.ai/prompt_media/HaFtCCqWEAAiKbT.jpg" width="700" alt="Paysage hivernal à l’aquarelle dans la brume">
 </div>
 
 <br>
@@ -330,19 +648,64 @@ Photographie de mode en pied dans un style coulisses : une femme mince et athlé
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [dreamy digital arts](https://x.com/dreamydigiarts) | [X / Twitter](https://x.com/dreamydigiarts/status/2133879957185347857) | 2026-12-18 |
+| [Viki](https://x.com/churvikv) | [X / Twitter](https://x.com/churvikv/status/2135107690229547058) | 2026-12-21 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133879957185347857)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2135107690229547058)**
 
 </div>
 
 ---
 
-### No. 7: Affiche de lancement de parfum aux orbites lumineuses
+### No. 12: Portrait de mode en latex à fort contraste
+
+![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
+
+#### 📚 Description
+
+Crée un portrait éditorial en noir et blanc avec un ensemble en latex brillant, un manteau volumineux en fausse fourrure et un éclairage latéral dramatique.
+
+#### 🌟 Prompt
+
+Photographie de mode en noir et blanc à fort contraste. Élégant ensemble en latex brillant : corset bustier …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Photographie de mode en noir et blanc à fort contraste. Élégant ensemble en latex brillant : corset bustier et short taille haute avec fermeture éclair horizontale et large boucle. Manteau volumineux en fausse fourrure à longs poils, longue et épaisse tresse, silhouette élancée dans une pose assurée (corps légèrement en forme de S, bras détendus le long du torse). Accent mis sur les textures : brillance du latex, douceur duveteuse de la fourrure et anatomie corporelle clairement définie. Éclairage latéral de studio avec des ombres dures pour un contraste dramatique ; fond uni neutre, composition minimaliste au centre du cadre. Retouche douce, niveau de détail élevé, esthétique brillante de lookbook de mode, ambiance élégante et audacieuse. Appareil photo : objectif portrait 85 mm, faible profondeur de champ, haute résolution, noir et blanc cinématographique.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZ4_9WoawAAhTri.jpg" width="700" alt="Portrait de mode en latex à fort contraste">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [dreamy digital arts](https://x.com/dreamydigiarts) | [X / Twitter](https://x.com/dreamydigiarts/status/2134566979940061328) | 2026-12-20 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134566979940061328)**
+
+</div>
+
+---
+
+### No. 13: Affiche de lancement de parfum aux orbites lumineuses
 
 ![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
 
@@ -394,31 +757,24 @@ Transformez cette composition en affiche de lancement d’un nouveau parfum prin
 
 ---
 
-### No. 8: Affiches typographiques vues depuis l’intérieur d’un objet
+### No. 14: Père Noël en explosion
 
 ![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
 
 #### 📚 Description
 
-Crée des affiches photoréalistes en contre-plongée depuis l’intérieur d’objets du quotidien géants, dont les petites inscriptions deviennent le titre tandis qu’une personne regarde à l’intérieur.
+Crée une composition verticale chaotique et stylisée représentant le Père Noël en train d’exploser.
 
 #### 🌟 Prompt
 
-Affiche photoréaliste au format 9:16. Vue en contre-plongée depuis l’INTÉRIEUR du fond d’un [objet du …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
 ```
-Affiche photoréaliste au format 9:16. Vue en contre-plongée depuis l’INTÉRIEUR du fond d’un [objet du quotidien] géant, la caméra étant posée sur son plancher et orientée directement vers le haut. Ses parois s’élèvent comme une architecture en rouge cerise brillant. [Une partie vert menthe de l’objet : ruban / cuillère / sangle] traverse l’ouverture et encadre un ciel d’hiver pâle. Une vraie personne [qui elle est + ce qu’elle fait] se penche au-dessus du rebord et regarde à l’intérieur. Objectif 14 mm, lumière du jour, symétrie. Sur le sol, d’immenses lettres crème en caractères gras sont [estampées / émaillées / brodées] dans la matière : "[PHRASE]". Une petite étiquette sur la paroi : "[courte plaisanterie]". Uniquement du rouge cerise, du vert menthe, du crème et le ciel.
+Père Noël en train d’exploser --chaos 10 --ar 9:16 --raw --profile ceg9dcm ijhfq54 oaplywz --stylize 250 --hd --v 9
 ```
-
-</details>
 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZ6Doa6XQAADzmS.jpg" width="700" alt="Affiches typographiques vues depuis l’intérieur d’un objet">
+<img src="https://image.moge.ai/prompt_media/HaJEhnyWMAAnlE7.jpg" width="700" alt="Père Noël en explosion">
 </div>
 
 <br>
@@ -427,19 +783,19 @@ Affiche photoréaliste au format 9:16. Vue en contre-plongée depuis l’INTÉRI
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2134288125346336790) | 2026-12-19 |
+| [Michael Rabone](https://x.com/michaelrabone) | [X / Twitter](https://x.com/michaelrabone/status/2135344659937530038) | 2026-12-22 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134288125346336790)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2135344659937530038)**
 
 </div>
 
 ---
 
-### No. 9: Grille premium d’identité de marque 3×3
+### No. 15: Grille premium d’identité de marque 3×3
 
 ![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
 
@@ -512,45 +868,42 @@ Aucune personne, aucun nom de marque sans rapport, aucun logo incohérent, aucun
 
 ---
 
-### No. 10: Affiche éditoriale sur les découvertes scientifiques
+### No. 16: Couverture printanière bleue et blanche
 
 ![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
 
 #### 📚 Description
 
-Crée quatre affiches éditoriales consacrées aux découvertes scientifiques réelles et passionnantes de la semaine, avec une composition maîtrisée, une typographie lisible, des faits vérifiables et des variations visuelles distinctes.
+Crée une couverture éditoriale printanière et réaliste montrant une femme sous un ciel bleu, entourée de petites fleurs, d'ombres végétales marquées et d'une typographie minimaliste.
 
 #### 🌟 Prompt
 
-4 images ; faites ceci pour de véritables découvertes scientifiques passionnantes de cette semaine, format …
+Thème : Couverture avec ciel bleu et fleurs blanches. Sujet : Une femme adulte d'une vingtaine d'années. Dans …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-4 images ; faites ceci pour de véritables découvertes scientifiques passionnantes de cette semaine, format 3:4 WITH
-input(subject, seed, supplied_copy) AS ( VALUES (:SUBJECT,:SEED,:SUPPLIED) ),
-pools(name, item) AS ( SELECT * FROM unnest(:TEN_POOLS) ),          -- 10 × 28 = 280 lignes
-rolls AS ( SELECT name, a, b FROM seeded_distinct_two_per_pool(pools, seed)
-           -- CHECK ( a <> b ) ),                                    -- E₁ distinction
-own AS ( SELECT dominant_owner(rolls,'letterform') AS type_owner,
-                dominant_owner(rolls,'image')      AS photo_owner,
-                dominant_owner(rolls,'composition')AS grid_owner,
-                dominant_owner(rolls,'palette')    AS color_owner,
-                dominant_owner(rolls,'finish')     AS surface_owner FROM rolls ),
-mech AS ( SELECT one_dominant(rolls) AS integration FROM rolls ),    -- E₃
-copy AS ( SELECT headline, statement, labels, micro FROM author_copy(subject, supplied_copy)
-          -- CHECK ( every practical_fact.provenance IN ('SUPPLIED','OMITTED') ) ),   -- E₄
-space AS ( SELECT negative_space_plan(subject) AS plan )
+Thème :
+Couverture avec ciel bleu et fleurs blanches.
 
-SELECT poster(hero(subject,rolls), type_architecture(rolls), mech.integration, own, copy, space.plan,
-              aspect=>COALESCE(:RATIO,'2:3'), canvas=>'FULL', artifact=>1) AS editorial_poster
-FROM rolls, own, mech, copy, space
--- E₂: CHECK ( phrase clé lisible AND recadrage intentionnel AND contraste d'échelle >= :tau )
--- E₃: CHECK ( sujet ancré AND nombre de dominantes = 1 AND ombres cohérentes )
--- E₅: CHECK ( espace négatif BETWEEN :lo AND :hi AND distance de variation >= :tau AND NOT mockup )
--- les lignes interdites (faits inventés / charabia / surcharge / panneau / répétition de modèle) enfreignent les CHECKs
-;
+Sujet :
+Une femme adulte d'une vingtaine d'années. Dans une mise en page éditoriale verticale, placez-la à droite du centre, les épaules ouvertes face à l'appareil, le cou allongé et le menton relevé vers le ciel bleu.
+
+Personne et expression :
+Ses deux yeux sont fermés ; l'arête du nez, sur laquelle se projettent des ombres de fleurs, est orientée vers le haut, tandis que ses lèvres brillantes aux contours arrondis sont légèrement entrouvertes. Une fine frange brune tombe sur son front. De petites fleurs blanches et quelques fleurs bleu pâle se déploient le long des ondulations de ses cheveux qui bougent près des épaules. Le menton et les clavicules présentent un teint clair et chaud. Le soleil intense projette des ombres florales autour des yeux et crée une ombre nette sous le menton, se prolongeant sur le cou.
+
+Tenue et pose :
+Caraco brillant bleu foncé, doté de fines bretelles bleues et d'un tissu torsadé au centre de la poitrine. Depuis les épaules, l'extérieur des bras descend vers les bords du cadre vertical. Les mains et les jambes restent hors champ.
+
+Arrière-plan et lumière :
+Sur le fond de ciel bleu, ajoutez de fines lignes blanches, des cercles, un carré bleu semi-transparent ainsi que les textes « BLOOM » et « VOL.03 SPRING EDITION ». À gauche, une large bande couleur papier écru porte le titre bleu marine « LUMI », lisible de bas en haut, avec un code-barres dans l'angle inférieur gauche.
+
+Composition et caméra :
+Composition verticale frontale en contre-plongée, regardant vers le visage et la poitrine, et montrant le dessous du nez et du menton. Conservez jusqu'au bord l'intégralité de la bande typographique placée à gauche de la personne.
+
+Texture et style :
+Associez le contraste du bleu vif et de la teinte du papier à de fines ombres de branches sur la peau, à des reflets satinés et à de délicates lignes éditoriales.
 ```
 
 </details>
@@ -558,7 +911,7 @@ FROM rolls, own, mech, copy, space
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZJeI3tXYAIcrxB.jpg" width="700" alt="Affiche éditoriale sur les découvertes scientifiques">
+<img src="https://image.moge.ai/prompt_media/HZcGsjIbsAAvlpy.jpg" width="700" alt="Couverture printanière bleue et blanche">
 </div>
 
 <br>
@@ -567,43 +920,36 @@ FROM rolls, own, mech, copy, space
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Gadgetify](https://x.com/Gdgtify) | [X / Twitter](https://x.com/Gdgtify/status/2131700086736339435) | 2026-12-12 |
+| [Prompt アトリエ｜AI画像プロンプト](https://x.com/CyberTotal2026) | [X / Twitter](https://x.com/CyberTotal2026/status/2133448607848382706) | 2026-12-17 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131700086736339435)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133448607848382706)**
 
 </div>
 
 ---
 
-### No. 11: Affiche anime rétro avec scooter
+### No. 17: Carte de Noël vintage avec le Père Noël
 
 ![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Crée une affiche anime rétro montrant une jeune fille rêveuse sur un scooter vintage, avec une typographie corail audacieuse et une palette limitée de jaune pâle et de bleu marine.
+Crée une illustration de carte de Noël vintage avec le Père Noël, à partir d’une référence de style et d’une stylisation prononcée.
 
 #### 🌟 Prompt
 
-Illustration anime dans le style d'une affiche graphique, avec des couleurs en aplats, de fins traits à …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
 ```
-Illustration anime dans le style d'une affiche graphique, avec des couleurs en aplats, de fins traits à l'encre et une conception typographique audacieuse. Une jeune fille aux longs cheveux foncés et aux lunettes rondes se tient de profil sur le marchepied d'un scooter vintage rouge corail, agrippant le guidon et levant les yeux avec une expression rêveuse, représentée en pied et vue de côté. Elle porte un caban bleu marine avec une écharpe rayée, une jupe écossaise grise, des chaussettes noires et des baskets blanches aux accents bleus, ainsi qu'un volumineux sac à dos de randonnée rouge corail couvert de sangles et de mousquetons. Derrière elle, d'immenses lettres-blocs rouge corail et des formes typographiques abstraites remplissent un fond jaune pâle, avec de petits codes-barres et des détails textuels dans les coins. Ambiance rétrofuturiste en rouge corail, jaune pâle et bleu marine.
+Père Noël --sref 1236693939 --sw 100 --stylize 250 --hd --v 9
 ```
-
-</details>
 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZqNa2qbMAA0i6I.jpg" width="700" alt="Affiche anime rétro avec scooter">
+<img src="https://image.moge.ai/prompt_media/HaDZIN-W4AAm0f_.jpg" width="700" alt="Carte de Noël vintage avec le Père Noël">
 </div>
 
 <br>
@@ -612,53 +958,35 @@ Illustration anime dans le style d'une affiche graphique, avec des couleurs en a
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Kei🍤衣装本舗](https://x.com/AI_Kei75) | [X / Twitter](https://x.com/AI_Kei75/status/2133172885313454289) | 2026-12-16 |
+| [Michael Rabone](https://x.com/michaelrabone) | [X / Twitter](https://x.com/michaelrabone/status/2134945284644032959) | 2026-12-21 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133172885313454289)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134945284644032959)**
 
 </div>
 
 ---
 
-### No. 12: Portrait coréen en forêt à l’heure dorée
+### No. 18: Portrait de Mode Minimaliste en Coulisses
 
 ![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
 
 #### 📚 Description
 
-Crée un portrait éditorial photoréaliste d’une jeune Coréenne appuyée sur une clôture rustique en forêt, baignée par la lumière chaude de l’heure dorée, avec les cheveux dans la brise et une ambiance cinématographique mélancolique.
+Crée une photographie de mode en pied, dans un style coulisses, montrant une femme à la très longue tresse vêtue d'une tenue noire et de bottes de combat dans un intérieur minimaliste.
 
 #### 🌟 Prompt
 
-Créez un portrait ultraréaliste et saisissant d’une jeune femme coréenne à la beauté naturelle, avec …
+Photographie de mode en pied dans un style coulisses : une femme mince et athlétique se tient au centre du …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Créez un portrait ultraréaliste et saisissant d’une jeune femme coréenne à la beauté naturelle, avec d’élégants traits coréens, des proportions délicates, une peau naturelle lumineuse, des yeux marron foncé expressifs en forme d’amande, un nez raffiné et des lèvres douces et naturellement rosées.
-
-Sujet et expression : Elle possède la beauté naturelle et sans effort d’une actrice ou d’un mannequin coréen, avec une expression douce, rêveuse et légèrement mélancolique. Elle regarde directement l’objectif avec un regard subtil et captivant.
-
-Cheveux : De longs cheveux soyeux, naturellement noirs, coiffés avec une légère raie sur le côté. Une douce brise fait passer quelques mèches libres sur son visage, couvrant partiellement un œil et créant un authentique instant de photographie spontanée.
-
-Pose : Elle se penche au-dessus d’une clôture rustique en bois patiné, pose ses bras repliés sur la rambarde et rapproche délicatement son menton de ses mains. Sa posture est détendue et gracieuse.
-
-Tenue : Un pull oversize en grosse maille marron chocolat foncé, doté d’une épaisse texture tricotée, de manches longues et d’une encolure décontractée légèrement tombante sur une épaule.
-
-Arrière-plan et environnement : Un magnifique décor forestier naturel composé d’un feuillage vert émeraude profond, de clôtures rustiques en bois et de feuilles d’automne doucement floutées au premier plan. L’arrière-plan doit paraître paisible, intime et cinématographique.
-
-Éclairage : La chaude lumière du soleil à l’heure dorée illumine son visage, créant de délicats reflets sur sa peau et de belles ombres naturelles. Une douce lumière solaire filtre à travers les arbres environnants.
-
-Photographie : Composition verticale 3:4, éditorial professionnel pour un magazine de mode coréen, objectif portrait de 85 mm, f/1.8, faible profondeur de champ, bokeh crémeux, texture naturelle de la peau, grain argentique subtil, détails réalistes des cheveux et étalonnage cinématographique sophistiqué.
-
-Esthétique finale : L’attrait visuel d’une séance photo haut de gamme avec une actrice coréenne, naturellement élégante, rêveuse, féminine, captivante et photoréaliste.
-
-Prompt négatif : traits du visage occidentalisés, maquillage exagéré, filtres de beauté artificiels, peau plastifiée, apparence de poupée, retouches excessives, anatomie faciale déformée, doigts supplémentaires, mains non naturelles, apparence CGI, style cartoon, sursaturation, filigranes.
+Photographie de mode en pied dans un style coulisses : une femme mince et athlétique se tient au centre du cadre devant un mur lisse blanc crème, doté d'une plinthe blanche, avec un sol gris clair. Ses cheveux sont tirés en arrière et rassemblés en une seule longue et épaisse tresse qui passe par-dessus son épaule et retombe sur sa poitrine ; la tresse est très longue. Son visage est tourné de trois quarts, son regard dirigé sur le côté, avec une expression calme et concentrée ainsi qu'un maquillage prononcé. Elle porte un haut noir ajusté sans manches à encolure ronde, un short noir taille haute et une ceinture noire munie d'une grande boucle rectangulaire dorée. Sur ses hanches se trouvent des lanières porte-jarretelles en cuir noir avec de petites poches plaquées fixées sur les côtés ; elle porte une montre noire au poignet. Ses jambes sont écartées dans une posture stable, ses bras pendent librement le long du corps, avec un léger contrapposto. À ses pieds, elle porte des bottes de combat noires montant jusqu'aux genoux et ornées de boucles. L'éclairage est doux, diffus et frontal, créant une ombre délicate sur le mur derrière le personnage. La palette est sobre : noir, crème, une touche dorée et des tons de peau chauds. Appareil photo à hauteur des yeux, composition verticale, mise au point nette sur le personnage, intérieur minimaliste et atmosphère de reportage de mode.
 ```
 
 </details>
@@ -666,7 +994,7 @@ Prompt négatif : traits du visage occidentalisés, maquillage exagéré, filtre
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZt1IGmaIAADgrI.jpg" width="700" alt="Portrait coréen en forêt à l’heure dorée">
+<img src="https://image.moge.ai/prompt_media/HZuJoUubgAEzIdN.jpg" width="700" alt="Portrait de Mode Minimaliste en Coulisses">
 </div>
 
 <br>
@@ -675,19 +1003,19 @@ Prompt négatif : traits du visage occidentalisés, maquillage exagéré, filtre
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2133427645195104720) | 2026-12-17 |
+| [dreamy digital arts](https://x.com/dreamydigiarts) | [X / Twitter](https://x.com/dreamydigiarts/status/2133879957185347857) | 2026-12-18 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133427645195104720)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133879957185347857)**
 
 </div>
 
 ---
 
-### No. 13: Campagne produit premium en grille 3×3
+### No. 19: Campagne produit premium en grille 3×3
 
 ![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
 
@@ -756,57 +1084,34 @@ Sortie : une campagne 9:16 cohérente comportant exactement neuf cellules, sept 
 
 ---
 
-### No. 14: Série d’affiches en illusion d’optique Deuxième Regard
+### No. 20: Diptyque de l’ombre intérieure
 
 ![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
 
 #### 📚 Description
 
-Crée quatre affiches photographiques verticales mêlant illusions à double lecture, couleurs monochromes saturées, typographie suisse et esthétique publicitaire vintage.
+Transforme une photographie importée en une affiche éditoriale verticale opposant la réalité photographique à une identité cachée révélée par une ombre illustrée, surréaliste et symbolique.
 
 #### 🌟 Prompt
 
-Créez une série de 4 affiches verticales d’illusion d’optique au format 9:16, distinctes et autonomes, …
+Transformez la photographie importée en une affiche éditoriale conceptuelle sophistiquée sous forme de …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Créez une série de 4 affiches verticales d’illusion d’optique au format 9:16, distinctes et autonomes, intitulée « SECOND GLANCE ». Générez chaque affiche sous la forme d’une image individuelle en pleine résolution. Aucun collage, aucune grille ni composition combinée.
-
-Combinez photographie conceptuelle surréaliste, design audacieux d’affiches culturelles européennes, typographie suisse et esthétique publicitaire vintage. Chaque image doit révéler un second sens lorsqu’on l’observe attentivement.
-
-Utilisez des environnements monochromes fortement saturés, un éclairage directionnel spectaculaire, des ombres allongées, des matériaux réalistes, un subtil grain de pellicule analogique et des textures d’impression tactiles. Intégrez une typographie sans empattement condensée et surdimensionnée avec de plus petits textes éditoriaux. Faites en sorte que la typographie suive la composition, le mouvement et l’espace négatif de chaque scène.
-
-SUNNY SIDE UP
-
-Une photographie parfaitement prise à la verticale au-dessus de quatre danseuses adultes portant d’immenses jupes sculpturales irrégulières blanc ivoire et des chapeaux hémisphériques brillants jaune doré. Vues du dessus, elles ressemblent à des œufs au plat géants courant sur un sol vermillon éclatant. Les bras découverts, les bas noirs et les chaussures de danse à talons cirées révèlent l’illusion. Longues ombres cramoisies spectaculaires, tissu tourbillonnant et recadrage asymétrique sur les bords. Typographie noire surdimensionnée disposée en décalé.
-
-Texte : “SUNNY SIDE UP”, “Breakfast in Motion”, “A celebration of food, dance and everyday joy.”
-
-OUT OF ORBIT
-
-Une photographie sportive en contre-plongée extrême dans un studio bleu cobalt électrique. Un ballon de basket orange photographié en macro domine le premier plan, entouré d’un anneau métallique argenté incliné qui passe derrière et visuellement à travers la sphère, créant l’illusion de Saturne. Un basketteur en plein vol, vêtu d’une tenue de sport vintage ivoire, tend la main vers l’immense ballon. Perspective forcée extrême, texture détaillée du caoutchouc, reflets métalliques et anatomie dynamique. Immense typographie ivoire traversant le bas de la composition.
-
-Texte : “OUT OF ORBIT”, “Gravity is a challenge.”, “Movement. Balance. Freedom.”
-
-TAKE FLIGHT
-
-Une femme vêtue d’une robe fluide bleu cobalt lance quatre livres ouverts ivoire dans les airs devant un mur jaune citron saturé. Un éclairage directionnel soigneusement positionné transforme leurs pages courbes en immenses silhouettes d’oiseaux en vol, uniquement grâce aux ombres projetées. Un grand livre recadré au premier plan, un mouvement diagonal ascendant et une typographie noire inclinée de manière spectaculaire. Aucun véritable oiseau.
-
-Texte : “TAKE FLIGHT”, “Open a book. Go somewhere else.”, “A celebration of reading and imagination.”
-
-THE SPACE BETWEEN
-
-Deux profils adultes très proches se faisant face, une femme et un homme vêtus de tenues sculpturales noires, photographiés sur un fond vert émeraude vif. Leurs fronts, nez, lèvres, mentons et épaules dessinent précisément un calice classique uniquement grâce à l’espace négatif, dans l’esprit de l’illusion du vase de Rubin. Silhouettes photographiques profondes, subtils reflets cuivrés et textures réalistes de peau et de velours. Typographie ivoire répartie dans deux coins sombres opposés. Aucun vase physique.
-
-Texte : “THE SPACE BETWEEN”, “Two faces. One conversation.”, “What do you see in the silence?”
-
-Intégrez naturellement une petite signature « SECOND GLANCE » dans chaque composition.
-
-Conservez une direction artistique cohérente sur les quatre affiches tout en variant les angles de prise de vue, les relations spatiales, le placement de la typographie, le rythme visuel et les techniques d’illusion. Chaque affiche doit posséder sa propre composition distinctive et une surprise visuelle immédiatement reconnaissable.
-
-Évitez les mises en page génériques, les modèles répétés, les images de synthèse artificielles, les étoiles décoratives, la numérotation, les logos, les filigranes et les textes superflus. Restituez précisément toute la typographie. Générez quatre affiches finales indépendantes.
+Transformez la photographie importée en une affiche éditoriale conceptuelle sophistiquée sous forme de diptyque, au format vertical 3:4. Divisez la composition en deux panneaux horizontaux égaux, chacun occupant exactement 50 % de la toile, reliés de manière fluide, sans bordures, espaces ni lignes de séparation.
+Panneau supérieur — Réalité
+Préservez la photographie originale importée en conservant l’identité du sujet, ses proportions naturelles, son environnement, ses couleurs, son éclairage, ses ombres et son authenticité photographique. Appliquez un subtil étalonnage cinématographique, un grain de pellicule délicat et une composition éditoriale raffinée. Cette partie doit rester entièrement photographique, sans typographie ni illustration.
+Panneau inférieur — Identité cachée
+Réinventez le sujet original à travers une métaphore visuelle poétique et surréaliste révélant sa personnalité cachée, son potentiel, ses rêves, sa puissance ou sa profondeur émotionnelle.
+Recréez le sujet sous la forme d’une illustration éditoriale miniature sophistiquée, tout en conservant son apparence reconnaissable et sa pose d’origine. Transformez toutefois son ombre en quelque chose de radicalement différent, inattendu et symboliquement significatif. L’ombre doit représenter une version plus puissante, imaginative, majestueuse ou émotionnellement expressive du sujet original.
+L’ombre transformée doit émerger naturellement du sujet, tout en maintenant un éclairage directionnel crédible et une continuité visuelle.
+Utilisez un fond en papier texturé ivoire chaud, de délicates illustrations au fusain, des couleurs naturelles atténuées inspirées de la photographie originale, des formes géométriques subtiles, de fines lignes architecturales, des éléments botaniques discrets et un espace négatif généreux.
+Ajoutez dans l’angle supérieur gauche du panneau inférieur un élégant titre conceptuel de deux à quatre mots, composé dans une fine typographie serif luxueuse à fort contraste, accompagné d’un petit sous-titre en majuscules largement espacées qui complète la métaphore visuelle.
+Créez une esthétique haut de gamme de galerie contemporaine, avec une narration poétique, une direction artistique minimaliste, de subtiles textures d’impression vintage et un symbolisme visuel sophistiqué.
+Évitez les reflets ordinaires, les ombres identiques, les compositions répétitives, la décoration excessive, les illustrations caricaturales, les couleurs trop saturées, les filigranes et les textes inutiles.
+Le panneau inférieur doit transmettre une signification conceptuelle entièrement nouvelle tout en restant visuellement lié à la photographie originale.
 ```
 
 </details>
@@ -814,7 +1119,7 @@ Conservez une direction artistique cohérente sur les quatre affiches tout en va
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZwSx8lbIAMgAQ2.jpg" width="700" alt="Série d’affiches en illusion d’optique Deuxième Regard">
+<img src="https://image.moge.ai/prompt_media/HaCWrecXgAAADLw.jpg" width="700" alt="Diptyque de l’ombre intérieure">
 </div>
 
 <br>
@@ -823,19 +1128,19 @@ Conservez une direction artistique cohérente sur les quatre affiches tout en va
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2133601143158968709) | 2026-12-17 |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2134872087714013275) | 2026-12-21 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133601143158968709)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134872087714013275)**
 
 </div>
 
 ---
 
-### No. 15: Affiche d’identité visuelle abstraite
+### No. 21: Affiche d’identité visuelle abstraite
 
 ![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
 
@@ -982,24 +1287,45 @@ Produisez-la en haute qualité pour une impression encadrée de 50 × 70 centim�
 
 ---
 
-### No. 16: Affiche culturelle éditoriale polyvalente
+### No. 22: Affiche éditoriale sur les découvertes scientifiques
 
 ![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
 
 #### 📚 Description
 
-Crée une affiche culturelle éditoriale sophistiquée réunissant le sujet, une typographie monumentale, la photographie et une hiérarchie visuelle précise dans une identité cohérente.
+Crée quatre affiches éditoriales consacrées aux découvertes scientifiques réelles et passionnantes de la semaine, avec une composition maîtrisée, une typographie lisible, des faits vérifiables et des variations visuelles distinctes.
 
 #### 🌟 Prompt
 
-UNE affiche culturelle éditoriale extraordinaire et entièrement finalisée sur [INSÉRER LE SUJET]. Analysez …
+4 images ; faites ceci pour de véritables découvertes scientifiques passionnantes de cette semaine, format …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-UNE affiche culturelle éditoriale extraordinaire et entièrement finalisée sur [INSÉRER LE SUJET]. Analysez silencieusement les possibilités culturelles, conceptuelles, photographiques et typographiques les plus fortes du sujet, puis choisissez la représentation principale la plus convaincante — une personne, un bâtiment, un objet ou une métaphore abstraite (ne supposez pas qu'une personne soit nécessaire). Dans chaque ensemble pertinent, sélectionnez deux influences distinctes et fusionnez-les en une identité unique en attribuant un rôle à chaque canal : Univers de l'affiche éditoriale → identité ; Architectures typographiques → structure des lettres ; Systèmes d'image principale → représentation du sujet ; Fusion Typographie×Image → un mécanisme d'intégration dominant ; Systèmes photographiques → traitement de l'image ; Composition et grille → mise en page ; Couleur et contraste → palette ; Microtypographie → information ; Surface et finition → rendu imprimé ; Narration conceptuelle → idée. Les influences incompatibles deviennent une influence secondaire réinterprétée, jamais un second style. La typographie est un matériau visuel — architecture monumentale, plan, cadre, masque, rythme ou grille — avec un contraste d'échelle extrême, un recadrage intentionnel préservant la reconnaissance et une phrase clé lisible. Le texte et le sujet partagent un même environnement conçu au moyen de la profondeur, du masquage, de la transparence, des contours, de la géométrie ou de l'espace négatif, avec des ombres et une perspective cohérentes ainsi qu'une anatomie crédible. Hiérarchie du texte : titre (1 à 5 mots), déclaration facultative (4 à 12 mots), libellés courts et microtexte facultatif — n'inventez jamais de dates, de lieux, d'organisations ou de sponsors ; omettez les informations pratiques inconnues ; reproduisez exactement tout texte fourni : [INSÉRER LE TEXTE FOURNI OU LAISSER VIDE]. L'espace négatif doit être structurel et intentionnel ; supprimez tout ce qui ne sert pas la hiérarchie. Direction artistique haut de gamme pour une affiche culturelle de commande, alignement raffiné, palette sophistiquée [INSÉRER LA PRÉFÉRENCE DE COULEUR OU AUTO], ambiance [AUTO]. Illustration en pleine toile, format vertical 2:3 (ou [RATIO DEMANDÉ]).
-Prompt négatif : prospectus d'entreprise générique, modèle de stock, mise en page centrée prévisible, texte géant dénué de sens, formes graphiques aléatoires, combinaisons chaotiques de polices, microtexte insignifiant, fausses informations événementielles, sponsors inventés, dates ou lieux fictifs, titre illisible, mots mal orthographiés, texte incohérent, lettres déformées, recadrage arbitraire, grille mal alignée, collision de textes, photographie en basse résolution, anatomie déformée, membres supplémentaires, mains malformées, visage déformé, posture non naturelle, mauvais compositing, sujet et typographie déconnectés, fausse transparence, ombres incohérentes, profondeur illogique, hiérarchie plate, dégradés excessifs, couleurs néon, cliché d'affiche motivationnelle, trop nombreuses icônes, composition surchargée, encombrement visuel, point focal faible, ombres de texte bon marché, filigrane, signature, maquette d'affiche, cadre mural, écran partagé, panneau de prompt à droite, notes sur le processus de conception.
+4 images ; faites ceci pour de véritables découvertes scientifiques passionnantes de cette semaine, format 3:4 WITH
+input(subject, seed, supplied_copy) AS ( VALUES (:SUBJECT,:SEED,:SUPPLIED) ),
+pools(name, item) AS ( SELECT * FROM unnest(:TEN_POOLS) ),          -- 10 × 28 = 280 lignes
+rolls AS ( SELECT name, a, b FROM seeded_distinct_two_per_pool(pools, seed)
+           -- CHECK ( a <> b ) ),                                    -- E₁ distinction
+own AS ( SELECT dominant_owner(rolls,'letterform') AS type_owner,
+                dominant_owner(rolls,'image')      AS photo_owner,
+                dominant_owner(rolls,'composition')AS grid_owner,
+                dominant_owner(rolls,'palette')    AS color_owner,
+                dominant_owner(rolls,'finish')     AS surface_owner FROM rolls ),
+mech AS ( SELECT one_dominant(rolls) AS integration FROM rolls ),    -- E₃
+copy AS ( SELECT headline, statement, labels, micro FROM author_copy(subject, supplied_copy)
+          -- CHECK ( every practical_fact.provenance IN ('SUPPLIED','OMITTED') ) ),   -- E₄
+space AS ( SELECT negative_space_plan(subject) AS plan )
+
+SELECT poster(hero(subject,rolls), type_architecture(rolls), mech.integration, own, copy, space.plan,
+              aspect=>COALESCE(:RATIO,'2:3'), canvas=>'FULL', artifact=>1) AS editorial_poster
+FROM rolls, own, mech, copy, space
+-- E₂: CHECK ( phrase clé lisible AND recadrage intentionnel AND contraste d'échelle >= :tau )
+-- E₃: CHECK ( sujet ancré AND nombre de dominantes = 1 AND ombres cohérentes )
+-- E₅: CHECK ( espace négatif BETWEEN :lo AND :hi AND distance de variation >= :tau AND NOT mockup )
+-- les lignes interdites (faits inventés / charabia / surcharge / panneau / répétition de modèle) enfreignent les CHECKs
+;
 ```
 
 </details>
@@ -1007,7 +1333,7 @@ Prompt négatif : prospectus d'entreprise générique, modèle de stock, mise en
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZJbK6YXQAEFpfy.jpg" width="700" alt="Affiche culturelle éditoriale polyvalente">
+<img src="https://image.moge.ai/prompt_media/HZJeI3tXYAIcrxB.jpg" width="700" alt="Affiche éditoriale sur les découvertes scientifiques">
 </div>
 
 <br>
@@ -1016,43 +1342,36 @@ Prompt négatif : prospectus d'entreprise générique, modèle de stock, mise en
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Gadgetify](https://x.com/Gdgtify) | [X / Twitter](https://x.com/Gdgtify/status/2131605966592545061) | 2026-12-12 |
+| [Gadgetify](https://x.com/Gdgtify) | [X / Twitter](https://x.com/Gdgtify/status/2131700086736339435) | 2026-12-12 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131605966592545061)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131700086736339435)**
 
 </div>
 
 ---
 
-### No. 17: Conte folklorique en papier découpé
+### No. 23: Esquisse au crayon en flou artistique
 
 ![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Crée une charmante illustration en pied d’un personnage effectuant une action simple, avec des couches de papier artisanal et une atmosphère poétique de livre pour enfants.
+Crée une illustration rêveuse et éthérée avec des lignes douces et floutées, des ombres subtiles et des traits de crayon en deux couleurs délicatement mélangées.
 
 #### 🌟 Prompt
 
-Animation en papier découpé d’un(e) [sujet] effectuant une [action simple], personnage en pied, formes de …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
 ```
-Animation en papier découpé d’un(e) [sujet] effectuant une [action simple], personnage en pied, formes de papier superposées, texture de papier artisanal, bords découpés visibles, ombres douces entre les couches, tons de papier plats et colorés, détails artisanaux légèrement imparfaits, décor minimaliste en collage de papier, charmante esthétique de conte folklorique, délicate sensation de stop motion, atmosphère poétique de livre pour enfants, fond blanc épuré
+[SUBJECT] représenté dans une esquisse en flou artistique, avec des lignes douces et floutées ainsi que des ombres subtiles. Créez une atmosphère rêveuse et éthérée en mélangeant des traits de crayon [COLOR1] et [COLOR2].
 ```
-
-</details>
 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZk0MsyaYAAnvnt.jpg" width="700" alt="Conte folklorique en papier découpé">
+<img src="https://image.moge.ai/prompt_media/HZ-PFuZXMAAVtml.jpg" width="700" alt="Esquisse au crayon en flou artistique">
 </div>
 
 <br>
@@ -1061,89 +1380,53 @@ Animation en papier découpé d’un(e) [sujet] effectuant une [action simple], 
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2132793305159397710) | 2026-12-15 |
+| [LudovicCreator](https://x.com/LudovicCreator) | [X / Twitter](https://x.com/LudovicCreator/status/2134582090121277634) | 2026-12-20 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132793305159397710)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134582090121277634)**
 
 </div>
 
 ---
 
-### No. 18: Méchants médiévaux et planches de référence
+### No. 24: Portrait coréen en forêt à l’heure dorée
 
 ![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
 
 #### 📚 Description
 
-Crée des portraits cinématographiques en pied et des planches photographiques en trois panneaux pour un capitaine à l’épée, un guerrier à la hache et un jeune arbalétrier de dark fantasy médiévale.
+Crée un portrait éditorial photoréaliste d’une jeune Coréenne appuyée sur une clôture rustique en forêt, baignée par la lumière chaude de l’heure dorée, avec les cheveux dans la brise et une ambiance cinématographique mélancolique.
 
 #### 🌟 Prompt
 
-Photographie en pied d’un capitaine de braconniers médiéval se tenant seul sur la bordure rocheuse et peu …
+Créez un portrait ultraréaliste et saisissant d’une jeune femme coréenne à la beauté naturelle, avec …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Photographie en pied d’un capitaine de braconniers médiéval se tenant seul sur la bordure rocheuse et peu profonde d’un ravin inondé, la tête entière et les deux bottes visibles. Homme mince et puissant de 43 ans, long nez crochu, yeux noisette pâle, cheveux brun foncé attachés derrière la nuque, barbe courte et pointue, expression calmement menaçante. Il porte une brigandine en cuir rouge sang-de-bœuf à rivets de laiton sur de longues manches de laine gris anthracite, une courte pèlerine brune, des pans d’équitation fendus en cuir et de hautes bottes en cuir. Une large épée est tenue vers le bas dans sa main droite, le long de sa jambe; main gauche vide. Vêtements humides, traces de boue, fabrication médiévale crédible. Eau sombre et paroi rocheuse sombre derrière lui, faible lumière naturelle produisant des ombres douces, bruns terreux et gris anthracite atténués, textures réalistes de peau et de matériaux, dark fantasy live-action réaliste, silhouette et épée intégralement cadrées avec de larges marges.
+Créez un portrait ultraréaliste et saisissant d’une jeune femme coréenne à la beauté naturelle, avec d’élégants traits coréens, des proportions délicates, une peau naturelle lumineuse, des yeux marron foncé expressifs en forme d’amande, un nez raffiné et des lèvres douces et naturellement rosées.
 
-Créez UNE nouvelle planche de référence photographique 16:9 consacrée UNIQUEMENT au CAPITAINE DES BRACONNIERS figurant sur la PREMIÈRE des trois nouvelles photos de ravin jointes. Ces photos sont les références d’identité originales; ignorez tous les personnages et planches antérieurs.
+Sujet et expression : Elle possède la beauté naturelle et sans effort d’une actrice ou d’un mannequin coréen, avec une expression douce, rêveuse et légèrement mélancolique. Elle regarde directement l’objectif avec un regard subtil et captivant.
 
-Ressemblance stricte et exacte avec le premier homme: adulte âgé et mince, visage long, étroit et buriné, yeux bleu-gris pâle, cheveux gris-brun mouillés, dégarnis et rejetés en arrière, nuque courte et bouclée, barbe courte grisonnante, expression sévère et calculatrice.
+Cheveux : De longs cheveux soyeux, naturellement noirs, coiffés avec une légère raie sur le côté. Une douce brise fait passer quelques mèches libres sur son visage, couvrant partiellement un œil et créant un authentique instant de photographie spontanée.
 
-Conservez la brigandine en cuir rouge sang-de-bœuf foncé cloutée de laiton avec plusieurs fermetures à boucles sur le devant, les manches de laine gris foncé, les épaulières courbes en acier usé, l’écharpe brune formant un court drapé sur les épaules, les longs pans de jupe en cuir sombre, les pochettes de ceinture, l’arme latérale originale dans son fourreau à l’avant de la hanche anatomique GAUCHE et les hautes bottes sombres boueuses.
+Pose : Elle se penche au-dessus d’une clôture rustique en bois patiné, pose ses bras repliés sur la rambarde et rapproche délicatement son menton de ses mains. Sa posture est détendue et gracieuse.
 
-Exactement trois panneaux verticaux égaux séparés par de fines lignes sombres: à GAUCHE, vue complète en pied de FACE; au CENTRE, véritable vue complète de DOS, à la même échelle, sur la même ligne de base et dans la même pose; à DROITE, grand portrait frontal du visage et des épaules, yeux ouverts.
+Tenue : Un pull oversize en grosse maille marron chocolat foncé, doté d’une épaisse texture tricotée, de manches longues et d’une encolure décontractée légèrement tombante sur une épaule.
 
-L’épée est tenue basse dans la main anatomique DROITE, à l’EXTÉRIEUR de la jambe droite, avec une lame d’acier continue dégagée des jambes et sa pointe entièrement visible; conservez la garde courbe et le pommeau en laiton d’origine. Maintenez la même main droite et la même pose après rotation. L’arme dans son fourreau à l’avant gauche reste à cet endroit et ne doit jamais être déplacée dans le dos; les couches opaques et le corps la masquent naturellement.
+Arrière-plan et environnement : Un magnifique décor forestier naturel composé d’un feuillage vert émeraude profond, de clôtures rustiques en bois et de feuilles d’automne doucement floutées au premier plan. L’arrière-plan doit paraître paisible, intime et cinématographique.
 
-Faites pivoter exactement le même costume, en gardant l’écharpe au-dessus des plaques ainsi que les sangles et attaches de ceinture cohérentes. Déduisez sobrement l’arrière invisible, sans ornements élaborés. Tête, bottes et armes entièrement comprises dans de larges marges.
+Éclairage : La chaude lumière du soleil à l’heure dorée illumine son visage, créant de délicats reflets sur sa peau et de belles ombres naturelles. Une douce lumière solaire filtre à travers les arbres environnants.
 
-Véritable acteur portant un costume physique et fonctionnel, peau photographique non retouchée, fines rides adaptées à l’âge, variations subtiles de couleur et de réflectivité, épaisseur authentique du métal, laine tissée et cuir.
+Photographie : Composition verticale 3:4, éditorial professionnel pour un magazine de mode coréen, objectif portrait de 85 mm, f/1.8, faible profondeur de champ, bokeh crémeux, texture naturelle de la peau, grain argentique subtil, détails réalistes des cheveux et étalonnage cinématographique sophistiqué.
 
-Fond cyclorama partagé gris moyen neutre, lumière principale douce décentrée, léger remplissage, ombres de contact naturelles et exposition neutre. Aucun ravin, eau, texte, légende, panneau supplémentaire, CGI, illustration, lissage ou nouvel équipement.
+Esthétique finale : L’attrait visuel d’une séance photo haut de gamme avec une actrice coréenne, naturellement élégante, rêveuse, féminine, captivante et photoréaliste.
 
-Photographie en pied d’un braconnier médiéval aux épaules larges se tenant seul sur la bordure rocheuse et peu profonde d’un ravin inondé, la tête entière et les deux bottes visibles. Homme massif de 35 ans, cou épais, nez aplati, cheveux clairs coupés très courts, forte barbe de quelques jours, oreilles de forme naturelle et expression impatiente et menaçante. Il porte une cuirasse en fer sombre sur un gambison matelassé brun moutarde, un épais col de laine replié, des protections de coude renforcées en cuir, une large ceinture de cuir, un pantalon anthracite et de lourdes bottes. Une hache compacte à large tête est tenue vers le bas dans sa main droite, le long de sa jambe; main gauche vide. Vêtements humides, traces de boue, poids du fer convaincant et coutures épaisses. Eau sombre et paroi rocheuse sombre derrière lui, faible lumière naturelle produisant des ombres douces, bruns terreux et gris anthracite atténués, textures réalistes de peau et de matériaux, dark fantasy live-action réaliste, silhouette et hache intégralement cadrées avec de larges marges.
-
-Créez UNE planche de référence photographique 16:9 consacrée UNIQUEMENT à l’HOMME À LA HACHE aux larges épaules figurant sur la DEUXIÈME des trois dernières photos originales du ravin, et NON au capitaine ou à l’arbalétrier.
-
-Identité faciale originale exacte: adulte d’âge moyen, massif et musclé, cheveux gris en brosse extrêmement courts, barbe et moustache courtes, épaisses et poivre et sel, large visage carré, yeux bleu pâle, saleté et petites éraflures sur le front, expression sévère et menaçante.
-
-Conservez les DEUX spallières arrondies en acier usé et les plaques articulées des bras, la cuirasse sombre en acier cabossé, les manches et la courte jupe du gambison matelassé ocre moutarde, l’épais col de capuche matelassé et replié, les attelles rectangulaires en acier fixées sur le rembourrage des avant-bras, la large ceinture brune avec sa longue lanière libre, le pantalon matelassé anthracite foncé et les hautes bottes boueuses.
-
-Hache tenue basse dans la main anatomique DROITE, manche et tête d’acier entièrement situés à l’extérieur de la silhouette de la jambe; main gauche vide. Le poignard original dans son fourreau à l’avant de la taille anatomique GAUCHE reste en place et est naturellement masqué depuis l’arrière. Aucune arme dupliquée ni corde ajoutée.
-
-Exactement trois panneaux verticaux égaux séparés par de fines lignes sombres: à GAUCHE, vue complète en pied de FACE; au CENTRE, véritable vue complète de DOS, à la même échelle, sur la même ligne de base et dans la même posture, avec la hache toujours tenue de la main droite après rotation; à DROITE, grand portrait frontal du visage et des épaules, yeux ouverts. Tête, bottes et arme entièrement visibles avec des marges.
-
-Faites pivoter la même armure et les mêmes vêtements avec des attaches de sangles plausibles et cohérentes et une occlusion correcte des couches. Déduisez sobrement une armure arrière simple et la forme de la capuche, sans inventer d’ornements.
-
-Véritable acteur portant un costume fonctionnel authentique, photographie d’une peau vivante, burinée et non retouchée, pores fins et variations naturelles de couleur, sans vieillissement exagéré; acier, cuir et tissu matelassé tissé physiquement réels.
-
-Fond cyclorama partagé gris neutre, large lumière principale douce et décentrée, léger remplissage, exposition neutre et ombres de contact. Aucun décor, eau, légende, texte, vue supplémentaire, CGI, illustration, lissage ou changement d’identité.
-
-Photographie en pied d’un arbalétrier médiéval se tenant seul sur la bordure rocheuse et peu profonde d’un ravin inondé, la tête entière et les deux bottes visibles. Homme sec de 29 ans, visage étroit et anguleux, yeux bruns enfoncés, cheveux raides couleur sable jusqu’aux épaules et glissés derrière les oreilles, mâchoire rasée, expression calculatrice et vigilante. Il porte un manteau de chasse en laine brun mousse avec un empiècement d’épaules ajusté en cuir sombre, des manches rousses, de petites plaques de poitrine rectangulaires en acier, un étui de cuir pour carreaux à la hanche droite, des chausses sombres et des bottes montant aux genoux. Une lourde arbalète en noyer est tenue horizontalement à deux mains à hauteur de taille, son arc d’acier et sa crosse en bois clairement définis. Vêtements humides et traces de boue. Eau sombre et paroi rocheuse sombre derrière lui, faible lumière naturelle produisant des ombres douces, bruns terreux et gris anthracite atténués, textures réalistes de peau et de matériaux, dark fantasy live-action réaliste, silhouette et arbalète intégralement cadrées avec de larges marges.
-
-Créez UNE nouvelle planche de référence photographique 16:9 consacrée UNIQUEMENT au JEUNE ARBALÉTRIER BLOND figurant sur la TROISIÈME des trois dernières photos sources originales du ravin, et non au capitaine, à l’homme à la hache ou à des personnages générés précédemment.
-
-Identité faciale exacte de la source: jeune homme adulte, silhouette mince et élancée, visage étroit et anguleux, mâchoire jeune et forte, rasé de près, yeux gris-bleu pâle, peau claire salie, cheveux blond sale emmêlés et rejetés souplement en arrière, avec des mèches libres jusqu’aux oreilles. Expression dure et méfiante.
-
-Conservez le long manteau déchiré ocre fauve délavé avec des renforts rectangulaires en acier sombre sur le devant, l’empiècement d’épaules et de poitrine en acier sombre/cuir, les longues manches fauves, les bandes d’avant-bras brun rougeâtre, la sangle diagonale brune avec boucle de laiton, la corde et la ceinture, le couteau original dans son fourreau à l’avant de la hanche anatomique GAUCHE, l’étui cylindrique creux brun pour carreaux à la hanche DROITE, la pochette brune et les carreaux à la hanche GAUCHE, le pantalon sombre et les hautes bottes boueuses.
-
-Exactement trois panneaux égaux séparés par de fines lignes sombres: à GAUCHE, vue complète en pied de face; au CENTRE, véritable vue complète de dos à la même échelle, sur la même ligne de base et dans la même posture; à DROITE, grand portrait frontal de la tête et des épaules, yeux ouverts.
-
-L’ARBALETE complète en bois et acier est tenue horizontalement à deux mains DEVANT la taille, conformément à la source. La main anatomique droite repose sur l’arrière de la crosse, à gauche pour le spectateur dans la vue de face, et la main anatomique gauche soutient l’avant, à droite pour le spectateur. Crosse, branches, étrier et corde entièrement visibles avec de larges marges.
-
-Dans la vue de dos, faites pivoter les mêmes positions de bras: les coudes restent pliés tandis que l’arbalète est portée DEVANT la taille; les mains et la partie centrale de l’arme sont physiquement masquées par le torse et le manteau opaque. Seules les extrémités dépassant du corps peuvent être visibles. Ne placez jamais l’arbalète dans son dos et ne la montrez jamais à travers le manteau.
-
-Conservez le même équipement sur les hanches anatomiques et des sangles cohérentes, sans accessoire supplémentaire. Reproduisez exactement le costume source et la ressemblance du visage. Construisez sobrement l’arrière invisible avec un dos de manteau en tissu simple, sans inventer des plaques métalliques sur toute la surface. Bottes, tête, manteau et arme entièrement dans le cadre.
-
-Véritable acteur adulte photographié dans un costume physique fonctionnel, peau naturelle non retouchée avec variations de couleur et de réflectivité, pores fins et cheveux individuels, bois, acier, cuir et tissu authentiques, sans surfaces plastiques.
-
-Fond cyclorama partagé gris moyen neutre, lumière principale douce et décentrée, léger remplissage, ombres bien ancrées et exposition neutre équilibrée. Aucun décor, eau, texte, légende, panneau supplémentaire, CGI, illustration ou retouche beauté.
+Prompt négatif : traits du visage occidentalisés, maquillage exagéré, filtres de beauté artificiels, peau plastifiée, apparence de poupée, retouches excessives, anatomie faciale déformée, doigts supplémentaires, mains non naturelles, apparence CGI, style cartoon, sursaturation, filigranes.
 ```
 
 </details>
@@ -1151,7 +1434,7 @@ Fond cyclorama partagé gris moyen neutre, lumière principale douce et décentr
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZlYfdGXkAAxLy1.jpg" width="700" alt="Méchants médiévaux et planches de référence">
+<img src="https://image.moge.ai/prompt_media/HZt1IGmaIAADgrI.jpg" width="700" alt="Portrait coréen en forêt à l’heure dorée">
 </div>
 
 <br>
@@ -1160,19 +1443,19 @@ Fond cyclorama partagé gris moyen neutre, lumière principale douce et décentr
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [DrSadek](https://x.com/DrSadek_) | [X / Twitter](https://x.com/DrSadek_/status/2132834494768193727) | 2026-12-15 |
+| [Saul Goodman](https://x.com/Goodmanprotocol) | [X / Twitter](https://x.com/Goodmanprotocol/status/2133427645195104720) | 2026-12-17 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132834494768193727)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133427645195104720)**
 
 </div>
 
 ---
 
-### No. 19: Campagne de mode hivernale Vayen
+### No. 25: Campagne de mode hivernale Vayen
 
 ![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
 
@@ -1217,55 +1500,38 @@ Créez une campagne beauté ultraréaliste et luxueuse consacrée à la mode hiv
 
 ---
 
-### No. 20: Série d’affiches expérimentales sur les frontières des sens
+### No. 26: Diptyque photographique surréaliste
 
 ![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
 
 #### 📚 Description
 
-Crée quatre affiches verticales d’art contemporain explorant la vue, l’ouïe, le toucher et l’odorat à travers une photographie poétique, une typographie bilingue expérimentale, un grain argentique prononcé et des couleurs contrastées.
+Transforme une photographie importée en une affiche éditoriale verticale associant l’image originale à une caricature pop-art surréaliste et à une typographie d’exposition.
 
 #### 🌟 Prompt
 
-Créez une série d’affiches d’art contemporain expérimentales dotées d’un langage visuel unifié autour de …
+Transformez la photographie importée en une affiche diptyque — une composition en deux parties — à l’aide …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Créez une série d’affiches d’art contemporain expérimentales dotées d’un langage visuel unifié autour de 【Thème de la série :】 et de 【Quatre sous-thèmes :】. Le thème par défaut est « Les frontières des sens », décliné autour de la vue, de l’ouïe, du toucher et de l’odorat.
+Transformez la photographie importée en une affiche diptyque — une composition en deux parties — à l’aide d’une approche photographique expérimentale, dans un format vertical 3:4.
 
-Style visuel :
+Divisez l’image en deux moitiés égales, supérieure et inférieure, le long d’une ligne centrale horizontale, chaque moitié occupant 50 % de l’ensemble. Raccordez les sections supérieure et inférieure de manière parfaitement continue, sans ligne blanche, bordure ni transition.
 
-Mélangez photographie artistique poétique, composition typographique expérimentale en chinois et en anglais, texture argentique à gros grain, esthétique d’impression bichromique très contrastée et design éditorial asymétrique. Les images doivent présenter des couleurs intenses, des ombres profondes, des hautes lumières translucides, des textures de matières authentiques et une densité d’informations riche et rythmée, avec la qualité graphique d’un magazine d’art indépendant et d’une affiche culturelle contemporaine.
+La moitié supérieure conserve la photographie originale telle quelle, en préservant fidèlement le sujet, l’arrière-plan, les couleurs, les proportions ainsi que la lumière et les ombres naturelles. Seuls de légers ajustements de tonalité et des prolongements naturels de l’arrière-plan sont autorisés, sans ajout de texte.
 
-Conception centrale :
+La moitié inférieure réinvente entièrement le sujet original sous la forme d’une caricature pop-art audacieuse et surréaliste. Transformez ses caractéristiques les plus distinctives en proportions spectaculairement exagérées, formes asymétriques expressives, détails surdimensionnés et formes organiques inattendues. Introduisez des distorsions visuelles ludiques, des silhouettes allongées, une anatomie non conventionnelle et des expressions faciales saisissantes, tout en conservant de subtils indices visuels du sujet original.
+Utilisez des surfaces illustrées lisses, des contours nets, des ombres graphiques, des reflets brillants sélectifs et une palette de couleurs limitée mais éclatante, inspirée de la photographie originale. Remplacez l’environnement d’origine par un fond épuré et monochrome contrastant fortement avec le sujet.
+Conservez une composition compacte, visuellement saisissante et entourée d’un espace négatif généreux. Le résultat doit évoquer une illustration éditoriale surréaliste contemporaine, dotée d’une personnalité espiègle et d’une identité artistique affirmée.
+Évitez la reproduction photographique, les proportions réalistes, les filtres de dessin animé ordinaires, les arrière-plans complexes, les objets inutiles, la géométrie fragmentée, les textures excessives et l’encombrement décoratif.
 
-Pour chaque affiche, choisissez un sujet photographique porteur d’une métaphore visuelle et créez un lien organique entre les phénomènes physiques, les propriétés des matériaux et les formes typographiques. Faites participer le texte à la composition au lieu de le superposer simplement comme une information sur l’arrière-plan photographique.
+Générez un titre artistique en anglais de 2 à 4 mots correspondant à l’atmosphère de la photographie, accompagné d’un court sous-titre et d’une petite quantité de microtexte de style éditorial. Associez une police à empattements de style Didone, une police sans empattements moderne et une typographie expérimentale de style suisse, en mettant l’accent sur l’équilibre asymétrique, le rythme spatial et la tension visuelle.
 
-Les quatre affiches par défaut sont :
+Finalisez l’ensemble sous la forme d’une affiche raffinée, sobre et hautement artistique destinée à une exposition internationale de photographie.
 
-Vue — « La lumière possède son propre langage » : bleu glacier et rouge carmin ; verre cannelé réfractant la silhouette d’une personne ; texte partiellement décalé.
-
-Ouïe — « Le son laisse des ondulations » : violet profond et or ambré ; vibrations à la surface de l’eau et propagation d’ondes ; typographie animée d’un mouvement évoquant un écho.
-
-Toucher — « La température possède une forme » : rouge corail et vert menthe glacé ; une paume appuie sur une membrane translucide ; le texte se déforme dans la direction de la pression exercée.
-
-Odorat — « Le souffle n’a pas de frontières » : vert émeraude et orange chaud ; feuilles végétales et brume à contre-jour ; le texte se dissipe progressivement en suivant le courant d’air.
-
-Typographie et mise en page :
-
-Utilisez des caractères chinois Song ou Mincho modernes présentant un fort contraste entre les pleins et les déliés, associés à une élégante sérif anglaise cursive et calligraphique. Décomposez le titre principal en groupes typographiques bilingues de tailles variées qui s’entrecroisent. Les longues courbes des lettres anglaises doivent se prolonger naturellement et répondre à la forme ainsi qu’à la direction du mouvement du sujet photographique.
-
-Ajoutez de courtes phrases bilingues liées au thème, des microtextes, des blocs géométriques semi-transparents et de fines lignes de guidage. Utilisez l’espace négatif pour élaborer une mise en page organique, établir une hiérarchie visuelle claire et créer un rythme équilibré entre zones denses et espaces ouverts.
-
-Cohérence de la série :
-
-Les quatre créations doivent conserver un système typographique, un langage photographique, une texture d’impression, une densité d’informations et une logique de contraste chaud-froid cohérents. Toutefois, redessinez la composition, la palette, la forme du sujet, le mouvement typographique et les graphismes secondaires en fonction de chaque thème. Chaque affiche doit posséder une expression artistique autonome et une réelle valeur d’usage.
-
-Évitez les modèles mécaniques, les grilles régulières, les superpositions ordinaires de texte et d’image, les effets néon bon marché, les rendus CGI excessivement lisses, le texte illisible, les décorations sans signification, les numéros, les logos et les filigranes.
-
-Générez directement quatre affiches verticales complètes et indépendantes au format 9:16. Produisez chaque affiche séparément et ne les assemblez pas en collage, en grille de quatre images ou sur une planche de présentation.
+Produisez uniquement une œuvre finalisée.
 ```
 
 </details>
@@ -1273,7 +1539,7 @@ Générez directement quatre affiches verticales complètes et indépendantes au
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZrDr_BaQAAZKD8.jpg" width="700" alt="Série d’affiches expérimentales sur les frontières des sens">
+<img src="https://image.moge.ai/prompt_media/HZ-NXo5W8AA-mUF.jpg" width="700" alt="Diptyque photographique surréaliste">
 </div>
 
 <br>
@@ -1282,19 +1548,19 @@ Générez directement quatre affiches verticales complètes et indépendantes au
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2133241657357385886) | 2026-12-16 |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2134581137745850610) | 2026-12-20 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133241657357385886)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134581137745850610)**
 
 </div>
 
 ---
 
-### No. 21: Affiche d’identité visuelle extraite d’une photographie
+### No. 27: Affiche d’identité visuelle extraite d’une photographie
 
 ![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
 
@@ -1485,7 +1751,333 @@ L’objectif ultime est d’extraire un ADN visuel unique de la photographie et 
 
 ---
 
-### No. 22: Affiche éditoriale vintage de voyage urbain
+### No. 28: Affiche culturelle éditoriale polyvalente
+
+![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
+
+#### 📚 Description
+
+Crée une affiche culturelle éditoriale sophistiquée réunissant le sujet, une typographie monumentale, la photographie et une hiérarchie visuelle précise dans une identité cohérente.
+
+#### 🌟 Prompt
+
+UNE affiche culturelle éditoriale extraordinaire et entièrement finalisée sur [INSÉRER LE SUJET]. Analysez …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+UNE affiche culturelle éditoriale extraordinaire et entièrement finalisée sur [INSÉRER LE SUJET]. Analysez silencieusement les possibilités culturelles, conceptuelles, photographiques et typographiques les plus fortes du sujet, puis choisissez la représentation principale la plus convaincante — une personne, un bâtiment, un objet ou une métaphore abstraite (ne supposez pas qu'une personne soit nécessaire). Dans chaque ensemble pertinent, sélectionnez deux influences distinctes et fusionnez-les en une identité unique en attribuant un rôle à chaque canal : Univers de l'affiche éditoriale → identité ; Architectures typographiques → structure des lettres ; Systèmes d'image principale → représentation du sujet ; Fusion Typographie×Image → un mécanisme d'intégration dominant ; Systèmes photographiques → traitement de l'image ; Composition et grille → mise en page ; Couleur et contraste → palette ; Microtypographie → information ; Surface et finition → rendu imprimé ; Narration conceptuelle → idée. Les influences incompatibles deviennent une influence secondaire réinterprétée, jamais un second style. La typographie est un matériau visuel — architecture monumentale, plan, cadre, masque, rythme ou grille — avec un contraste d'échelle extrême, un recadrage intentionnel préservant la reconnaissance et une phrase clé lisible. Le texte et le sujet partagent un même environnement conçu au moyen de la profondeur, du masquage, de la transparence, des contours, de la géométrie ou de l'espace négatif, avec des ombres et une perspective cohérentes ainsi qu'une anatomie crédible. Hiérarchie du texte : titre (1 à 5 mots), déclaration facultative (4 à 12 mots), libellés courts et microtexte facultatif — n'inventez jamais de dates, de lieux, d'organisations ou de sponsors ; omettez les informations pratiques inconnues ; reproduisez exactement tout texte fourni : [INSÉRER LE TEXTE FOURNI OU LAISSER VIDE]. L'espace négatif doit être structurel et intentionnel ; supprimez tout ce qui ne sert pas la hiérarchie. Direction artistique haut de gamme pour une affiche culturelle de commande, alignement raffiné, palette sophistiquée [INSÉRER LA PRÉFÉRENCE DE COULEUR OU AUTO], ambiance [AUTO]. Illustration en pleine toile, format vertical 2:3 (ou [RATIO DEMANDÉ]).
+Prompt négatif : prospectus d'entreprise générique, modèle de stock, mise en page centrée prévisible, texte géant dénué de sens, formes graphiques aléatoires, combinaisons chaotiques de polices, microtexte insignifiant, fausses informations événementielles, sponsors inventés, dates ou lieux fictifs, titre illisible, mots mal orthographiés, texte incohérent, lettres déformées, recadrage arbitraire, grille mal alignée, collision de textes, photographie en basse résolution, anatomie déformée, membres supplémentaires, mains malformées, visage déformé, posture non naturelle, mauvais compositing, sujet et typographie déconnectés, fausse transparence, ombres incohérentes, profondeur illogique, hiérarchie plate, dégradés excessifs, couleurs néon, cliché d'affiche motivationnelle, trop nombreuses icônes, composition surchargée, encombrement visuel, point focal faible, ombres de texte bon marché, filigrane, signature, maquette d'affiche, cadre mural, écran partagé, panneau de prompt à droite, notes sur le processus de conception.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZJbK6YXQAEFpfy.jpg" width="700" alt="Affiche culturelle éditoriale polyvalente">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Gadgetify](https://x.com/Gdgtify) | [X / Twitter](https://x.com/Gdgtify/status/2131605966592545061) | 2026-12-12 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131605966592545061)**
+
+</div>
+
+---
+
+### No. 29: Affiche anime rétro avec scooter
+
+![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
+
+#### 📚 Description
+
+Crée une affiche anime rétro montrant une jeune fille rêveuse sur un scooter vintage, avec une typographie corail audacieuse et une palette limitée de jaune pâle et de bleu marine.
+
+#### 🌟 Prompt
+
+Illustration anime dans le style d'une affiche graphique, avec des couleurs en aplats, de fins traits à …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Illustration anime dans le style d'une affiche graphique, avec des couleurs en aplats, de fins traits à l'encre et une conception typographique audacieuse. Une jeune fille aux longs cheveux foncés et aux lunettes rondes se tient de profil sur le marchepied d'un scooter vintage rouge corail, agrippant le guidon et levant les yeux avec une expression rêveuse, représentée en pied et vue de côté. Elle porte un caban bleu marine avec une écharpe rayée, une jupe écossaise grise, des chaussettes noires et des baskets blanches aux accents bleus, ainsi qu'un volumineux sac à dos de randonnée rouge corail couvert de sangles et de mousquetons. Derrière elle, d'immenses lettres-blocs rouge corail et des formes typographiques abstraites remplissent un fond jaune pâle, avec de petits codes-barres et des détails textuels dans les coins. Ambiance rétrofuturiste en rouge corail, jaune pâle et bleu marine.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZqNa2qbMAA0i6I.jpg" width="700" alt="Affiche anime rétro avec scooter">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Kei🍤衣装本舗](https://x.com/AI_Kei75) | [X / Twitter](https://x.com/AI_Kei75/status/2133172885313454289) | 2026-12-16 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133172885313454289)**
+
+</div>
+
+---
+
+### No. 30: Méchants médiévaux et planches de référence
+
+![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
+
+#### 📚 Description
+
+Crée des portraits cinématographiques en pied et des planches photographiques en trois panneaux pour un capitaine à l’épée, un guerrier à la hache et un jeune arbalétrier de dark fantasy médiévale.
+
+#### 🌟 Prompt
+
+Photographie en pied d’un capitaine de braconniers médiéval se tenant seul sur la bordure rocheuse et peu …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Photographie en pied d’un capitaine de braconniers médiéval se tenant seul sur la bordure rocheuse et peu profonde d’un ravin inondé, la tête entière et les deux bottes visibles. Homme mince et puissant de 43 ans, long nez crochu, yeux noisette pâle, cheveux brun foncé attachés derrière la nuque, barbe courte et pointue, expression calmement menaçante. Il porte une brigandine en cuir rouge sang-de-bœuf à rivets de laiton sur de longues manches de laine gris anthracite, une courte pèlerine brune, des pans d’équitation fendus en cuir et de hautes bottes en cuir. Une large épée est tenue vers le bas dans sa main droite, le long de sa jambe; main gauche vide. Vêtements humides, traces de boue, fabrication médiévale crédible. Eau sombre et paroi rocheuse sombre derrière lui, faible lumière naturelle produisant des ombres douces, bruns terreux et gris anthracite atténués, textures réalistes de peau et de matériaux, dark fantasy live-action réaliste, silhouette et épée intégralement cadrées avec de larges marges.
+
+Créez UNE nouvelle planche de référence photographique 16:9 consacrée UNIQUEMENT au CAPITAINE DES BRACONNIERS figurant sur la PREMIÈRE des trois nouvelles photos de ravin jointes. Ces photos sont les références d’identité originales; ignorez tous les personnages et planches antérieurs.
+
+Ressemblance stricte et exacte avec le premier homme: adulte âgé et mince, visage long, étroit et buriné, yeux bleu-gris pâle, cheveux gris-brun mouillés, dégarnis et rejetés en arrière, nuque courte et bouclée, barbe courte grisonnante, expression sévère et calculatrice.
+
+Conservez la brigandine en cuir rouge sang-de-bœuf foncé cloutée de laiton avec plusieurs fermetures à boucles sur le devant, les manches de laine gris foncé, les épaulières courbes en acier usé, l’écharpe brune formant un court drapé sur les épaules, les longs pans de jupe en cuir sombre, les pochettes de ceinture, l’arme latérale originale dans son fourreau à l’avant de la hanche anatomique GAUCHE et les hautes bottes sombres boueuses.
+
+Exactement trois panneaux verticaux égaux séparés par de fines lignes sombres: à GAUCHE, vue complète en pied de FACE; au CENTRE, véritable vue complète de DOS, à la même échelle, sur la même ligne de base et dans la même pose; à DROITE, grand portrait frontal du visage et des épaules, yeux ouverts.
+
+L’épée est tenue basse dans la main anatomique DROITE, à l’EXTÉRIEUR de la jambe droite, avec une lame d’acier continue dégagée des jambes et sa pointe entièrement visible; conservez la garde courbe et le pommeau en laiton d’origine. Maintenez la même main droite et la même pose après rotation. L’arme dans son fourreau à l’avant gauche reste à cet endroit et ne doit jamais être déplacée dans le dos; les couches opaques et le corps la masquent naturellement.
+
+Faites pivoter exactement le même costume, en gardant l’écharpe au-dessus des plaques ainsi que les sangles et attaches de ceinture cohérentes. Déduisez sobrement l’arrière invisible, sans ornements élaborés. Tête, bottes et armes entièrement comprises dans de larges marges.
+
+Véritable acteur portant un costume physique et fonctionnel, peau photographique non retouchée, fines rides adaptées à l’âge, variations subtiles de couleur et de réflectivité, épaisseur authentique du métal, laine tissée et cuir.
+
+Fond cyclorama partagé gris moyen neutre, lumière principale douce décentrée, léger remplissage, ombres de contact naturelles et exposition neutre. Aucun ravin, eau, texte, légende, panneau supplémentaire, CGI, illustration, lissage ou nouvel équipement.
+
+Photographie en pied d’un braconnier médiéval aux épaules larges se tenant seul sur la bordure rocheuse et peu profonde d’un ravin inondé, la tête entière et les deux bottes visibles. Homme massif de 35 ans, cou épais, nez aplati, cheveux clairs coupés très courts, forte barbe de quelques jours, oreilles de forme naturelle et expression impatiente et menaçante. Il porte une cuirasse en fer sombre sur un gambison matelassé brun moutarde, un épais col de laine replié, des protections de coude renforcées en cuir, une large ceinture de cuir, un pantalon anthracite et de lourdes bottes. Une hache compacte à large tête est tenue vers le bas dans sa main droite, le long de sa jambe; main gauche vide. Vêtements humides, traces de boue, poids du fer convaincant et coutures épaisses. Eau sombre et paroi rocheuse sombre derrière lui, faible lumière naturelle produisant des ombres douces, bruns terreux et gris anthracite atténués, textures réalistes de peau et de matériaux, dark fantasy live-action réaliste, silhouette et hache intégralement cadrées avec de larges marges.
+
+Créez UNE planche de référence photographique 16:9 consacrée UNIQUEMENT à l’HOMME À LA HACHE aux larges épaules figurant sur la DEUXIÈME des trois dernières photos originales du ravin, et NON au capitaine ou à l’arbalétrier.
+
+Identité faciale originale exacte: adulte d’âge moyen, massif et musclé, cheveux gris en brosse extrêmement courts, barbe et moustache courtes, épaisses et poivre et sel, large visage carré, yeux bleu pâle, saleté et petites éraflures sur le front, expression sévère et menaçante.
+
+Conservez les DEUX spallières arrondies en acier usé et les plaques articulées des bras, la cuirasse sombre en acier cabossé, les manches et la courte jupe du gambison matelassé ocre moutarde, l’épais col de capuche matelassé et replié, les attelles rectangulaires en acier fixées sur le rembourrage des avant-bras, la large ceinture brune avec sa longue lanière libre, le pantalon matelassé anthracite foncé et les hautes bottes boueuses.
+
+Hache tenue basse dans la main anatomique DROITE, manche et tête d’acier entièrement situés à l’extérieur de la silhouette de la jambe; main gauche vide. Le poignard original dans son fourreau à l’avant de la taille anatomique GAUCHE reste en place et est naturellement masqué depuis l’arrière. Aucune arme dupliquée ni corde ajoutée.
+
+Exactement trois panneaux verticaux égaux séparés par de fines lignes sombres: à GAUCHE, vue complète en pied de FACE; au CENTRE, véritable vue complète de DOS, à la même échelle, sur la même ligne de base et dans la même posture, avec la hache toujours tenue de la main droite après rotation; à DROITE, grand portrait frontal du visage et des épaules, yeux ouverts. Tête, bottes et arme entièrement visibles avec des marges.
+
+Faites pivoter la même armure et les mêmes vêtements avec des attaches de sangles plausibles et cohérentes et une occlusion correcte des couches. Déduisez sobrement une armure arrière simple et la forme de la capuche, sans inventer d’ornements.
+
+Véritable acteur portant un costume fonctionnel authentique, photographie d’une peau vivante, burinée et non retouchée, pores fins et variations naturelles de couleur, sans vieillissement exagéré; acier, cuir et tissu matelassé tissé physiquement réels.
+
+Fond cyclorama partagé gris neutre, large lumière principale douce et décentrée, léger remplissage, exposition neutre et ombres de contact. Aucun décor, eau, légende, texte, vue supplémentaire, CGI, illustration, lissage ou changement d’identité.
+
+Photographie en pied d’un arbalétrier médiéval se tenant seul sur la bordure rocheuse et peu profonde d’un ravin inondé, la tête entière et les deux bottes visibles. Homme sec de 29 ans, visage étroit et anguleux, yeux bruns enfoncés, cheveux raides couleur sable jusqu’aux épaules et glissés derrière les oreilles, mâchoire rasée, expression calculatrice et vigilante. Il porte un manteau de chasse en laine brun mousse avec un empiècement d’épaules ajusté en cuir sombre, des manches rousses, de petites plaques de poitrine rectangulaires en acier, un étui de cuir pour carreaux à la hanche droite, des chausses sombres et des bottes montant aux genoux. Une lourde arbalète en noyer est tenue horizontalement à deux mains à hauteur de taille, son arc d’acier et sa crosse en bois clairement définis. Vêtements humides et traces de boue. Eau sombre et paroi rocheuse sombre derrière lui, faible lumière naturelle produisant des ombres douces, bruns terreux et gris anthracite atténués, textures réalistes de peau et de matériaux, dark fantasy live-action réaliste, silhouette et arbalète intégralement cadrées avec de larges marges.
+
+Créez UNE nouvelle planche de référence photographique 16:9 consacrée UNIQUEMENT au JEUNE ARBALÉTRIER BLOND figurant sur la TROISIÈME des trois dernières photos sources originales du ravin, et non au capitaine, à l’homme à la hache ou à des personnages générés précédemment.
+
+Identité faciale exacte de la source: jeune homme adulte, silhouette mince et élancée, visage étroit et anguleux, mâchoire jeune et forte, rasé de près, yeux gris-bleu pâle, peau claire salie, cheveux blond sale emmêlés et rejetés souplement en arrière, avec des mèches libres jusqu’aux oreilles. Expression dure et méfiante.
+
+Conservez le long manteau déchiré ocre fauve délavé avec des renforts rectangulaires en acier sombre sur le devant, l’empiècement d’épaules et de poitrine en acier sombre/cuir, les longues manches fauves, les bandes d’avant-bras brun rougeâtre, la sangle diagonale brune avec boucle de laiton, la corde et la ceinture, le couteau original dans son fourreau à l’avant de la hanche anatomique GAUCHE, l’étui cylindrique creux brun pour carreaux à la hanche DROITE, la pochette brune et les carreaux à la hanche GAUCHE, le pantalon sombre et les hautes bottes boueuses.
+
+Exactement trois panneaux égaux séparés par de fines lignes sombres: à GAUCHE, vue complète en pied de face; au CENTRE, véritable vue complète de dos à la même échelle, sur la même ligne de base et dans la même posture; à DROITE, grand portrait frontal de la tête et des épaules, yeux ouverts.
+
+L’ARBALETE complète en bois et acier est tenue horizontalement à deux mains DEVANT la taille, conformément à la source. La main anatomique droite repose sur l’arrière de la crosse, à gauche pour le spectateur dans la vue de face, et la main anatomique gauche soutient l’avant, à droite pour le spectateur. Crosse, branches, étrier et corde entièrement visibles avec de larges marges.
+
+Dans la vue de dos, faites pivoter les mêmes positions de bras: les coudes restent pliés tandis que l’arbalète est portée DEVANT la taille; les mains et la partie centrale de l’arme sont physiquement masquées par le torse et le manteau opaque. Seules les extrémités dépassant du corps peuvent être visibles. Ne placez jamais l’arbalète dans son dos et ne la montrez jamais à travers le manteau.
+
+Conservez le même équipement sur les hanches anatomiques et des sangles cohérentes, sans accessoire supplémentaire. Reproduisez exactement le costume source et la ressemblance du visage. Construisez sobrement l’arrière invisible avec un dos de manteau en tissu simple, sans inventer des plaques métalliques sur toute la surface. Bottes, tête, manteau et arme entièrement dans le cadre.
+
+Véritable acteur adulte photographié dans un costume physique fonctionnel, peau naturelle non retouchée avec variations de couleur et de réflectivité, pores fins et cheveux individuels, bois, acier, cuir et tissu authentiques, sans surfaces plastiques.
+
+Fond cyclorama partagé gris moyen neutre, lumière principale douce et décentrée, léger remplissage, ombres bien ancrées et exposition neutre équilibrée. Aucun décor, eau, texte, légende, panneau supplémentaire, CGI, illustration ou retouche beauté.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZlYfdGXkAAxLy1.jpg" width="700" alt="Méchants médiévaux et planches de référence">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [DrSadek](https://x.com/DrSadek_) | [X / Twitter](https://x.com/DrSadek_/status/2132834494768193727) | 2026-12-15 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132834494768193727)**
+
+</div>
+
+---
+
+### No. 31: Éditorial de tennis Nike façon années 90
+
+![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
+
+#### 📚 Description
+
+Crée des visuels de campagne dans un club de tennis américain vintage, mêlant mode sportswear classique, photographie lifestyle des années 90 et instants spontanés au bord du court.
+
+#### 🌟 Prompt
+
+[Sujet, tenue et geste spontané au bord du court], éditorial de mode vintage dans un club de tennis …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+[Sujet, tenue et geste spontané au bord du court], éditorial de mode vintage dans un club de tennis américain, une campagne de sportswear patrimonial Nike mêlée à la photographie lifestyle des années 90, bancs peints en vert délavé, court en dur rouge terre cuite, grillage et anciens projecteurs de court sur fond de ciel bleu atténué, lumière directe de l’après-midi, ombres naturelles nettes, teints chauds hâlés par le soleil, couleurs légèrement passées, grain subtil de pellicule 35 mm, textures réalistes de peau et de coton, cadrage rapproché en contre-plongée, assurance décontractée, instant non posé entre deux sets --ar 4:5 --raw
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZQmqxnWUAEs16Z.jpg" width="700" alt="Éditorial de tennis Nike façon années 90">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [MayorkingAI](https://x.com/MayorKingAI) | [X / Twitter](https://x.com/MayorKingAI/status/2131372089902825533) | 2026-12-11 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131372089902825533)**
+
+</div>
+
+---
+
+### No. 32: Affiches typographiques vues depuis l’intérieur d’un objet
+
+![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
+
+#### 📚 Description
+
+Crée des affiches photoréalistes en contre-plongée depuis l’intérieur d’objets du quotidien géants, dont les petites inscriptions deviennent le titre tandis qu’une personne regarde à l’intérieur.
+
+#### 🌟 Prompt
+
+Affiche photoréaliste au format 9:16. Vue en contre-plongée depuis l’INTÉRIEUR du fond d’un [objet du …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Affiche photoréaliste au format 9:16. Vue en contre-plongée depuis l’INTÉRIEUR du fond d’un [objet du quotidien] géant, la caméra étant posée sur son plancher et orientée directement vers le haut. Ses parois s’élèvent comme une architecture en rouge cerise brillant. [Une partie vert menthe de l’objet : ruban / cuillère / sangle] traverse l’ouverture et encadre un ciel d’hiver pâle. Une vraie personne [qui elle est + ce qu’elle fait] se penche au-dessus du rebord et regarde à l’intérieur. Objectif 14 mm, lumière du jour, symétrie. Sur le sol, d’immenses lettres crème en caractères gras sont [estampées / émaillées / brodées] dans la matière : "[PHRASE]". Une petite étiquette sur la paroi : "[courte plaisanterie]". Uniquement du rouge cerise, du vert menthe, du crème et le ciel.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZ6Doa6XQAADzmS.jpg" width="700" alt="Affiches typographiques vues depuis l’intérieur d’un objet">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2134288125346336790) | 2026-12-19 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2134288125346336790)**
+
+</div>
+
+---
+
+### No. 33: Sceau chinois traditionnel Baoyu
+
+![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
+
+#### 📚 Description
+
+Crée les versions en caractères blancs et rouges d’un sceau chinois portant l’inscription « 宝玉 » en petite écriture sigillaire, avec encre vermillon, texture gravée et fond en papier xuan.
+
+#### 🌟 Prompt
+
+Utilise JS + Canvas pour dessiner un sceau en écriture sigillaire portant l’inscription chinoise …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Utilise JS + Canvas pour dessiner un sceau en écriture sigillaire portant l’inscription chinoise traditionnelle « 宝玉 », à lire de droite à gauche. Construis les caractères d’après la petite écriture sigillaire du Shuowen Jiezi ; si je joins une image de référence, reproduis-la. N’utilise aucune police : dessine chaque trait à l’aide de coordonnées, puis épaissis-le.
+Avant de commencer, énumère les composants de chaque caractère et précise leur emplacement sur la surface du sceau. Réalise deux versions : une en caractères blancs et une en caractères rouges. Utilise une pâte à sceau couleur vermillon, ajoute une légère texture de gravure et des bords ébréchés, puis emploie une texture de papier xuan comme arrière-plan. Exporte le résultat au format PNG 1200 × 1200 avec un fond transparent. Une fois terminé, effectue une capture d’écran et vérifie que chaque caractère reste reconnaissable et que l’espacement des traits est régulier ; corrige les éventuels problèmes.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HT6VhltXwAAlNkW.jpg" width="700" alt="Sceau chinois traditionnel Baoyu">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [宝玉](https://x.com/dotey) | [X / Twitter](https://x.com/dotey/status/2107286262688231469) | 2026-10-06 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2107286262688231469)**
+
+</div>
+
+---
+
+### No. 34: Affiche éditoriale vintage de voyage urbain
 
 ![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
 
@@ -1572,23 +2164,23 @@ Veillez à ce que toute la typographie, tous les textes dans la langue locale et
 
 ---
 
-### No. 23: Caricature 3D Hyperréaliste de Célébrité
+### No. 35: Conte folklorique en papier découpé
 
 ![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Crée une caricature 3D en pied d’une célébrité avec une tête surdimensionnée, des traits exagérés mais reconnaissables, une peau réaliste et un éclairage cinématographique sur fond blanc.
+Crée une charmante illustration en pied d’un personnage effectuant une action simple, avec des couches de papier artisanal et une atmosphère poétique de livre pour enfants.
 
 #### 🌟 Prompt
 
-Une caricature 3D hyperréaliste de [célébrité], tête surdimensionnée, traits du visage exagérés mais …
+Animation en papier découpé d’un(e) [sujet] effectuant une [action simple], personnage en pied, formes de …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Une caricature 3D hyperréaliste de [célébrité], tête surdimensionnée, traits du visage exagérés mais reconnaissables, pores authentiques de la peau, ridules, imperfections naturelles, diffusion sous-surface, yeux réalistes, mèches de cheveux détaillées, [tenue emblématique], [pose expressive], proportions humoristiques, shaders de peau humaine réalistes, textures PBR haute résolution, rendu CGI photoréaliste, éclairage cinématographique de studio, personnage en pied, fond blanc épuré
+Animation en papier découpé d’un(e) [sujet] effectuant une [action simple], personnage en pied, formes de papier superposées, texture de papier artisanal, bords découpés visibles, ombres douces entre les couches, tons de papier plats et colorés, détails artisanaux légèrement imparfaits, décor minimaliste en collage de papier, charmante esthétique de conte folklorique, délicate sensation de stop motion, atmosphère poétique de livre pour enfants, fond blanc épuré
 ```
 
 </details>
@@ -1596,7 +2188,7 @@ Une caricature 3D hyperréaliste de [célébrité], tête surdimensionnée, trai
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZfq1zPbgAAjBDi.jpg" width="700" alt="Caricature 3D Hyperréaliste de Célébrité">
+<img src="https://image.moge.ai/prompt_media/HZk0MsyaYAAnvnt.jpg" width="700" alt="Conte folklorique en papier découpé">
 </div>
 
 <br>
@@ -1605,19 +2197,19 @@ Une caricature 3D hyperréaliste de [célébrité], tête surdimensionnée, trai
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2132431183472742426) | 2026-12-14 |
+| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2132793305159397710) | 2026-12-15 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132431183472742426)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132793305159397710)**
 
 </div>
 
 ---
 
-### No. 24: Portrait de mode au monolithe ivoire
+### No. 36: Portrait de mode au monolithe ivoire
 
 ![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
 
@@ -1662,302 +2254,7 @@ Portrait éditorial minimaliste dans un studio architectural représentant une j
 
 ---
 
-### No. 25: Éditorial de tennis Nike façon années 90
-
-![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
-
-#### 📚 Description
-
-Crée des visuels de campagne dans un club de tennis américain vintage, mêlant mode sportswear classique, photographie lifestyle des années 90 et instants spontanés au bord du court.
-
-#### 🌟 Prompt
-
-[Sujet, tenue et geste spontané au bord du court], éditorial de mode vintage dans un club de tennis …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-[Sujet, tenue et geste spontané au bord du court], éditorial de mode vintage dans un club de tennis américain, une campagne de sportswear patrimonial Nike mêlée à la photographie lifestyle des années 90, bancs peints en vert délavé, court en dur rouge terre cuite, grillage et anciens projecteurs de court sur fond de ciel bleu atténué, lumière directe de l’après-midi, ombres naturelles nettes, teints chauds hâlés par le soleil, couleurs légèrement passées, grain subtil de pellicule 35 mm, textures réalistes de peau et de coton, cadrage rapproché en contre-plongée, assurance décontractée, instant non posé entre deux sets --ar 4:5 --raw
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZQmqxnWUAEs16Z.jpg" width="700" alt="Éditorial de tennis Nike façon années 90">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [MayorkingAI](https://x.com/MayorKingAI) | [X / Twitter](https://x.com/MayorKingAI/status/2131372089902825533) | 2026-12-11 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131372089902825533)**
-
-</div>
-
----
-
-### No. 26: Affiche collage riso en contre-plongée extrême
-
-![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
-
-#### 📚 Description
-
-Crée une affiche éditoriale verticale montrant une personne en mouvement depuis le niveau du sol, avec un objet démesuré au premier plan, une texture photocopiée en trois encres et de petits fragments du quotidien dispersés.
-
-#### 🌟 Prompt
-
-Affiche éditoriale en collage vertical au format 9:16 sur papier blanc cassé chaud. Sujet principal : une …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Affiche éditoriale en collage vertical au format 9:16 sur papier blanc cassé chaud. Sujet principal : une véritable photographie de {PERSON} saisie en plein mouvement, {ACTION}, vue depuis un angle de contre-plongée extrême au ras du sol, avec un puissant raccourci au grand-angle, de sorte que {GIANT_OBJECT} surgisse vers l'objectif et remplisse le tiers inférieur, tandis que la tête paraît petite et lointaine. La silhouette entière est traitée comme une trame grossière de photocopie : grain noir dense dans les ombres et aplats utilisant exactement {PALETTE}, comme une risographie en trois encres superposée à une photocopie. Silhouette détourée avec un fin bord blanc irrégulier, sans décor en arrière-plan.
-
-Autour de la silhouette, dispersés librement avec de généreux espaces de papier vide entre eux, {N} petits fragments semblables à des autocollants, réalisés volontairement dans des techniques mixtes et tous consacrés à {THEME} : {STICKERS}. Chaque fragment est petit, plat et légèrement incliné ; certains possèdent une fine bordure blanche d'autocollant, avec quelques minuscules gribouillis et flèches dessinés à la main entre eux.
-
-Titre : les mots "{HEADLINE}" écrits à la main avec un épais marqueur-pinceau noir et sec, de manière rugueuse et irrégulière, suivant en courbe le mouvement du corps près du haut. Aucun autre texte de grande taille.
-
-Repères stylistiques : grain xerox grossier en demi-teinte, encres directes plates et saturées, papier blanc cassé, collage de planche d'autocollants, raccourci extrême en contre-plongée. Exclure : rendu 3D, dégradés brillants, photographie réaliste en couleurs, mise en page en grille ordonnée, logos de marques, filigranes.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZlr0lzXUAAlami.jpg" width="700" alt="Affiche collage riso en contre-plongée extrême">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2132855048757457097) | 2026-12-15 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132855048757457097)**
-
-</div>
-
----
-
-### No. 27: Sceau chinois traditionnel Baoyu
-
-![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
-
-#### 📚 Description
-
-Crée les versions en caractères blancs et rouges d’un sceau chinois portant l’inscription « 宝玉 » en petite écriture sigillaire, avec encre vermillon, texture gravée et fond en papier xuan.
-
-#### 🌟 Prompt
-
-Utilise JS + Canvas pour dessiner un sceau en écriture sigillaire portant l’inscription chinoise …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Utilise JS + Canvas pour dessiner un sceau en écriture sigillaire portant l’inscription chinoise traditionnelle « 宝玉 », à lire de droite à gauche. Construis les caractères d’après la petite écriture sigillaire du Shuowen Jiezi ; si je joins une image de référence, reproduis-la. N’utilise aucune police : dessine chaque trait à l’aide de coordonnées, puis épaissis-le.
-Avant de commencer, énumère les composants de chaque caractère et précise leur emplacement sur la surface du sceau. Réalise deux versions : une en caractères blancs et une en caractères rouges. Utilise une pâte à sceau couleur vermillon, ajoute une légère texture de gravure et des bords ébréchés, puis emploie une texture de papier xuan comme arrière-plan. Exporte le résultat au format PNG 1200 × 1200 avec un fond transparent. Une fois terminé, effectue une capture d’écran et vérifie que chaque caractère reste reconnaissable et que l’espacement des traits est régulier ; corrige les éventuels problèmes.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HT6VhltXwAAlNkW.jpg" width="700" alt="Sceau chinois traditionnel Baoyu">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [宝玉](https://x.com/dotey) | [X / Twitter](https://x.com/dotey/status/2107286262688231469) | 2026-10-06 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2107286262688231469)**
-
-</div>
-
----
-
-### No. 28: Affiche de conférence sur les motifs de céramique ancienne
-
-![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
-
-#### 📚 Description
-
-Crée une affiche verticale de conférence à l'esthétique muséographique, avec des strates de papier irrégulières, des motifs de céramique ancienne, du bleu minéral, du blanc gris-beige et une typographie éditoriale sobre.
-
-#### 🌟 Prompt
-
-Concevez une affiche dans le style d'une exposition muséale autour d'un thème précis. Commencez par …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Concevez une affiche dans le style d'une exposition muséale autour d'un thème précis. Commencez par transformer le contexte spatial et la structure des connaissances du thème en plusieurs aplats colorés irréguliers, dont les bords évoquent des strates de papier déchiré, décalées et imbriquées les unes dans les autres. Laissez dans la composition une large bande claire, sinueuse et vide. Ce vide ne doit pas être un simple fond, mais un parcours de lecture et un intervalle d'exposition séparant trois ensembles ordonnés : la date et le lieu en haut à gauche, le titre à droite et l'index en bas. L'objet central ou le symbole du thème ne doit apparaître dans les aplats que sous forme de dessin au trait, de silhouette semi-transparente ou d'empreinte partielle par frottage. La strate sombre supérieure accueille de fines gravures linéaires de motifs, tandis que les parties centrale et inférieure présentent des silhouettes pâles et à peine visibles. À côté du titre principal, placez un petit objet dessiné en lignes blanches très contrastées afin de créer un point d'accroche visuel. Adoptez la hiérarchie typographique sobre des cartels de musée : à gauche, de grands chiffres à empattements fins et de courtes lignes verticales forment une colonne temporelle ; à droite, un lourd bloc de titre chinois, évoquant une écriture ancienne ou une inscription gravée, ancre le fond clair, accompagné d'une petite explication en anglais avec empattements. En bas, terminez la composition par de très petits caractères noirs, de petites icônes et un code d'identification, en conservant beaucoup d'espace respirant. Extrayez les couleurs du thème, réduisez leur saturation, augmentez leur luminosité et appliquez-leur un traitement minéral. Conservez la plus grande surface dans un blanc ivoire chaleureux. Utilisez pour les blocs secondaires des couleurs sédimentaires chaudes liées au thème et, pour la zone d'exposition principale, des teintes froides de glaçure également liées au thème. Le brun foncé et le noir ne doivent servir qu'aux titres, aux motifs et aux petits textes. L'ensemble doit être lumineux, propre et peu contrasté, mais le grain du papier, de légères marbrures, de fines craquelures rappelant une glaçure et de subtils débordements d'encre doivent parcourir les surfaces colorées. Préservez la propreté des zones vides et évitez les effets lumineux modernes ainsi que les salissures épaisses.
-
-Transformez la composition en affiche pour une conférence publique consacrée aux motifs de céramique ancienne. Utilisez principalement un bleu minéral et un blanc ivoire gris pâle, avec une touche de brun foncé pour les motifs et le code d'identification. Dans la moitié supérieure, organisez les blocs en une bande horizontale de strates ; la zone sombre à motifs progresse de gauche à droite comme une empreinte par frottage que l'on déroule. Réservez une grande zone vide dans la moitié inférieure pour les informations de la conférence. Placez le grand titre horizontal en bas à gauche, tandis que la description anglaise descend verticalement le long d'une colonne étroite sur le côté droit. Format vertical 9:16.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HY3PcErbAAEMiPZ.jpg" width="700" alt="Affiche de conférence sur les motifs de céramique ancienne">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [小小东](https://x.com/xiaoxiaodong) | [X / Twitter](https://x.com/xiaoxiaodong/status/2129587210098028716) | 2026-12-06 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2129587210098028716)**
-
-</div>
-
----
-
-### No. 29: Affiche de voyage moderniste vintage
-
-![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
-
-#### 📚 Description
-
-Crée une affiche de voyage de collection présentant un monument architectural à l’échelle monumentale, des lignes d’encre fluides, des champs de couleur organiques et une texture raffinée d’impression vintage.
-
-#### 🌟 Prompt
-
-Créez une affiche de voyage sophistiquée et de collection célébrant [CITY], avec [LANDMARK] comme unique …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Créez une affiche de voyage sophistiquée et de collection célébrant [CITY], avec [LANDMARK] comme unique sujet architectural dominant.
-
-Illustrez le monument à l’aide de lignes de contour à l’encre noire exceptionnellement délicates et fluides, inspirées du dessin en ligne continue et de l’abstraction moderniste lyrique. Préservez sa silhouette architecturale reconnaissable ainsi que ses détails structurels distinctifs, tout en laissant de longues lignes gracieuses et autonomes errer, se superposer, se croiser et se prolonger au-delà du bâtiment lui-même.
-
-Introduisez de grands champs irréguliers et organiques de couleurs plates, dérivant indépendamment des contours dessinés. Utilisez une palette vintage sobre composée d’ivoire pêche chaleureux, de jaune safran atténué, de bleu ardoise poudré, de rose saumon doux et de vert sauge désaturé.
-
-Composez le monument à une échelle monumentale, occupant la majeure partie de la toile, avec une mise en page asymétrique, des cadrages poétiques et un généreux espace de respiration. Intégrez de subtils motifs environnementaux propres au lieu ainsi qu’un petit nombre de silhouettes humaines délicatement dessinées pour donner l’échelle.
-
-Utilisez un fond de papier crème chaleureux, un grain fin, une subtile texture de pigment mat et la qualité tactile discrète des estampes d’art vintage.
-
-Ajoutez le nom de la ville dans une typographie petite, élégante et discrète, soigneusement intégrée à la composition.
-
-L’esthétique générale doit évoquer une fusion entre l’illustration moderniste du milieu du siècle, l’abstraction lyrique, l’art organique des champs de couleur et le dessin architectural expressif — raffinée, fantaisiste, intemporelle et digne d’une galerie.
-
-Évitez les contours épais, les blocs de couleur géométriques rigides, le photoréalisme, le rendu conventionnel à l’aquarelle, les dégradés, les effets tridimensionnels, l’excès de détails architecturaux et les compositions génériques d’affiches touristiques.
-
-Format vertical 4:5, affiche de voyage haut de gamme de qualité beaux-arts.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZVs91FaUAAKFKi.jpg" width="700" alt="Affiche de voyage moderniste vintage">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2131729953397834055) | 2026-12-12 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131729953397834055)**
-
-</div>
-
----
-
-### No. 30: Portrait nocturne en robe de dentelle vert forêt
-
-![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
-
-#### 📚 Description
-
-Recrée un portrait social ultraréaliste au flash direct dans un lounge nocturne, en conservant le visage, la pose, le fauteuil et le décor tout en recolorant la robe de dentelle noire en vert forêt profond.
-
-#### 🌟 Prompt
-
-Portrait vertical 9:14 ultraphotoréaliste d'une jeune femme assise dans un fauteuil lounge blanc arrondi au …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Portrait vertical 9:14 ultraphotoréaliste d'une jeune femme assise dans un fauteuil lounge blanc arrondi au sein d'un lieu nocturne sombre, photographiée de face avec un flash direct. Préserver fidèlement le visage, les yeux noisette-vert clair, la peau bronzée, les cheveux brun foncé plaqués avec une raie centrale, l'expression sérieuse, l'anatomie, la pose, la position des mains, la manucure française, les bijoux dorés, le cadrage et l'environnement de référence. Remplacer uniquement la robe noire par une minirobe corset en dentelle florale vert forêt profond #183D30, tout en conservant la doublure nude, le motif, les coutures, les bretelles, la couvrance et la texture. Maintenir la rambarde en bois, les personnes en arrière-plan, la chemise bleue rayée, la grande enceinte sombre, les ombres profondes et les imperfections réalistes d'un appareil numérique.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZe1F-YbAAABmGk.jpg" width="700" alt="Portrait nocturne en robe de dentelle vert forêt">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [filip](https://x.com/filipugc) | [X / Twitter](https://x.com/filipugc/status/2132372091580383673) | 2026-12-14 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132372091580383673)**
-
-</div>
-
----
-
-### No. 31: Étude de produit conceptuel de marque
+### No. 37: Étude de produit conceptuel de marque
 
 ![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
 
@@ -2019,50 +2316,57 @@ Un fond cyclorama de studio continu et impeccablement propre, dans une teinte pa
 
 ---
 
-### No. 32: Affiches émotionnelles à l’écriture sauvage
+### No. 38: Série d’affiches en illusion d’optique Deuxième Regard
 
 ![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
 
 #### 📚 Description
 
-Crée une série de quatre affiches verticales associant photographie argentique émotionnelle, lettrage expressionniste fluorescent et mise en page de magazine indépendant.
+Crée quatre affiches photographiques verticales mêlant illusions à double lecture, couleurs monochromes saturées, typographie suisse et esthétique publicitaire vintage.
 
 #### 🌟 Prompt
 
-Créez une série d’affiches artistiques émotionnelles autour du concept « écriture sauvage × photographie …
+Créez une série de 4 affiches verticales d’illusion d’optique au format 9:16, distinctes et autonomes, …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Créez une série d’affiches artistiques émotionnelles autour du concept « écriture sauvage × photographie argentique ».
+Créez une série de 4 affiches verticales d’illusion d’optique au format 9:16, distinctes et autonomes, intitulée « SECOND GLANCE ». Générez chaque affiche sous la forme d’une image individuelle en pleine résolution. Aucun collage, aucune grille ni composition combinée.
 
-【Thème de la série】 : Les verbes de la vie / VERBS OF LIFE
-【Nombre d’images】 : 4
-【Format】 : vertical 9:16
-【Langue du texte】 : titre principal en chinois + sous-titre en anglais
-【Exemples de thèmes】 : Désordre, Respirer, S’attarder et S’élancer — ils peuvent être remplacés.
+Combinez photographie conceptuelle surréaliste, design audacieux d’affiches culturelles européennes, typographie suisse et esthétique publicitaire vintage. Chaque image doit révéler un second sens lorsqu’on l’observe attentivement.
 
-Les quatre affiches doivent respectivement représenter :
+Utilisez des environnements monochromes fortement saturés, un éclairage directionnel spectaculaire, des ombres allongées, des matériaux réalistes, un subtil grain de pellicule analogique et des textures d’impression tactiles. Intégrez une typographie sans empattement condensée et surdimensionnée avec de plus petits textes éditoriaux. Faites en sorte que la typographie suive la composition, le mouvement et l’espace négatif de chaque scène.
 
-1. Désordre : une personne danse et tournoie librement sous une lumière rouge intense, tandis que des tracés fluorescents vert menthe suivent les trajectoires de son corps. Titre principal : « Nul besoin de vivre dans des réponses standardisées ».
-2. Respirer : une personne remonte dans une eau bleu profond vers une surface lumineuse, tandis que des tracés fluorescents rose vif s’épanouissent librement avec le courant. Titre principal : « Rends-toi à la liberté de respirer ».
-3. S’attarder : une prairie ouverte dans un crépuscule violet et rose, où une personne immobile ressent la brise du soir tandis que des tracés jaune abricot lumineux s’écoulent horizontalement avec le vent. Titre principal : « Ralentis, le monde ne s’en ira pas ».
-4. S’élancer : une route désertique sous un crépuscule orange et violet, où une jeune personne court vers l’horizon tandis que des tracés fluorescents jaune-vert prolongent la perspective de la route. Titre principal : « Là où le cœur conduit, avance sans t’arrêter ».
+SUNNY SIDE UP
 
-Utilisez une photographie émotionnelle réaliste en pleine page comme arrière-plan et associez-la à un immense lettrage manuscrit expressionniste, à des couleurs fluorescentes contrastées, à un grain de film 35 mm, à une texture rugueuse d’encre imprimée et à une mise en page éditoriale de magazine indépendant.
+Une photographie parfaitement prise à la verticale au-dessus de quatre danseuses adultes portant d’immenses jupes sculpturales irrégulières blanc ivoire et des chapeaux hémisphériques brillants jaune doré. Vues du dessus, elles ressemblent à des œufs au plat géants courant sur un sol vermillon éclatant. Les bras découverts, les bas noirs et les chaussures de danse à talons cirées révèlent l’illusion. Longues ombres cramoisies spectaculaires, tissu tourbillonnant et recadrage asymétrique sur les bords. Typographie noire surdimensionnée disposée en décalé.
 
-Le titre principal chinois doit employer des formes manuscrites libres et indomptées, avec des variations naturelles de pression, des réserves de brosse sèche, un fort contraste entre traits épais et fins et des prolongements exagérés. Rompez la ligne d’écriture conventionnelle grâce à des changements d’échelle, une disposition irrégulière, des inclinaisons et une composition asymétrique. Faites croître le texte naturellement avec le mouvement de la personne, l’orientation de l’environnement et l’émotion, afin qu’il devienne un élément central de l’image.
+Texte : “SUNNY SIDE UP”, “Breakfast in Motion”, “A celebration of food, dance and everyday joy.”
 
-Le sous-titre anglais doit utiliser des capitales italiques, grasses, compactes, étroites et sans empattement, créant un contraste entre l’ordre et la liberté sauvage de l’écriture manuscrite. Ajoutez de courtes phrases liées au thème en chinois et en anglais, des informations éditoriales en petit corps, le logotype de la série et quelques tracés libres afin de produire une affiche complète, riche et hiérarchisée.
+OUT OF ORBIT
 
-La photographie doit préserver des postures humaines authentiques, une lumière et des ombres naturelles, des couleurs intenses, un grain argentique délicat et une atmosphère émotionnelle affirmée. Utilisez des environnements photographiques sombres pour mettre en valeur le texte lumineux aux couleurs contrastées. Les lettres doivent présenter une texture dense et matérielle d’encre imprimée, sans effet de lueur néon.
+Une photographie sportive en contre-plongée extrême dans un studio bleu cobalt électrique. Un ballon de basket orange photographié en macro domine le premier plan, entouré d’un anneau métallique argenté incliné qui passe derrière et visuellement à travers la sphère, créant l’illusion de Saturne. Un basketteur en plein vol, vêtu d’une tenue de sport vintage ivoire, tend la main vers l’immense ballon. Perspective forcée extrême, texture détaillée du caoutchouc, reflets métalliques et anatomie dynamique. Immense typographie ivoire traversant le bas de la composition.
 
-Les quatre créations doivent conserver un langage typographique, une texture photographique, une logique chromatique et une mise en page éditoriale cohérents. Cependant, la composition, l’action de la personne, le mouvement du texte et la relation entre image et typographie doivent être conçus indépendamment pour chaque thème.
+Texte : “OUT OF ORBIT”, “Gravity is a challenge.”, “Movement. Balance. Freedom.”
 
-Évitez les photographies ordinaires simplement surmontées de texte, les polices calligraphiques standard, les mises en page mécaniques, le minimalisme excessif, l’apparence d’une affiche motivationnelle bon marché, les textures CGI artificielles, les décorations dénuées de sens, les textes illisibles, les filigranes et les numéros d’œuvre.
+TAKE FLIGHT
 
-Générez successivement quatre affiches artistiques indépendantes, complètes et en haute définition. Produisez chaque affiche séparément, sans collage ni grille de quatre images.
+Une femme vêtue d’une robe fluide bleu cobalt lance quatre livres ouverts ivoire dans les airs devant un mur jaune citron saturé. Un éclairage directionnel soigneusement positionné transforme leurs pages courbes en immenses silhouettes d’oiseaux en vol, uniquement grâce aux ombres projetées. Un grand livre recadré au premier plan, un mouvement diagonal ascendant et une typographie noire inclinée de manière spectaculaire. Aucun véritable oiseau.
+
+Texte : “TAKE FLIGHT”, “Open a book. Go somewhere else.”, “A celebration of reading and imagination.”
+
+THE SPACE BETWEEN
+
+Deux profils adultes très proches se faisant face, une femme et un homme vêtus de tenues sculpturales noires, photographiés sur un fond vert émeraude vif. Leurs fronts, nez, lèvres, mentons et épaules dessinent précisément un calice classique uniquement grâce à l’espace négatif, dans l’esprit de l’illusion du vase de Rubin. Silhouettes photographiques profondes, subtils reflets cuivrés et textures réalistes de peau et de velours. Typographie ivoire répartie dans deux coins sombres opposés. Aucun vase physique.
+
+Texte : “THE SPACE BETWEEN”, “Two faces. One conversation.”, “What do you see in the silence?”
+
+Intégrez naturellement une petite signature « SECOND GLANCE » dans chaque composition.
+
+Conservez une direction artistique cohérente sur les quatre affiches tout en variant les angles de prise de vue, les relations spatiales, le placement de la typographie, le rythme visuel et les techniques d’illusion. Chaque affiche doit posséder sa propre composition distinctive et une surprise visuelle immédiatement reconnaissable.
+
+Évitez les mises en page génériques, les modèles répétés, les images de synthèse artificielles, les étoiles décoratives, la numérotation, les logos, les filigranes et les textes superflus. Restituez précisément toute la typographie. Générez quatre affiches finales indépendantes.
 ```
 
 </details>
@@ -2070,7 +2374,7 @@ Générez successivement quatre affiches artistiques indépendantes, complètes 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZgruoLaIAAOcNm.jpg" width="700" alt="Affiches émotionnelles à l’écriture sauvage">
+<img src="https://image.moge.ai/prompt_media/HZwSx8lbIAMgAQ2.jpg" width="700" alt="Série d’affiches en illusion d’optique Deuxième Regard">
 </div>
 
 <br>
@@ -2079,19 +2383,19 @@ Générez successivement quatre affiches artistiques indépendantes, complètes 
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2132502756271518205) | 2026-12-14 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2133601143158968709) | 2026-12-17 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132502756271518205)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133601143158968709)**
 
 </div>
 
 ---
 
-### No. 33: Planche d’exploration de logos de marque
+### No. 39: Planche d’exploration de logos de marque
 
 ![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
 
@@ -2191,49 +2495,25 @@ L’image finale doit ressembler à une planche sophistiquée d’exploration de
 
 ---
 
-### No. 34: Affiche photo éditoriale vintage en trame
+### No. 40: Affiche de conférence sur les motifs de céramique ancienne
 
 ![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
 
 #### 📚 Description
 
-Transforme une photo importée en une affiche éditoriale verticale, poétique et vintage, où le sujet traverse une grande typographie à empattements, avec une impression en trame colorée et une vignette de l’image originale.
+Crée une affiche verticale de conférence à l'esthétique muséographique, avec des strates de papier irrégulières, des motifs de céramique ancienne, du bleu minéral, du blanc gris-beige et une typographie éditoriale sobre.
 
 #### 🌟 Prompt
 
-À partir de la photo importée, créez une affiche poétique dans un style d’impression vintage, au format …
+Concevez une affiche dans le style d'une exposition muséale autour d'un thème précis. Commencez par …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-À partir de la photo importée, créez une affiche poétique dans un style d’impression vintage, au format vertical 3:4.
+Concevez une affiche dans le style d'une exposition muséale autour d'un thème précis. Commencez par transformer le contexte spatial et la structure des connaissances du thème en plusieurs aplats colorés irréguliers, dont les bords évoquent des strates de papier déchiré, décalées et imbriquées les unes dans les autres. Laissez dans la composition une large bande claire, sinueuse et vide. Ce vide ne doit pas être un simple fond, mais un parcours de lecture et un intervalle d'exposition séparant trois ensembles ordonnés : la date et le lieu en haut à gauche, le titre à droite et l'index en bas. L'objet central ou le symbole du thème ne doit apparaître dans les aplats que sous forme de dessin au trait, de silhouette semi-transparente ou d'empreinte partielle par frottage. La strate sombre supérieure accueille de fines gravures linéaires de motifs, tandis que les parties centrale et inférieure présentent des silhouettes pâles et à peine visibles. À côté du titre principal, placez un petit objet dessiné en lignes blanches très contrastées afin de créer un point d'accroche visuel. Adoptez la hiérarchie typographique sobre des cartels de musée : à gauche, de grands chiffres à empattements fins et de courtes lignes verticales forment une colonne temporelle ; à droite, un lourd bloc de titre chinois, évoquant une écriture ancienne ou une inscription gravée, ancre le fond clair, accompagné d'une petite explication en anglais avec empattements. En bas, terminez la composition par de très petits caractères noirs, de petites icônes et un code d'identification, en conservant beaucoup d'espace respirant. Extrayez les couleurs du thème, réduisez leur saturation, augmentez leur luminosité et appliquez-leur un traitement minéral. Conservez la plus grande surface dans un blanc ivoire chaleureux. Utilisez pour les blocs secondaires des couleurs sédimentaires chaudes liées au thème et, pour la zone d'exposition principale, des teintes froides de glaçure également liées au thème. Le brun foncé et le noir ne doivent servir qu'aux titres, aux motifs et aux petits textes. L'ensemble doit être lumineux, propre et peu contrasté, mais le grain du papier, de légères marbrures, de fines craquelures rappelant une glaçure et de subtils débordements d'encre doivent parcourir les surfaces colorées. Préservez la propreté des zones vides et évitez les effets lumineux modernes ainsi que les salissures épaisses.
 
-Commencez par étudier attentivement la photo et choisissez le sujet le plus distinctif, qui se prête naturellement à un prolongement vers le haut. Préservez la scène principale, le point de vue, la pose et les relations entre les sujets de la photo originale, sans ajouter d’objets inutiles.
-
-Transformez le tiers supérieur de l’image en une zone propre d’espace négatif, dans une teinte chaude de papier blanc cassé. Placez-y un court poème anglais sur deux lignes qui évoque l’atmosphère de la photo, dans une petite police de machine à écrire discrète.
-
-Au centre de l’image, choisissez un court mot anglais correspondant au thème de la photo et composez-le en grandes lettres capitales à empattements, avec un fort contraste entre les pleins et les déliés, dans une taille suffisante pour traverser toute l’image.
-
-Faites en sorte que le sujet photographique réaliste se prolonge naturellement vers le haut depuis la scène originale située en bas, traverse les grandes lettres et masque partiellement certains de leurs traits, puis dépasse clairement le sommet des lettres pour entrer dans l’espace négatif blanc cassé.
-
-Le sujet doit rester relié à la scène originale et conserver des proportions naturelles. Ajustez en priorité la position des lettres et le cadrage. N’étirez pas artificiellement la tête ou le cou, ne déformez pas le corps et ne créez pas d’objets flottants. Les lettres ne doivent être que partiellement masquées afin que le mot reste lisible.
-
-Finalisez l’ensemble de l’affiche comme un visuel unique et continu. Utilisez les contours du sujet, l’éclairage, les couleurs de l’arrière-plan et la densité des points de trame pour créer une transition naturelle entre la photo et l’espace négatif situé entre les lettres et autour du sujet. Évitez les montages donnant l’impression d’un rectangle divisé en sections supérieure et inférieure, les limites droites, les contours blancs de détourage et les dégradés artificiels.
-
-Choisissez la couleur des grandes lettres parmi les couleurs présentes dans la photo originale, comme celles des pétales de fleurs, des fruits, des branches et des feuilles, des murs, des plumes ou de l’eau. Harmonisez-la avec les couleurs dominantes de l’ensemble de l’image tout en garantissant une lisibilité et un contraste suffisants. Elle ne doit pas nécessairement être bleue. Utilisez une nuance plus sombre de la même famille chromatique pour le court poème et les légendes de détail.
-
-Tout en accentuant l’atmosphère créée par l’éclairage et les couleurs, en accord avec la photo originale, préservez ses caractéristiques distinctives et son caractère reconnaissable.
-
-Ajoutez, à l’intérieur des grandes lettres et de la photo stylisée, de fins points circulaires de trame d’impression couleur, densément regroupés et clairement visibles. Vous pouvez introduire un léger défaut de repérage entre les points d’encre cyan, magenta, jaune et d’autres couleurs. Rendez les points denses dans les zones sombres et espacés dans les zones claires.
-
-Donnez à l’ensemble de l’image l’apparence d’une impression couleur en trame de magazine vintage, plutôt que celle d’un simple bruit ou de rayures. Préservez la texture photographique réaliste du sujet et gardez relativement propre l’espace négatif blanc cassé situé en haut.
-
-Dans le coin supérieur droit, placez une vignette de la photo originale mesurant environ 15 à 18 % de la largeur de l’image. Affichez l’intégralité de la photo originale sans recadrage ni correction colorimétrique, en conservant son rapport d’aspect. Ajoutez une fine bordure et la mention exacte « ORIGINAL », en la positionnant de façon à ce qu’elle ne chevauche ni le poème ni le sujet.
-
-Finalisez l’ensemble avec un design sobre, raffiné et poétique. Veillez à l’exactitude du texte anglais et n’ajoutez pas de titres inutiles, de nouveaux filigranes ou de décorations sans rapport avec le visuel.
-
-Produisez uniquement une affiche finalisée. Ne la présentez pas sous la forme d’un collage ou d’une maquette.
+Transformez la composition en affiche pour une conférence publique consacrée aux motifs de céramique ancienne. Utilisez principalement un bleu minéral et un blanc ivoire gris pâle, avec une touche de brun foncé pour les motifs et le code d'identification. Dans la moitié supérieure, organisez les blocs en une bande horizontale de strates ; la zone sombre à motifs progresse de gauche à droite comme une empreinte par frottage que l'on déroule. Réservez une grande zone vide dans la moitié inférieure pour les informations de la conférence. Placez le grand titre horizontal en bas à gauche, tandis que la description anglaise descend verticalement le long d'une colonne étroite sur le côté droit. Format vertical 9:16.
 ```
 
 </details>
@@ -2241,7 +2521,7 @@ Produisez uniquement une affiche finalisée. Ne la présentez pas sous la forme 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYxPWlrWYAA9vR-.jpg" width="700" alt="Affiche photo éditoriale vintage en trame">
+<img src="https://image.moge.ai/prompt_media/HY3PcErbAAEMiPZ.jpg" width="700" alt="Affiche de conférence sur les motifs de céramique ancienne">
 </div>
 
 <br>
@@ -2250,35 +2530,35 @@ Produisez uniquement une affiche finalisée. Ne la présentez pas sous la forme 
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2129176345209123215) | 2026-12-05 |
+| [小小东](https://x.com/xiaoxiaodong) | [X / Twitter](https://x.com/xiaoxiaodong/status/2129587210098028716) | 2026-12-06 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2129176345209123215)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2129587210098028716)**
 
 </div>
 
 ---
 
-### No. 35: Personnage de film d’animation stylisé
+### No. 41: Caricature 3D Hyperréaliste de Célébrité
 
 ![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Crée une illustration 2D soignée d’un personnage de film d’animation aux proportions exagérées, aux traits expressifs et à l’identité reconnaissable.
+Crée une caricature 3D en pied d’une célébrité avec une tête surdimensionnée, des traits exagérés mais reconnaissables, une peau réaliste et un éclairage cinématographique sur fond blanc.
 
 #### 🌟 Prompt
 
-Concevez [PERSONNAGE/SUJET] comme un personnage de film d’animation stylisé. Utilisez des proportions …
+Une caricature 3D hyperréaliste de [célébrité], tête surdimensionnée, traits du visage exagérés mais …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Concevez [PERSONNAGE/SUJET] comme un personnage de film d’animation stylisé. Utilisez des proportions exagérées et attrayantes, des traits du visage expressifs, un langage formel épuré, des plis de vêtements soigneusement travaillés et des transitions de couleurs picturales. Préservez son identité reconnaissable et ses détails distinctifs. Illustration professionnelle de haute qualité destinée au développement d’une animation, illustration 2D soignée, texture subtile et arrière-plan neutre. Pas de planche de personnage, pas de poses multiples, pas de texte.
+Une caricature 3D hyperréaliste de [célébrité], tête surdimensionnée, traits du visage exagérés mais reconnaissables, pores authentiques de la peau, ridules, imperfections naturelles, diffusion sous-surface, yeux réalistes, mèches de cheveux détaillées, [tenue emblématique], [pose expressive], proportions humoristiques, shaders de peau humaine réalistes, textures PBR haute résolution, rendu CGI photoréaliste, éclairage cinématographique de studio, personnage en pied, fond blanc épuré
 ```
 
 </details>
@@ -2286,7 +2566,7 @@ Concevez [PERSONNAGE/SUJET] comme un personnage de film d’animation stylisé. 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZQ4ihwaAAA1TG3.jpg" width="700" alt="Personnage de film d’animation stylisé">
+<img src="https://image.moge.ai/prompt_media/HZfq1zPbgAAjBDi.jpg" width="700" alt="Caricature 3D Hyperréaliste de Célébrité">
 </div>
 
 <br>
@@ -2295,35 +2575,35 @@ Concevez [PERSONNAGE/SUJET] comme un personnage de film d’animation stylisé. 
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Aleena Amir](https://x.com/aleenaamiir) | [X / Twitter](https://x.com/aleenaamiir/status/2131390708234027164) | 2026-12-11 |
+| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2132431183472742426) | 2026-12-14 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131390708234027164)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132431183472742426)**
 
 </div>
 
 ---
 
-### No. 36: Portrait classique avec thé et chat noir
+### No. 42: Portrait nocturne en robe de dentelle vert forêt
 
 ![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
 
 #### 📚 Description
 
-Crée un portrait raffiné et légèrement mystérieux d’une jeune femme en robe rose tenant une tasse ornée, avec un chat noir sur ses genoux dans un décor classique.
+Recrée un portrait social ultraréaliste au flash direct dans un lounge nocturne, en conservant le visage, la pose, le fauteuil et le décor tout en recolorant la robe de dentelle noire en vert forêt profond.
 
 #### 🌟 Prompt
 
-Un portrait captivant d’une jeune femme aux cheveux noirs, courts et lisses, avec une frange droite, …
+Portrait vertical 9:14 ultraphotoréaliste d'une jeune femme assise dans un fauteuil lounge blanc arrondi au …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Un portrait captivant d’une jeune femme aux cheveux noirs, courts et lisses, avec une frange droite, regardant directement le spectateur de ses saisissants yeux bleus, avec un maquillage rose subtil. Elle porte une élégante robe rose foncé à col montant, ornée d’une superposition de dentelle sur les épaules et les bras, ainsi que d’un corsage ajusté. Dans sa main droite, elle tient délicatement une tasse à thé décorative en céramique, richement agrémentée de touches dorées et d’un motif classique. Assise dans ce qui semble être un décor d’époque somptueusement orné, avec une grande peinture dans un cadre doré ouvragé floutée à l’arrière-plan, elle accueille sur ses genoux un chat noir au pelage brillant et aux yeux dorés, complétant cette scène sophistiquée et légèrement mystérieuse.
+Portrait vertical 9:14 ultraphotoréaliste d'une jeune femme assise dans un fauteuil lounge blanc arrondi au sein d'un lieu nocturne sombre, photographiée de face avec un flash direct. Préserver fidèlement le visage, les yeux noisette-vert clair, la peau bronzée, les cheveux brun foncé plaqués avec une raie centrale, l'expression sérieuse, l'anatomie, la pose, la position des mains, la manucure française, les bijoux dorés, le cadrage et l'environnement de référence. Remplacer uniquement la robe noire par une minirobe corset en dentelle florale vert forêt profond #183D30, tout en conservant la doublure nude, le motif, les coutures, les bretelles, la couvrance et la texture. Maintenir la rambarde en bois, les personnes en arrière-plan, la chemise bleue rayée, la grande enceinte sombre, les ombres profondes et les imperfections réalistes d'un appareil numérique.
 ```
 
 </details>
@@ -2331,7 +2611,7 @@ Un portrait captivant d’une jeune femme aux cheveux noirs, courts et lisses, a
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZaUittaAAAUxIw.jpg" width="700" alt="Portrait classique avec thé et chat noir">
+<img src="https://image.moge.ai/prompt_media/HZe1F-YbAAABmGk.jpg" width="700" alt="Portrait nocturne en robe de dentelle vert forêt">
 </div>
 
 <br>
@@ -2340,19 +2620,19 @@ Un portrait captivant d’une jeune femme aux cheveux noirs, courts et lisses, a
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Smiling Khan](https://x.com/AIwithkhan) | [X / Twitter](https://x.com/AIwithkhan/status/2132054810958438754) | 2026-12-13 |
+| [filip](https://x.com/filipugc) | [X / Twitter](https://x.com/filipugc/status/2132372091580383673) | 2026-12-14 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132054810958438754)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132372091580383673)**
 
 </div>
 
 ---
 
-### No. 37: Transformations sculpturales de produits
+### No. 43: Transformations sculpturales de produits
 
 ![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
 
@@ -2409,24 +2689,61 @@ Une photographie conceptuelle haut de gamme d'une montre-bracelet sophistiquée 
 
 ---
 
-### No. 38: Scène rétrofuturiste symétrique de 1965
+### No. 44: Collection d’affiches de cinéma surréalistes
 
 ![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
 
 #### 📚 Description
 
-Crée une scène cinématographique photoréaliste au rétrofuturisme des années 1960, avec une composition symétrique, des décors réels, une lumière douce et un grain de pellicule 35 mm.
+Crée quatre affiches verticales indépendantes pour des films fictifs, avec des métaphores visuelles monumentales, de minuscules personnages, une peinture postimpressionniste expressive et une typographie cinématographique intégrée.
 
 #### 🌟 Prompt
 
+Générez une collection de 4 affiches de cinéma surréalistes originales sous la forme de 4 images séparées, …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
 ```
-[Sujet et action] dans [décor], photogramme photoréaliste d'un film de Wes Anderson, rétrofuturisme de 1965, cadrage symétrique, décors réels, lumière cinématographique douce, grain de pellicule 35 mm --ar 4:5 --raw
+Générez une collection de 4 affiches de cinéma surréalistes originales sous la forme de 4 images séparées, chacune au format vertical 9:16. Créez chaque affiche individuellement et ne les combinez jamais dans une grille ou un collage.
+
+Direction artistique :
+Peinture postimpressionniste expressive avec des traits fluides de pastel à l’huile, de la gouache appliquée au pinceau sec, des pigments superposés, un grain de papier visible et de délicates traces de griffure. Utilisez de larges coups de pinceau directionnels, des couleurs contrastées, des jeux d’échelle dramatiques et des métaphores visuelles surréalistes. Rendez les forces invisibles perceptibles grâce au mouvement de la peinture.
+
+Typographie :
+Utilisez des lettres majuscules élégantes, ultra-condensées et dessinées à la main. Intégrez naturellement chaque titre à la composition en suivant les courbes, les espaces négatifs et le mouvement du sujet. Ajoutez une accroche poétique, des noms fictifs d’acteurs, les crédits du réalisateur et un bloc compact de crédits cinématographiques. Donnez à chaque affiche sa propre mise en page.
+
+Créez ces quatre affiches dans l’ordre suivant :
+
+MURMURATION
+Une colossale baleine à bosse entièrement formée de milliers d’oiseaux en vol, devant un coucher de soleil fluide aux tons bleu sarcelle et abricot. Ses nageoires et sa queue se dissolvent en oiseaux individuels. Un minuscule observateur se tient dans des herbes côtières balayées par le vent. Courbez le titre sous le ventre de la baleine.
+Accroche : Le ciel se souvient de la mer.
+
+BREATH OF FIRE
+Un vieux souffleur de verre souffle une immense sphère de verre en fusion ressemblant au soleil. Une délicate canne de soufflage relie ses lèvres à des couches tourbillonnantes de verre ambré, vermillon et chauffé à blanc. Ombres violet profond et profil latéral dramatique. Placez le mot surdimensionné FIRE juste sous la sphère.
+Accroche : Il a donné au soleil son dernier souffle.
+
+THIN ICE
+Une vue aérienne verticale d’une patineuse solitaire en robe écarlate traversant un lac gelé aux tons pâles. La trace gracieuse de ses patins devient progressivement un gigantesque abîme bleu nuit. Placez THIN et ICE de part et d’autre de la glace fracturée, avec un léger décalage.
+Accroche : Encore un tour.
+
+THE LAST BELL
+Une immense cloche de bronze patinée, vue en contre-plongée extrême. Un minuscule gardien de cloche tire sur une corde tendue tandis que l’impact courbe le ciel, l’océan et un village lointain pour former de vastes ondes sonores cobalt et dorées. Courbez le titre ivoire en suivant le mouvement des ondes.
+Accroche : Certains sons survivent au monde.
+
+Maintenez une identité artistique cohérente entre les quatre affiches tout en variant la perspective, la composition, la palette de couleurs, le mouvement visuel et la typographie.
+
+Chaque image doit ressembler à une affiche achevée de film indépendant, être immédiatement reconnaissable au format vignette et révéler de riches détails peints à la main lorsqu’on l’observe de près.
+
+Pas de photoréalisme, de CGI, de modèles génériques, de bordures décoratives, de numérotation, de filigranes ni de texte supplémentaire. Produisez 4 images séparées en pleine résolution.
 ```
+
+</details>
 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZarWnmXIAAWNr4.jpg" width="700" alt="Scène rétrofuturiste symétrique de 1965">
+<img src="https://image.moge.ai/prompt_media/HZwKDUSaIAAAgpw.jpg" width="700" alt="Collection d’affiches de cinéma surréalistes">
 </div>
 
 <br>
@@ -2435,19 +2752,19 @@ Crée une scène cinématographique photoréaliste au rétrofuturisme des année
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [MayorkingAI](https://x.com/MayorKingAI) | [X / Twitter](https://x.com/MayorKingAI/status/2132080535690518608) | 2026-12-13 |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2133595393422426432) | 2026-12-17 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132080535690518608)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133595393422426432)**
 
 </div>
 
 ---
 
-### No. 39: Exploration de logo en quatre directions
+### No. 45: Exploration de logo en quatre directions
 
 ![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
 
@@ -2559,7 +2876,396 @@ L’image finale doit ressembler à une planche professionnelle d’exploration 
 
 ---
 
-### No. 40: Série d’affiches pour une exposition d’art japonais
+### No. 46: Affiche photo éditoriale vintage en trame
+
+![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
+
+#### 📚 Description
+
+Transforme une photo importée en une affiche éditoriale verticale, poétique et vintage, où le sujet traverse une grande typographie à empattements, avec une impression en trame colorée et une vignette de l’image originale.
+
+#### 🌟 Prompt
+
+À partir de la photo importée, créez une affiche poétique dans un style d’impression vintage, au format …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+À partir de la photo importée, créez une affiche poétique dans un style d’impression vintage, au format vertical 3:4.
+
+Commencez par étudier attentivement la photo et choisissez le sujet le plus distinctif, qui se prête naturellement à un prolongement vers le haut. Préservez la scène principale, le point de vue, la pose et les relations entre les sujets de la photo originale, sans ajouter d’objets inutiles.
+
+Transformez le tiers supérieur de l’image en une zone propre d’espace négatif, dans une teinte chaude de papier blanc cassé. Placez-y un court poème anglais sur deux lignes qui évoque l’atmosphère de la photo, dans une petite police de machine à écrire discrète.
+
+Au centre de l’image, choisissez un court mot anglais correspondant au thème de la photo et composez-le en grandes lettres capitales à empattements, avec un fort contraste entre les pleins et les déliés, dans une taille suffisante pour traverser toute l’image.
+
+Faites en sorte que le sujet photographique réaliste se prolonge naturellement vers le haut depuis la scène originale située en bas, traverse les grandes lettres et masque partiellement certains de leurs traits, puis dépasse clairement le sommet des lettres pour entrer dans l’espace négatif blanc cassé.
+
+Le sujet doit rester relié à la scène originale et conserver des proportions naturelles. Ajustez en priorité la position des lettres et le cadrage. N’étirez pas artificiellement la tête ou le cou, ne déformez pas le corps et ne créez pas d’objets flottants. Les lettres ne doivent être que partiellement masquées afin que le mot reste lisible.
+
+Finalisez l’ensemble de l’affiche comme un visuel unique et continu. Utilisez les contours du sujet, l’éclairage, les couleurs de l’arrière-plan et la densité des points de trame pour créer une transition naturelle entre la photo et l’espace négatif situé entre les lettres et autour du sujet. Évitez les montages donnant l’impression d’un rectangle divisé en sections supérieure et inférieure, les limites droites, les contours blancs de détourage et les dégradés artificiels.
+
+Choisissez la couleur des grandes lettres parmi les couleurs présentes dans la photo originale, comme celles des pétales de fleurs, des fruits, des branches et des feuilles, des murs, des plumes ou de l’eau. Harmonisez-la avec les couleurs dominantes de l’ensemble de l’image tout en garantissant une lisibilité et un contraste suffisants. Elle ne doit pas nécessairement être bleue. Utilisez une nuance plus sombre de la même famille chromatique pour le court poème et les légendes de détail.
+
+Tout en accentuant l’atmosphère créée par l’éclairage et les couleurs, en accord avec la photo originale, préservez ses caractéristiques distinctives et son caractère reconnaissable.
+
+Ajoutez, à l’intérieur des grandes lettres et de la photo stylisée, de fins points circulaires de trame d’impression couleur, densément regroupés et clairement visibles. Vous pouvez introduire un léger défaut de repérage entre les points d’encre cyan, magenta, jaune et d’autres couleurs. Rendez les points denses dans les zones sombres et espacés dans les zones claires.
+
+Donnez à l’ensemble de l’image l’apparence d’une impression couleur en trame de magazine vintage, plutôt que celle d’un simple bruit ou de rayures. Préservez la texture photographique réaliste du sujet et gardez relativement propre l’espace négatif blanc cassé situé en haut.
+
+Dans le coin supérieur droit, placez une vignette de la photo originale mesurant environ 15 à 18 % de la largeur de l’image. Affichez l’intégralité de la photo originale sans recadrage ni correction colorimétrique, en conservant son rapport d’aspect. Ajoutez une fine bordure et la mention exacte « ORIGINAL », en la positionnant de façon à ce qu’elle ne chevauche ni le poème ni le sujet.
+
+Finalisez l’ensemble avec un design sobre, raffiné et poétique. Veillez à l’exactitude du texte anglais et n’ajoutez pas de titres inutiles, de nouveaux filigranes ou de décorations sans rapport avec le visuel.
+
+Produisez uniquement une affiche finalisée. Ne la présentez pas sous la forme d’un collage ou d’une maquette.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HYxPWlrWYAA9vR-.jpg" width="700" alt="Affiche photo éditoriale vintage en trame">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2129176345209123215) | 2026-12-05 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2129176345209123215)**
+
+</div>
+
+---
+
+### No. 47: Affiche de voyage moderniste vintage
+
+![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
+
+#### 📚 Description
+
+Crée une affiche de voyage de collection présentant un monument architectural à l’échelle monumentale, des lignes d’encre fluides, des champs de couleur organiques et une texture raffinée d’impression vintage.
+
+#### 🌟 Prompt
+
+Créez une affiche de voyage sophistiquée et de collection célébrant [CITY], avec [LANDMARK] comme unique …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Créez une affiche de voyage sophistiquée et de collection célébrant [CITY], avec [LANDMARK] comme unique sujet architectural dominant.
+
+Illustrez le monument à l’aide de lignes de contour à l’encre noire exceptionnellement délicates et fluides, inspirées du dessin en ligne continue et de l’abstraction moderniste lyrique. Préservez sa silhouette architecturale reconnaissable ainsi que ses détails structurels distinctifs, tout en laissant de longues lignes gracieuses et autonomes errer, se superposer, se croiser et se prolonger au-delà du bâtiment lui-même.
+
+Introduisez de grands champs irréguliers et organiques de couleurs plates, dérivant indépendamment des contours dessinés. Utilisez une palette vintage sobre composée d’ivoire pêche chaleureux, de jaune safran atténué, de bleu ardoise poudré, de rose saumon doux et de vert sauge désaturé.
+
+Composez le monument à une échelle monumentale, occupant la majeure partie de la toile, avec une mise en page asymétrique, des cadrages poétiques et un généreux espace de respiration. Intégrez de subtils motifs environnementaux propres au lieu ainsi qu’un petit nombre de silhouettes humaines délicatement dessinées pour donner l’échelle.
+
+Utilisez un fond de papier crème chaleureux, un grain fin, une subtile texture de pigment mat et la qualité tactile discrète des estampes d’art vintage.
+
+Ajoutez le nom de la ville dans une typographie petite, élégante et discrète, soigneusement intégrée à la composition.
+
+L’esthétique générale doit évoquer une fusion entre l’illustration moderniste du milieu du siècle, l’abstraction lyrique, l’art organique des champs de couleur et le dessin architectural expressif — raffinée, fantaisiste, intemporelle et digne d’une galerie.
+
+Évitez les contours épais, les blocs de couleur géométriques rigides, le photoréalisme, le rendu conventionnel à l’aquarelle, les dégradés, les effets tridimensionnels, l’excès de détails architecturaux et les compositions génériques d’affiches touristiques.
+
+Format vertical 4:5, affiche de voyage haut de gamme de qualité beaux-arts.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZVs91FaUAAKFKi.jpg" width="700" alt="Affiche de voyage moderniste vintage">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2131729953397834055) | 2026-12-12 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131729953397834055)**
+
+</div>
+
+---
+
+### No. 48: Portrait classique avec thé et chat noir
+
+![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
+
+#### 📚 Description
+
+Crée un portrait raffiné et légèrement mystérieux d’une jeune femme en robe rose tenant une tasse ornée, avec un chat noir sur ses genoux dans un décor classique.
+
+#### 🌟 Prompt
+
+Un portrait captivant d’une jeune femme aux cheveux noirs, courts et lisses, avec une frange droite, …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Un portrait captivant d’une jeune femme aux cheveux noirs, courts et lisses, avec une frange droite, regardant directement le spectateur de ses saisissants yeux bleus, avec un maquillage rose subtil. Elle porte une élégante robe rose foncé à col montant, ornée d’une superposition de dentelle sur les épaules et les bras, ainsi que d’un corsage ajusté. Dans sa main droite, elle tient délicatement une tasse à thé décorative en céramique, richement agrémentée de touches dorées et d’un motif classique. Assise dans ce qui semble être un décor d’époque somptueusement orné, avec une grande peinture dans un cadre doré ouvragé floutée à l’arrière-plan, elle accueille sur ses genoux un chat noir au pelage brillant et aux yeux dorés, complétant cette scène sophistiquée et légèrement mystérieuse.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZaUittaAAAUxIw.jpg" width="700" alt="Portrait classique avec thé et chat noir">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Smiling Khan](https://x.com/AIwithkhan) | [X / Twitter](https://x.com/AIwithkhan/status/2132054810958438754) | 2026-12-13 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132054810958438754)**
+
+</div>
+
+---
+
+### No. 49: Comparatif photo et pin's en émail
+
+![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
+
+#### 📚 Description
+
+Crée une composition verticale en deux parties comparant une photo originale à un pin's de collection en émail inspiré du même sujet et présenté en macrophotographie produit.
+
+#### 🌟 Prompt
+
+Créez, à partir de la photo que j'ai importée, une image verticale divisée en deux parties, supérieure et …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Créez, à partir de la photo que j'ai importée, une image verticale divisée en deux parties, supérieure et inférieure, mesurant 1086 × 1448 pixels avec un rapport de 3:4. Les deux visuels doivent être réunis dans une seule image finale, placés l'un contre l'autre verticalement sans espace et s'étendant sur toute la largeur.
+
+【Partie supérieure | Photo originale】
+Placez la photo originale dans la zone supérieure de 1086 × 707 pixels. Conservez la pose, l'orientation, les proportions, les couleurs et les caractéristiques distinctives originales du sujet. Si la photo originale est au format vertical, prolongez naturellement l'arrière-plan sur les côtés. Veillez à préserver l'intégralité du sujet, sans étirement, déformation ni recadrage des détails importants.
+
+【Partie inférieure | Pin's en émail】
+Dans la zone inférieure de 1086 × 741 pixels, représentez un pin's de collection en émail dur inspiré du même sujet. Conservez l'orientation et la pose du sujet ainsi que la position relative des éléments clés de la photo originale, tout en simplifiant le design sous la forme d'une illustration mignonne, nette et plate permettant une comparaison visuelle immédiate avec la partie supérieure.
+
+Créez un contour métallique sur mesure suivant les contours du sujet et utilisez des lignes dorées polies et légèrement surélevées pour séparer les aplats de couleur. Sélectionnez quatre à cinq couleurs dominantes de la photo originale et complétez-les avec du blanc, du noir et de l'or. Remplissez chaque section d'un émail lisse et brillant, avec de doux reflets sur les surfaces émaillées et les bords métalliques. Intégrez un ou deux petits détails de la photo originale comme éléments décoratifs — par exemple, transformez des flocons de neige en points dorés, utilisez des lignes gravées pour représenter les nervures des feuilles ou soulignez les ondulations de l'eau avec un fin fil doré.
+
+【Présentation et éclairage】
+Posez le pin's à plat sur une carte de support souple de couleur crème. Placez à proximité une petite attache papillon dorée, en laissant visible une partie de la tige métallique à l'endroit où le bord du pin's est légèrement relevé. Adoptez un style de macrophotographie de produit avec une lumière douce et diffuse et des ombres naturelles. Assurez-vous que le pin's, les accessoires et la carte de support sont entièrement visibles dans le cadre, avec une quantité appropriée d'espace négatif autour des bords. Le texte de l'étiquette en papier doit être écrit exactement ainsi : "LIMITED EDITION No. 07,", en respectant les majuscules, les espaces et les points. Cette ligne doit être le seul texte présent dans l'image ; n'ajoutez aucun titre, filigrane ou libellé comparatif « avant-après ».
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZMFAgYaAAA-kSG.jpg" width="700" alt="Comparatif photo et pin&#x27;s en émail">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2131052806853611969) | 2026-12-10 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131052806853611969)**
+
+</div>
+
+---
+
+### No. 50: Série d’affiches expérimentales sur les frontières des sens
+
+![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
+
+#### 📚 Description
+
+Crée quatre affiches verticales d’art contemporain explorant la vue, l’ouïe, le toucher et l’odorat à travers une photographie poétique, une typographie bilingue expérimentale, un grain argentique prononcé et des couleurs contrastées.
+
+#### 🌟 Prompt
+
+Créez une série d’affiches d’art contemporain expérimentales dotées d’un langage visuel unifié autour de …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+Créez une série d’affiches d’art contemporain expérimentales dotées d’un langage visuel unifié autour de 【Thème de la série :】 et de 【Quatre sous-thèmes :】. Le thème par défaut est « Les frontières des sens », décliné autour de la vue, de l’ouïe, du toucher et de l’odorat.
+
+Style visuel :
+
+Mélangez photographie artistique poétique, composition typographique expérimentale en chinois et en anglais, texture argentique à gros grain, esthétique d’impression bichromique très contrastée et design éditorial asymétrique. Les images doivent présenter des couleurs intenses, des ombres profondes, des hautes lumières translucides, des textures de matières authentiques et une densité d’informations riche et rythmée, avec la qualité graphique d’un magazine d’art indépendant et d’une affiche culturelle contemporaine.
+
+Conception centrale :
+
+Pour chaque affiche, choisissez un sujet photographique porteur d’une métaphore visuelle et créez un lien organique entre les phénomènes physiques, les propriétés des matériaux et les formes typographiques. Faites participer le texte à la composition au lieu de le superposer simplement comme une information sur l’arrière-plan photographique.
+
+Les quatre affiches par défaut sont :
+
+Vue — « La lumière possède son propre langage » : bleu glacier et rouge carmin ; verre cannelé réfractant la silhouette d’une personne ; texte partiellement décalé.
+
+Ouïe — « Le son laisse des ondulations » : violet profond et or ambré ; vibrations à la surface de l’eau et propagation d’ondes ; typographie animée d’un mouvement évoquant un écho.
+
+Toucher — « La température possède une forme » : rouge corail et vert menthe glacé ; une paume appuie sur une membrane translucide ; le texte se déforme dans la direction de la pression exercée.
+
+Odorat — « Le souffle n’a pas de frontières » : vert émeraude et orange chaud ; feuilles végétales et brume à contre-jour ; le texte se dissipe progressivement en suivant le courant d’air.
+
+Typographie et mise en page :
+
+Utilisez des caractères chinois Song ou Mincho modernes présentant un fort contraste entre les pleins et les déliés, associés à une élégante sérif anglaise cursive et calligraphique. Décomposez le titre principal en groupes typographiques bilingues de tailles variées qui s’entrecroisent. Les longues courbes des lettres anglaises doivent se prolonger naturellement et répondre à la forme ainsi qu’à la direction du mouvement du sujet photographique.
+
+Ajoutez de courtes phrases bilingues liées au thème, des microtextes, des blocs géométriques semi-transparents et de fines lignes de guidage. Utilisez l’espace négatif pour élaborer une mise en page organique, établir une hiérarchie visuelle claire et créer un rythme équilibré entre zones denses et espaces ouverts.
+
+Cohérence de la série :
+
+Les quatre créations doivent conserver un système typographique, un langage photographique, une texture d’impression, une densité d’informations et une logique de contraste chaud-froid cohérents. Toutefois, redessinez la composition, la palette, la forme du sujet, le mouvement typographique et les graphismes secondaires en fonction de chaque thème. Chaque affiche doit posséder une expression artistique autonome et une réelle valeur d’usage.
+
+Évitez les modèles mécaniques, les grilles régulières, les superpositions ordinaires de texte et d’image, les effets néon bon marché, les rendus CGI excessivement lisses, le texte illisible, les décorations sans signification, les numéros, les logos et les filigranes.
+
+Générez directement quatre affiches verticales complètes et indépendantes au format 9:16. Produisez chaque affiche séparément et ne les assemblez pas en collage, en grille de quatre images ou sur une planche de présentation.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HZrDr_BaQAAZKD8.jpg" width="700" alt="Série d’affiches expérimentales sur les frontières des sens">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2133241657357385886) | 2026-12-16 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2133241657357385886)**
+
+</div>
+
+---
+
+### No. 51: Planche de Design de Signature
+
+![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
+
+#### 📚 Description
+
+Transforme un nom dactylographié en quatre signatures manuscrites nettement différentes — fluide, anguleuse, en boucle et minimale — sur une planche verticale 9:16.
+
+#### 🌟 Prompt
+
+[Nom] : {ex. Amelia Rose} [Couleur de Fond Supérieur] : {ex. bleu poussiéreux, rose sourd, vert forêt, …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
+```
+[Nom] : {ex. Amelia Rose}
+[Couleur de Fond Supérieur] : {ex. bleu poussiéreux, rose sourd, vert forêt, bordeaux profond, ocre chaud}
+[Ratio Final] : 9:16
+
+Créez une planche de design verticale 9:16 « Name to Signature » qui transforme un nom anglais simple en quatre concepts de signature manuscrite nettement différents.
+
+Utilisez deux sections. Les 40% supérieurs montrent le nom original dactylographié, et les 60% inférieurs montrent quatre designs de signature.
+
+Pour la section supérieure, utilisez la couleur de fond sourde choisie avec une texture subtile de papier ou de tissu et une ombre naturelle douce. Ajoutez en haut un petit texte très espacé :
+
+NAME TO SIGNATURE
+
+Affichez le nom original au centre avec une police sans-serif neutre, grande et nette, comme Helvetica, Arial, Inter ou une typographie moderne similaire. Cela doit ressembler à du texte dactylographié normal, pas à de l'écriture manuscrite. Gardez la mise en page minimale et n'ajoutez ni slogans ni textes décoratifs.
+
+Pour la section inférieure, utilisez un fond de papier ivoire chaud avec un grain très subtil. Divisez-la en une grille 2×2 nette avec de fines lignes pointillées pâles, sans bordure extérieure.
+
+Créez quatre grandes signatures manuscrites noires pour le même nom. Elles doivent différer nettement en silhouette, rythme, direction de trait, abstraction et personnalité. Ne générez pas simplement quatre versions cursives semblables.
+
+Utilisez une écriture réaliste au stylo gel ou à plume, avec variation naturelle de pression, traits d'attaque plus légers, traits principaux plus appuyés, terminaisons effilées et légères irrégularités d'encre. Les lettres peuvent fusionner, s'étirer, se superposer, se simplifier, partager des traits ou devenir partiellement abstraites. L'objectif est le design de signature, non une lisibilité parfaite lettre par lettre.
+
+FLOW : Créez une signature gracieuse et fluide, aux traits liés souples, avec une ou deux longues queues balayées. Élégante, naturelle et crédible comme une vraie signature personnelle.
+
+EDGE : Créez une signature plus acérée et directionnelle, avec une inclinaison marquée, de hauts accents verticaux, des virages pointus, des croisements et des terminaisons décidées. Moderne, assurée et dans l'esprit mode.
+
+LOOP : Construisez la signature autour d'un grand geste de boucle expressif. Comprimez des parties du nom à l'intérieur ou en travers de la boucle et laissez un trait s'étendre vers l'extérieur comme un mouvement final fort. Gardez la boucle organique et manuscrite plutôt que géométriquement parfaite.
+
+MARK : Créez la version la plus minimale et abstraite. Réduisez le nom à environ 4 à 6 traits importants, souvent à partir des initiales ou des formes de lettres les plus fortes. Le résultat peut évoquer un monogramme personnel ou une marque de créateur plus qu'une écriture pleinement lisible.
+
+Pour des noms plus doux ou romantiques, MARK peut être remplacé par CHARM : une signature raffinée et utilisable avec un détail personnel discret, comme une terminaison en forme de minuscule cœur ou un geste floral minimal. Restez sobre et mature.
+
+Les quatre designs doivent paraître clairement différents au premier regard. FLOW fluide, EDGE acéré, LOOP expressif, MARK minimal.
+
+Gardez chaque signature assez grande pour dominer son quadrant. N'ajoutez pas de descriptions supplémentaires sous les libellés de style.
+
+N'ajoutez ni filigranes, ni numérotation, ni bordures décoratives, ni étoiles, ni couronnes, ni cœurs excessifs, ni icônes hors sujet, ni éléments graphiques inutiles.
+```
+
+</details>
+
+#### 🌁 Image générée
+
+<div align="center">
+<img src="https://image.moge.ai/prompt_media/HTPdS34bkAASdgt.jpg" width="700" alt="Planche de Design de Signature">
+</div>
+
+<br>
+
+<div align="center">
+
+| Auteur | Source | Publié le |
+| :---: | :---: | :---: |
+| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2104269253302014045) | 2026-09-27 |
+
+</div>
+
+<div align="center">
+
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2104269253302014045)**
+
+</div>
+
+---
+
+### No. 52: Série d’affiches pour une exposition d’art japonais
 
 ![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
 
@@ -2649,24 +3355,31 @@ Générez quatre affiches séparées, indépendantes et en haute résolution au 
 
 ---
 
-### No. 41: Planche de personnage style manga
+### No. 53: Personnage de film d’animation stylisé
 
 ![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Crée une planche de personnage dessinée à la main avec plusieurs angles et expressions faciales, des traits nets au crayon et au stylo-bille, et une douce palette pastel.
+Crée une illustration 2D soignée d’un personnage de film d’animation aux proportions exagérées, aux traits expressifs et à l’identité reconnaissable.
 
 #### 🌟 Prompt
 
+Concevez [PERSONNAGE/SUJET] comme un personnage de film d’animation stylisé. Utilisez des proportions …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
 ```
-Croquis d'une planche de personnage représentant un(e) [sujet], avec plusieurs angles et des variations expressives du visage, dessiné au crayon et au stylo-bille sur un fond blanc épuré. Palette de couleurs pastel douces, traits nets, contraste élevé, style manga dessiné à la main.
+Concevez [PERSONNAGE/SUJET] comme un personnage de film d’animation stylisé. Utilisez des proportions exagérées et attrayantes, des traits du visage expressifs, un langage formel épuré, des plis de vêtements soigneusement travaillés et des transitions de couleurs picturales. Préservez son identité reconnaissable et ses détails distinctifs. Illustration professionnelle de haute qualité destinée au développement d’une animation, illustration 2D soignée, texture subtile et arrière-plan neutre. Pas de planche de personnage, pas de poses multiples, pas de texte.
 ```
+
+</details>
 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZQOEfZbQAAvjLn.jpg" width="700" alt="Planche de personnage style manga">
+<img src="https://image.moge.ai/prompt_media/HZQ4ihwaAAA1TG3.jpg" width="700" alt="Personnage de film d’animation stylisé">
 </div>
 
 <br>
@@ -2675,19 +3388,19 @@ Croquis d'une planche de personnage représentant un(e) [sujet], avec plusieurs 
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2131344046346158299) | 2026-12-11 |
+| [Aleena Amir](https://x.com/aleenaamiir) | [X / Twitter](https://x.com/aleenaamiir/status/2131390708234027164) | 2026-12-11 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131344046346158299)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131390708234027164)**
 
 </div>
 
 ---
 
-### No. 42: Portrait au flash d’une femme avec un chat bondissant
+### No. 54: Portrait au flash d’une femme avec un chat bondissant
 
 ![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
 
@@ -2746,384 +3459,7 @@ Aucune bordure de pellicule, aucun artefact de numérisation, aucun HDR, aucune 
 
 ---
 
-### No. 43: Comparatif photo et pin's en émail
-
-![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
-
-#### 📚 Description
-
-Crée une composition verticale en deux parties comparant une photo originale à un pin's de collection en émail inspiré du même sujet et présenté en macrophotographie produit.
-
-#### 🌟 Prompt
-
-Créez, à partir de la photo que j'ai importée, une image verticale divisée en deux parties, supérieure et …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Créez, à partir de la photo que j'ai importée, une image verticale divisée en deux parties, supérieure et inférieure, mesurant 1086 × 1448 pixels avec un rapport de 3:4. Les deux visuels doivent être réunis dans une seule image finale, placés l'un contre l'autre verticalement sans espace et s'étendant sur toute la largeur.
-
-【Partie supérieure | Photo originale】
-Placez la photo originale dans la zone supérieure de 1086 × 707 pixels. Conservez la pose, l'orientation, les proportions, les couleurs et les caractéristiques distinctives originales du sujet. Si la photo originale est au format vertical, prolongez naturellement l'arrière-plan sur les côtés. Veillez à préserver l'intégralité du sujet, sans étirement, déformation ni recadrage des détails importants.
-
-【Partie inférieure | Pin's en émail】
-Dans la zone inférieure de 1086 × 741 pixels, représentez un pin's de collection en émail dur inspiré du même sujet. Conservez l'orientation et la pose du sujet ainsi que la position relative des éléments clés de la photo originale, tout en simplifiant le design sous la forme d'une illustration mignonne, nette et plate permettant une comparaison visuelle immédiate avec la partie supérieure.
-
-Créez un contour métallique sur mesure suivant les contours du sujet et utilisez des lignes dorées polies et légèrement surélevées pour séparer les aplats de couleur. Sélectionnez quatre à cinq couleurs dominantes de la photo originale et complétez-les avec du blanc, du noir et de l'or. Remplissez chaque section d'un émail lisse et brillant, avec de doux reflets sur les surfaces émaillées et les bords métalliques. Intégrez un ou deux petits détails de la photo originale comme éléments décoratifs — par exemple, transformez des flocons de neige en points dorés, utilisez des lignes gravées pour représenter les nervures des feuilles ou soulignez les ondulations de l'eau avec un fin fil doré.
-
-【Présentation et éclairage】
-Posez le pin's à plat sur une carte de support souple de couleur crème. Placez à proximité une petite attache papillon dorée, en laissant visible une partie de la tige métallique à l'endroit où le bord du pin's est légèrement relevé. Adoptez un style de macrophotographie de produit avec une lumière douce et diffuse et des ombres naturelles. Assurez-vous que le pin's, les accessoires et la carte de support sont entièrement visibles dans le cadre, avec une quantité appropriée d'espace négatif autour des bords. Le texte de l'étiquette en papier doit être écrit exactement ainsi : "LIMITED EDITION No. 07,", en respectant les majuscules, les espaces et les points. Cette ligne doit être le seul texte présent dans l'image ; n'ajoutez aucun titre, filigrane ou libellé comparatif « avant-après ».
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZMFAgYaAAA-kSG.jpg" width="700" alt="Comparatif photo et pin&#x27;s en émail">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Ziha](https://x.com/Ziha_ai) | [X / Twitter](https://x.com/Ziha_ai/status/2131052806853611969) | 2026-12-10 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131052806853611969)**
-
-</div>
-
----
-
-### No. 44: Abécédaire brodé d’excuses honnêtes
-
-![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
-
-#### 📚 Description
-
-Crée une photographie minimaliste d’un abécédaire brodé à la main qui transforme une excuse quotidienne en devise familiale traditionnelle avec seulement quatre couleurs de fil.
-
-#### 🌟 Prompt
-
-Photographie rapprochée d’un abécédaire brodé à la main sur du lin naturel couleur avoine, format vertical …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Photographie rapprochée d’un abécédaire brodé à la main sur du lin naturel couleur avoine, format vertical 9:16, prise de vue à plat, douce lumière du jour, sans tambour ni cadre. Motif : [VOTRE PETIT OBJET OU VOTRE SCÈNE]. Devise sur deux lignes, première ligne : [LIGNE UN], deuxième ligne : [LIGNE DEUX]. Tout est brodé avec un épais fil de coton : passé plat pour les formes remplies, point arrière pour les contours et nœuds français pour les petits points. Points individuels visibles, fil brillant, léger gaufrage du lin et trame du tissu clairement visible. Couleurs de fil exclusivement : vert forêt, rouille, crème et anthracite. Un petit motif au centre, une grande zone calme de lin nu tout autour et une fine bordure brodée de minuscules croix couleur rouille près des bords, comme sur un ancien abécédaire familial. La devise est brodée sous le motif en lettres capitales anthracite régulières au point arrière, orthographiée exactement comme indiqué, sans aucun autre texte.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZV3zP1XgAAvPJd.jpg" width="700" alt="Abécédaire brodé d’excuses honnêtes">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131743556754952211) | 2026-12-12 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131743556754952211)**
-
-</div>
-
----
-
-### No. 45: Planche de Design de Signature
-
-![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
-
-#### 📚 Description
-
-Transforme un nom dactylographié en quatre signatures manuscrites nettement différentes — fluide, anguleuse, en boucle et minimale — sur une planche verticale 9:16.
-
-#### 🌟 Prompt
-
-[Nom] : {ex. Amelia Rose} [Couleur de Fond Supérieur] : {ex. bleu poussiéreux, rose sourd, vert forêt, …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-[Nom] : {ex. Amelia Rose}
-[Couleur de Fond Supérieur] : {ex. bleu poussiéreux, rose sourd, vert forêt, bordeaux profond, ocre chaud}
-[Ratio Final] : 9:16
-
-Créez une planche de design verticale 9:16 « Name to Signature » qui transforme un nom anglais simple en quatre concepts de signature manuscrite nettement différents.
-
-Utilisez deux sections. Les 40% supérieurs montrent le nom original dactylographié, et les 60% inférieurs montrent quatre designs de signature.
-
-Pour la section supérieure, utilisez la couleur de fond sourde choisie avec une texture subtile de papier ou de tissu et une ombre naturelle douce. Ajoutez en haut un petit texte très espacé :
-
-NAME TO SIGNATURE
-
-Affichez le nom original au centre avec une police sans-serif neutre, grande et nette, comme Helvetica, Arial, Inter ou une typographie moderne similaire. Cela doit ressembler à du texte dactylographié normal, pas à de l'écriture manuscrite. Gardez la mise en page minimale et n'ajoutez ni slogans ni textes décoratifs.
-
-Pour la section inférieure, utilisez un fond de papier ivoire chaud avec un grain très subtil. Divisez-la en une grille 2×2 nette avec de fines lignes pointillées pâles, sans bordure extérieure.
-
-Créez quatre grandes signatures manuscrites noires pour le même nom. Elles doivent différer nettement en silhouette, rythme, direction de trait, abstraction et personnalité. Ne générez pas simplement quatre versions cursives semblables.
-
-Utilisez une écriture réaliste au stylo gel ou à plume, avec variation naturelle de pression, traits d'attaque plus légers, traits principaux plus appuyés, terminaisons effilées et légères irrégularités d'encre. Les lettres peuvent fusionner, s'étirer, se superposer, se simplifier, partager des traits ou devenir partiellement abstraites. L'objectif est le design de signature, non une lisibilité parfaite lettre par lettre.
-
-FLOW : Créez une signature gracieuse et fluide, aux traits liés souples, avec une ou deux longues queues balayées. Élégante, naturelle et crédible comme une vraie signature personnelle.
-
-EDGE : Créez une signature plus acérée et directionnelle, avec une inclinaison marquée, de hauts accents verticaux, des virages pointus, des croisements et des terminaisons décidées. Moderne, assurée et dans l'esprit mode.
-
-LOOP : Construisez la signature autour d'un grand geste de boucle expressif. Comprimez des parties du nom à l'intérieur ou en travers de la boucle et laissez un trait s'étendre vers l'extérieur comme un mouvement final fort. Gardez la boucle organique et manuscrite plutôt que géométriquement parfaite.
-
-MARK : Créez la version la plus minimale et abstraite. Réduisez le nom à environ 4 à 6 traits importants, souvent à partir des initiales ou des formes de lettres les plus fortes. Le résultat peut évoquer un monogramme personnel ou une marque de créateur plus qu'une écriture pleinement lisible.
-
-Pour des noms plus doux ou romantiques, MARK peut être remplacé par CHARM : une signature raffinée et utilisable avec un détail personnel discret, comme une terminaison en forme de minuscule cœur ou un geste floral minimal. Restez sobre et mature.
-
-Les quatre designs doivent paraître clairement différents au premier regard. FLOW fluide, EDGE acéré, LOOP expressif, MARK minimal.
-
-Gardez chaque signature assez grande pour dominer son quadrant. N'ajoutez pas de descriptions supplémentaires sous les libellés de style.
-
-N'ajoutez ni filigranes, ni numérotation, ni bordures décoratives, ni étoiles, ni couronnes, ni cœurs excessifs, ni icônes hors sujet, ni éléments graphiques inutiles.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HTPdS34bkAASdgt.jpg" width="700" alt="Planche de Design de Signature">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2104269253302014045) | 2026-09-27 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2104269253302014045)**
-
-</div>
-
----
-
-### No. 46: Collage de Mode Tennis Haut de Gamme
-
-![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
-
-#### 📚 Description
-
-Crée une campagne de tennis cinématographique en trois panneaux avec une athlète, un décor vert foncé, des poses éditoriales et une typographie audacieuse.
-
-#### 🌟 Prompt
-
-Collage cinématographique de mode sportive, mise en page en 3 panneaux ; dans le panneau supérieur, grande …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Collage cinématographique de mode sportive, mise en page en 3 panneaux ; dans le panneau supérieur, grande image principale d’une joueuse de tennis assise avec assurance sur une raquette de tennis inclinée et surdimensionnée, décor luxueux de court vert profond, sol brillant et réfléchissant, typographie surdimensionnée et audacieuse « PRÉCISION » en arrière-plan, éclairage éditorial dramatique, composition ultra-épurée et esthétique sportive haute couture.
-
-Panneau inférieur gauche : portrait rapproché de l’athlète avec une peau lumineuse, un maquillage minimaliste et une lumière douce ; les textes « CONCENTRATION » et « ÉNERGIE » sont placés subtilement.
-
-Panneau inférieur droit : pose accroupie en pied tenant la raquette, posture puissante, texte « LA DISCIPLINE MÈNE À LA DOMINATION », lignes de mise en page basées sur une grille et impression de branding sportif haut de gamme.
-
-Étalonnage cohérent, palette vert foncé et blanc, détails nets, ombres cinématographiques, style de campagne luxueuse, format 1:1. Créez quelque chose de similaire avec des textes différents.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HYqwCYcawAA8fJw.jpg" width="700" alt="Collage de Mode Tennis Haut de Gamme">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Aniya](https://x.com/aniyaintel) | [X / Twitter](https://x.com/aniyaintel/status/2128707338840498346) | 2026-12-04 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2128707338840498346)**
-
-</div>
-
----
-
-### No. 47: Série d’affiches de paysages poétiques
-
-![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
-
-#### 📚 Description
-
-Crée quatre affiches verticales de collection mêlant paysages monumentaux, minuscules silhouettes humaines, couleurs expressives et typographie poétique raffinée.
-
-#### 🌟 Prompt
-
-Créez une série cohérente de quatre affiches d’art poétiques indépendantes, verticales, au format 9:16. …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Créez une série cohérente de quatre affiches d’art poétiques indépendantes, verticales, au format 9:16.
-
-Thèmes des œuvres :
-
-1. Une orbite silencieuse : Une immense planète entourée d’anneaux au-dessus d’une silhouette solitaire et de nuages crépusculaires rose corail.
-« Quelque part, l’univers écoute. »
-
-2. La dernière braise : Un immense soleil doré derrière des montagnes pourpres, avec deux silhouettes marchant main dans la main.
-« Nous avons emporté la dernière lumière dans la nuit. »
-
-3. Lettres au ciel : Des enveloppes ivoire dérivent dans un coucher de soleil doré tandis qu’une minuscule silhouette tend la main vers elles.
-« Puisse le vent transmettre ce que les mots ne peuvent dire. »
-
-4. La voile céleste : Un nuage monumental en forme de voile s’élève au-dessus d’un océan bleu lavande, sous le regard d’une silhouette solitaire.
-« Certains rêves sont nés pour naviguer au-delà de la mer. »
-
-Direction artistique :
-
-Associez la peinture de paysage romantique, l’illustration expressive en aplats de couleur, une esthétique d’animation stylisée et un design éditorial raffiné.
-
-Utilisez de grandes masses de couleurs cohérentes, des silhouettes organiques, des textures mates de gouache, des coups de pinceau mesurés et de vastes espaces négatifs chromatiques. Mettez l’accent sur des couleurs riches, des rehauts lumineux, des ombres profondes et colorées, ainsi que sur le contraste d’échelle spectaculaire entre de minuscules silhouettes humaines et des décors monumentaux.
-
-Privilégiez l’abstraction artistique, les formes élégantes et la narration émotionnelle plutôt que les détails réalistes.
-
-Typographie et mise en page : Intégrez naturellement à la composition une typographie ivoire chaude :
-
-- En haut : « LÀ OÙ LE MONDE DEVIENT POÉSIE » en délicates lettres capitales largement espacées.
-- Dans la partie inférieure : Le titre de chaque œuvre dans une calligraphie manuscrite élégante et fluide.
-- En dessous : Son sous-titre poétique dans une typographie serif italique raffinée.
-- En bas : Une fine ligne horizontale et « UN PAYSAGE POÉTIQUE » en petites lettres capitales.
-
-Conservez des marges généreuses, des espacements raffinés et une typographie cohérente, tout en variant les compositions, les palettes et les atmosphères émotionnelles.
-
-Créez des affiches d’art de collection possédant le raffinement de couvertures de recueils de poésie, et non de simples fonds d’écran d’anime.
-
-Évitez le photoréalisme, le rendu 3D, les détails excessifs, les coups de pinceau fragmentés, la lueur numérique et l’encombrement visuel.
-
-Générez quatre affiches 9:16 distinctes et complètes. Sans collage, grille, numérotation, bordure, logo ni filigrane.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZMHM-qa8AAnYlp.jpg" width="700" alt="Série d’affiches de paysages poétiques">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2131055672704020688) | 2026-12-10 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131055672704020688)**
-
-</div>
-
----
-
-### No. 48: Éditorial haute couture à l’heure bleue de Santorin
-
-![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
-
-#### 📚 Description
-
-Crée un portrait éditorial haute couture d’une muse athlétique vêtue d’une robe en cotte de mailles argentée sur les marches de Santorin éclairées par la lune.
-
-#### 🌟 Prompt
-
-Thème : Atmosphère nocturne de haute couture en mer Égée. Composition · Appareil photo : Un cadrage vertical …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Thème :
-Atmosphère nocturne de haute couture en mer Égée.
-
-Composition · Appareil photo :
-Un cadrage vertical en moyen format adopte une perspective en contre-plongée sur des marches de pierre.
-
-Arrière-plan · Lumière :
-Le clair de lune et les nuances indigo baignent l’architecture blanche.
-
-Texture · Style :
-Un réalisme très contrasté souligne les reflets métalliques sur la pierre mate.
-
-Sujet :
-Une muse européenne de la mode âgée de vingt-cinq ans, au teint profondément hâlé par le soleil et à la silhouette athlétique puissante, s’immobilise en plein mouvement. Elle est saisie dans une posture féline, dynamique et accroupie, qui accentue une cambrure extrême de la colonne vertébrale et une tension physique spectaculaire devant le décor grec minimaliste.
-
-Personne · Expression :
-Son visage présente des pommettes sculptées et une mâchoire nette, encadrées par des ondulations de plage blond miel aux multiples nuances qui retombent sur son épaule. Ses yeux bleu saphir intenses fixent l’appareil d’un regard magnétique, tandis que ses lèvres brillantes restent légèrement entrouvertes dans une expression d’assurance dominante. Des détails cutanés réalistes, notamment la diffusion sous-cutanée et un fin duvet, apparaissent là où la lumière rasante révèle la texture microscopique des pores.
-
-Vêtement · Pose :
-Elle porte une robe haute couture au dos presque entièrement nu, composée de sequins bleu glacier tissés sur une base fluide en cotte de mailles argentée. La tenue possède de fines bretelles dos-nu et une échancrure vertigineuse qui descend sans interruption jusqu’à la base de la colonne, tout en épousant étroitement sa silhouette. Elle est accroupie très bas sur l’avant de ses pieds nus, un bras posé sur une marche supérieure pour assurer sa stabilité, tandis que son torse pivote énergiquement vers l’objectif afin de mettre en valeur l’éclat métallique.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZGLjZYW8AAFEuB.jpg" width="700" alt="Éditorial haute couture à l’heure bleue de Santorin">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Dominus Pellissier](https://x.com/iamdomprompt) | [X / Twitter](https://x.com/iamdomprompt/status/2130637545411166603) | 2026-12-09 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2130637545411166603)**
-
-</div>
-
----
-
-### No. 49: Publicité produit aux ingrédients en lévitation
+### No. 55: Publicité produit aux ingrédients en lévitation
 
 ![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
 
@@ -3161,24 +3497,37 @@ Une photographie publicitaire haut de gamme de [PRODUIT], entouré de ses ingré
 
 ---
 
-### No. 50: Visuel conceptuel de l’espace
+### No. 56: Affiche collage riso en contre-plongée extrême
 
 ![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
 
 #### 📚 Description
 
-Crée une interprétation visuelle libre et imaginative de l’espace.
+Crée une affiche éditoriale verticale montrant une personne en mouvement depuis le niveau du sol, avec un objet démesuré au premier plan, une texture photocopiée en trois encres et de petits fragments du quotidien dispersés.
 
 #### 🌟 Prompt
 
+Affiche éditoriale en collage vertical au format 9:16 sur papier blanc cassé chaud. Sujet principal : une …
+
+<details>
+<summary>Afficher le prompt complet</summary>
+
 ```
-Espace
+Affiche éditoriale en collage vertical au format 9:16 sur papier blanc cassé chaud. Sujet principal : une véritable photographie de {PERSON} saisie en plein mouvement, {ACTION}, vue depuis un angle de contre-plongée extrême au ras du sol, avec un puissant raccourci au grand-angle, de sorte que {GIANT_OBJECT} surgisse vers l'objectif et remplisse le tiers inférieur, tandis que la tête paraît petite et lointaine. La silhouette entière est traitée comme une trame grossière de photocopie : grain noir dense dans les ombres et aplats utilisant exactement {PALETTE}, comme une risographie en trois encres superposée à une photocopie. Silhouette détourée avec un fin bord blanc irrégulier, sans décor en arrière-plan.
+
+Autour de la silhouette, dispersés librement avec de généreux espaces de papier vide entre eux, {N} petits fragments semblables à des autocollants, réalisés volontairement dans des techniques mixtes et tous consacrés à {THEME} : {STICKERS}. Chaque fragment est petit, plat et légèrement incliné ; certains possèdent une fine bordure blanche d'autocollant, avec quelques minuscules gribouillis et flèches dessinés à la main entre eux.
+
+Titre : les mots "{HEADLINE}" écrits à la main avec un épais marqueur-pinceau noir et sec, de manière rugueuse et irrégulière, suivant en courbe le mouvement du corps près du haut. Aucun autre texte de grande taille.
+
+Repères stylistiques : grain xerox grossier en demi-teinte, encres directes plates et saturées, papier blanc cassé, collage de planche d'autocollants, raccourci extrême en contre-plongée. Exclure : rendu 3D, dégradés brillants, photographie réaliste en couleurs, mise en page en grille ordonnée, logos de marques, filigranes.
 ```
+
+</details>
 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZVFnqBXAAAfb5W.jpg" width="700" alt="Visuel conceptuel de l’espace">
+<img src="https://image.moge.ai/prompt_media/HZlr0lzXUAAlami.jpg" width="700" alt="Affiche collage riso en contre-plongée extrême">
 </div>
 
 <br>
@@ -3187,19 +3536,19 @@ Espace
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131686644575297961) | 2026-12-12 |
+| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2132855048757457097) | 2026-12-15 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131686644575297961)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2132855048757457097)**
 
 </div>
 
 ---
 
-### No. 51: Du croquis à la canette : prototype d'emballage
+### No. 57: Du croquis à la canette : prototype d'emballage
 
 ![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
 
@@ -3275,65 +3624,29 @@ Exactement une canette. Pas d'ingrédients, pas d'éclaboussure, pas de mains, p
 
 ---
 
-### No. 52: Série d’affiches sur l’artisanat japonais
+### No. 58: Collage de Mode Tennis Haut de Gamme
 
 ![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
 
 #### 📚 Description
 
-Crée quatre affiches verticales cohérentes pour une exposition muséale japonaise consacrée au verre, au bambou, à la laque et à l’indigo, associant une photographie artisanale réaliste à une typographie éditoriale bilingue expressive.
+Crée une campagne de tennis cinématographique en trois panneaux avec une athlète, un décor vert foncé, des poses éditoriales et une typographie audacieuse.
 
 #### 🌟 Prompt
 
-Créez une série cohérente de quatre affiches pour une exposition d’art japonais. Série : 造物の美 / THE ART OF …
+Collage cinématographique de mode sportive, mise en page en 3 panneaux ; dans le panneau supérieur, grande …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Créez une série cohérente de quatre affiches pour une exposition d’art japonais.
+Collage cinématographique de mode sportive, mise en page en 3 panneaux ; dans le panneau supérieur, grande image principale d’une joueuse de tennis assise avec assurance sur une raquette de tennis inclinée et surdimensionnée, décor luxueux de court vert profond, sol brillant et réfléchissant, typographie surdimensionnée et audacieuse « PRÉCISION » en arrière-plan, éclairage éditorial dramatique, composition ultra-épurée et esthétique sportive haute couture.
 
-Série : 造物の美 / THE ART OF MAKING
-Thèmes : verre, bambou, laque et indigo
-Langues : japonais et anglais
-Format : vertical 9:16
+Panneau inférieur gauche : portrait rapproché de l’athlète avec une peau lumineuse, un maquillage minimaliste et une lumière douce ; les textes « CONCENTRATION » et « ÉNERGIE » sont placés subtilement.
 
-Style visuel
+Panneau inférieur droit : pose accroupie en pied tenant la raquette, posture puissante, texte « LA DISCIPLINE MÈNE À LA DOMINATION », lignes de mise en page basées sur une grille et impression de branding sportif haut de gamme.
 
-Associez la conception sophistiquée des expositions muséales japonaises, l’artisanat traditionnel, la typographie éditoriale contemporaine et une esthétique d’impression raffinée.
-
-Utilisez une typographie japonaise Mincho surdimensionnée, d’élégantes polices anglaises avec empattements, des compositions asymétriques, des contrastes d’échelle spectaculaires, des cadrages audacieux, une composition typographique verticale et horizontale ainsi qu’une densité d’informations riche, mais équilibrée.
-
-Laissez la forme, la texture et les propriétés matérielles de chaque œuvre déterminer sa composition. La typographie et l’image doivent former une structure visuelle intégrée.
-
-Quatre concepts d’affiche
-
-1. 硝子の境 | BETWEEN LIGHT AND FORM
-Du verre bleu sculptural et un bol en verre ambré, avec une transparence et une réfraction réalistes, des champs chromatiques circulaires abstraits et une typographie bleu profond répartie dans la composition.
-
-2. 竹の間 | THE SPACE BETWEEN
-Une sculpture continue de bambou torsadé avec des structures tressées complexes, des fibres dorées naturelles, des espaces négatifs ouverts et une typographie vert mousse surdimensionnée.
-
-3. 漆の光 | THE LUSTRE OF LACQUER
-Un plateau surdimensionné en laque vermillon orné de motifs dorés de feuilles d’érable et un bol en laque noire décoré de branches de pin dorées finement travaillées et d’incrustations de nacre. Leurs silhouettes courbes doivent encadrer des caractères japonais monumentaux.
-
-4. 染めの形 | PATTERNS IN BLUE
-Du coton fluide teint à l’indigo présentant des chrysanthèmes ivoire, des motifs botaniques et des vagues traditionnelles. Associez des plis de tissu sculpturaux, des caractères japonais surdimensionnés et une typographie ivoire inversée.
-
-Design et qualité
-
-Conservez une typographie cohérente, un papier ivoire chaleureux, une texture d’impression subtile, une photographie des œuvres digne d’un musée, un artisanat authentique et des mises en page éditoriales bilingues sophistiquées.
-
-Incluez des titres japonais exacts, des descriptions curatoriales pertinentes, des mots-clés liés à l’artisanat et la signature commune de la série :
-
-造物の美
-THE ART OF MAKING
-
-Chaque affiche doit posséder une composition distincte, guidée par son contenu, tout en maintenant une forte cohérence visuelle dans l’ensemble de la série.
-
-Évitez les modèles génériques, les grilles rigides, le minimalisme excessif, les textes dépourvus de sens, les caractères japonais incorrects, le vieillissement artificiel, les effets CGI excessifs, les informations d’exposition inventées et les filigranes.
-
-Générez quatre affiches 9:16 séparées, indépendantes et en haute résolution. Aucun collage, aucune mise en page combinée et aucun mockup.
+Étalonnage cohérent, palette vert foncé et blanc, détails nets, ombres cinématographiques, style de campagne luxueuse, format 1:1. Créez quelque chose de similaire avec des textes différents.
 ```
 
 </details>
@@ -3341,7 +3654,7 @@ Générez quatre affiches 9:16 séparées, indépendantes et en haute résolutio
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HYi78m4bsAA6xV-.jpg" width="700" alt="Série d’affiches sur l’artisanat japonais">
+<img src="https://image.moge.ai/prompt_media/HYqwCYcawAA8fJw.jpg" width="700" alt="Collage de Mode Tennis Haut de Gamme">
 </div>
 
 <br>
@@ -3350,43 +3663,36 @@ Générez quatre affiches 9:16 séparées, indépendantes et en haute résolutio
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2128161803658313832) | 2026-12-02 |
+| [Aniya](https://x.com/aniyaintel) | [X / Twitter](https://x.com/aniyaintel/status/2128707338840498346) | 2026-12-04 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2128161803658313832)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2128707338840498346)**
 
 </div>
 
 ---
 
-### No. 53: Affiche éditoriale aux mains géantes dans le froid
+### No. 59: Planche de personnage style manga
 
 ![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
 
 #### 📚 Description
 
-Crée une affiche éditoriale verticale montrant un personnage stylisé dont les mains ou une autre partie du corps sont démesurément agrandies pour exprimer sa réaction au froid.
+Crée une planche de personnage dessinée à la main avec plusieurs angles et expressions faciales, des traits nets au crayon et au stylo-bille, et une douce palette pastel.
 
 #### 🌟 Prompt
 
-Cas d'usage : concept stylisé. Créez une affiche éditoriale verticale 9:16 finalisée représentant un …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
 ```
-Cas d'usage : concept stylisé. Créez une affiche éditoriale verticale 9:16 finalisée représentant un personnage dans le système visuel Chromatic Gesture Characters. Il s'agit d'une œuvre matricielle autonome sur papier blanc cassé bord à bord, sans maquette environnante. STYLE PRIORITAIRE : [CŒUR] Construisez une silhouette de personnage monumentale et asymétrique à partir de quelques cercles imbriqués, capsules aplaties, coins, membres effilés et grandes découpes de contour fluides ; agrandissez l'anatomie en fonction du geste émotionnel. [CŒUR] Utilisez des marques faciales presque noires et radicalement simplifiées ainsi que des accents sombres exprimant le poids ; les yeux, les sourcils et la bouche doivent apparaître comme des formes graphiques délibérément découpées plutôt que comme un dessin détaillé. [CŒUR] Associez un champ dominant rose vif ou magenta à un dégradé adjacent rouge chaud ou corail et à deux contrepoids froids saturés, sur un fond ouvert en papier blanc cassé. [CŒUR] Conservez la majorité des formes plates et nettement délimitées, avec des ombres localisées et aérographiées allant du sombre vers la couleur aux chevauchements ou aux articulations, ainsi que la fine texture d'impression indiquée ; la profondeur doit rester graphique. [CŒUR] Faites de l'interaction entre le personnage et l'objet le moteur de l'affiche ; un texte rare, petit, noir, gras, en capitales et sans empattement occupe une zone utile de l'espace négatif. [FLEXIBLE] Modifiez la pose, le regard, le cadrage, les rapports de taille et l'emplacement du titre afin que l'action soit lisible ; une vue en pied, un cadrage de profil, un geste enveloppant ou une disposition allongée sont tout aussi valables. [FLEXIBLE] Recomposez les formats portrait et paysage selon la largeur et la hauteur disponibles ; préservez la relation conceptuelle du cas tout en modifiant les chevauchements et le placement du point focal. SUJET : {SUJET_AVEC_UNE_PARTIE_DU_CORPS_GÉANTE} ACTION ET ÉMOTION : {CE_QUE_FONT_LES_MAINS} INTENTION GRAPHIQUE : {INTENTION_GRAPHIQUE} RÔLES DES COULEURS : {RÔLES_DES_COULEURS} COMPOSITION : {COMPOSITION} TEXTE : Affichez exactement une fois "{DEUX_OU_TROIS_MOTS}", sans guillemets ni ponctuation. Police grotesque sans empattement, simple, noire, grasse et en capitales ; petite légende éditoriale plutôt que grand titre. Autorisez des retours à la ligne flexibles dans une zone vide pertinente. Aucun autre texte ni logo. FINITION D'IMPRESSION : Fins points d'encre stochastiques, peu contrastés et semblables à une trame de demi-teinte, ainsi qu'un grain de papier d'environ 1 à 3 pixels pour un petit côté de 1 500 pixels ; surtout visibles dans les formes saturées et noires et très discrets sur le fond blanc cassé. Le grain sombre se concentre dans les chevauchements ombrés. Bords de silhouette nets ; dégradés pulvérisés doux et sélectifs allant du sombre vers la couleur à l'intérieur des formes superposées. Encre mate et formes graphiques principalement plates ; aucun rendu 3D brillant ni effet d'usure grossier. EXCLUSIONS : aucun mot supplémentaire, signature, logo, filigrane, nuage de vapeur autre que ceux décrits, doigt ou membre supplémentaire, peau réaliste, apparence de dessin animé détouré, plastique 3D, décor photographique, bordure, arrière-plan dense, titre surdimensionné ou décoration gratuite. Chaque main possède un pouce et quatre doigts, avec un poignet et une paume clairement définis.
+Croquis d'une planche de personnage représentant un(e) [sujet], avec plusieurs angles et des variations expressives du visage, dessiné au crayon et au stylo-bille sur un fond blanc épuré. Palette de couleurs pastel douces, traits nets, contraste élevé, style manga dessiné à la main.
 ```
-
-</details>
 
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZLjX2sXwAAkFnu.jpg" width="700" alt="Affiche éditoriale aux mains géantes dans le froid">
+<img src="https://image.moge.ai/prompt_media/HZQOEfZbQAAvjLn.jpg" width="700" alt="Planche de personnage style manga">
 </div>
 
 <br>
@@ -3395,41 +3701,54 @@ Cas d'usage : concept stylisé. Créez une affiche éditoriale verticale 9:16 fi
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Vigo Zhao](https://x.com/VigoCreativeAI) | [X / Twitter](https://x.com/VigoCreativeAI/status/2131019004479156563) | 2026-12-10 |
+| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2131344046346158299) | 2026-12-11 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131019004479156563)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131344046346158299)**
 
 </div>
 
 ---
 
-### No. 54: Portrait de mode royal fantastique en émeraude
+### No. 60: Éditorial haute couture à l’heure bleue de Santorin
 
 ![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
 
 #### 📚 Description
 
-Crée un portrait de mode fantastique ultraréaliste d'une femme élégante vêtue d'une robe en velours émeraude richement ornée, de bijoux royaux et de voiles dorés sous un éclairage cinématographique chaleureux.
+Crée un portrait éditorial haute couture d’une muse athlétique vêtue d’une robe en cotte de mailles argentée sur les marches de Santorin éclairées par la lune.
 
 #### 🌟 Prompt
 
-Créez un portrait de mode fantastique luxueux, original et ultraphotoréaliste d'une belle femme adulte à la …
+Thème : Atmosphère nocturne de haute couture en mer Égée. Composition · Appareil photo : Un cadrage vertical …
 
 <details>
 <summary>Afficher le prompt complet</summary>
 
 ```
-Créez un portrait de mode fantastique luxueux, original et ultraphotoréaliste d'une belle femme adulte à la peau claire, aux traits délicats, aux captivants yeux noisette, aux lèvres naturellement roses et aux longs cheveux brun foncé légèrement ondulés. Elle pose gracieusement de trois quarts profil, le regard tourné vers l'appareil photo, avec une expression calme et élégante.
+Thème :
+Atmosphère nocturne de haute couture en mer Égée.
 
-Elle porte une luxueuse robe en velours vert émeraude profond, ornée de broderies florales dorées complexes, d'un délicat travail de perles et d'ornements scintillants. La robe est pudique et entièrement couvrante, avec un col montant ainsi que les épaules, le dos, la poitrine et la taille couverts, sans peau apparente dans ces zones.
+Composition · Appareil photo :
+Un cadrage vertical en moyen format adopte une perspective en contre-plongée sur des marches de pierre.
 
-Parez-la de magnifiques boucles d'oreilles en or et émeraudes, de bijoux en perles, d'un élégant ornement frontal et d'un délicat voile de visage doré composé de fines chaînes pendantes et de minuscules perles. Un voile de tête fluide et translucide, ivoire et or, orné de broderies florales complexes, se drape gracieusement sur ses cheveux.
+Arrière-plan · Lumière :
+Le clair de lune et les nuances indigo baignent l’architecture blanche.
 
-Arrière-plan beige doux et flou, éclairage doré et chaleureux, texture de peau naturelle et réaliste, maquillage subtil, élégance royale, profondeur de champ cinématographique, photographie professionnelle de mode de luxe, objectif portrait de 85 mm, détails du visage nets, riche contraste entre l'émeraude et l'or, textures de tissu ultradétaillées, beauté naturelle, photoréalisme, qualité 8K, portrait vertical, format 4:5.
+Texture · Style :
+Un réalisme très contrasté souligne les reflets métalliques sur la pierre mate.
+
+Sujet :
+Une muse européenne de la mode âgée de vingt-cinq ans, au teint profondément hâlé par le soleil et à la silhouette athlétique puissante, s’immobilise en plein mouvement. Elle est saisie dans une posture féline, dynamique et accroupie, qui accentue une cambrure extrême de la colonne vertébrale et une tension physique spectaculaire devant le décor grec minimaliste.
+
+Personne · Expression :
+Son visage présente des pommettes sculptées et une mâchoire nette, encadrées par des ondulations de plage blond miel aux multiples nuances qui retombent sur son épaule. Ses yeux bleu saphir intenses fixent l’appareil d’un regard magnétique, tandis que ses lèvres brillantes restent légèrement entrouvertes dans une expression d’assurance dominante. Des détails cutanés réalistes, notamment la diffusion sous-cutanée et un fin duvet, apparaissent là où la lumière rasante révèle la texture microscopique des pores.
+
+Vêtement · Pose :
+Elle porte une robe haute couture au dos presque entièrement nu, composée de sequins bleu glacier tissés sur une base fluide en cotte de mailles argentée. La tenue possède de fines bretelles dos-nu et une échancrure vertigineuse qui descend sans interruption jusqu’à la base de la colonne, tout en épousant étroitement sa silhouette. Elle est accroupie très bas sur l’avant de ses pieds nus, un bras posé sur une marche supérieure pour assurer sa stabilité, tandis que son torse pivote énergiquement vers l’objectif afin de mettre en valeur l’éclat métallique.
 ```
 
 </details>
@@ -3437,7 +3756,7 @@ Arrière-plan beige doux et flou, éclairage doré et chaleureux, texture de pea
 #### 🌁 Image générée
 
 <div align="center">
-<img src="https://image.moge.ai/prompt_media/HZEaeCTaYAAy492.jpg" width="700" alt="Portrait de mode royal fantastique en émeraude">
+<img src="https://image.moge.ai/prompt_media/HZGLjZYW8AAFEuB.jpg" width="700" alt="Éditorial haute couture à l’heure bleue de Santorin">
 </div>
 
 <br>
@@ -3446,451 +3765,13 @@ Arrière-plan beige doux et flou, éclairage doré et chaleureux, texture de pea
 
 | Auteur | Source | Publié le |
 | :---: | :---: | :---: |
-| [Letty](https://x.com/LettyVesper) | [X / Twitter](https://x.com/LettyVesper/status/2130513216933675355) | 2026-12-09 |
+| [Dominus Pellissier](https://x.com/iamdomprompt) | [X / Twitter](https://x.com/iamdomprompt/status/2130637545411166603) | 2026-12-09 |
 
 </div>
 
 <div align="center">
 
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2130513216933675355)**
-
-</div>
-
----
-
-### No. 55: Affiche éditoriale de sport automobile vintage
-
-![Catégorie: Publicité & produit](https://img.shields.io/badge/Cat%C3%A9gorie-Publicit%C3%A9%20%26%20produit-lightgrey)
-
-#### 📚 Description
-
-Transforme la photo de référence d’une voiture en une affiche publicitaire verticale inspirée du sport automobile vintage, tout en préservant son identité réelle et en affichant la bonne marque dans une typographie éditoriale surdimensionnée.
-
-#### 🌟 Prompt
-
-Téléversez une image de référence avant de lancer la génération. AFFICHE ÉDITORIALE DE MARQUE AUTOMOBILE …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Téléversez une image de référence avant de lancer la génération.
-
-AFFICHE ÉDITORIALE DE MARQUE AUTOMOBILE
-
-Utilisez la photographie téléversée comme unique référence visuelle. Identifiez automatiquement le véritable constructeur et le modèle du véhicule. Affichez le nom correct du constructeur sous la forme d’une typographie d’arrière-plan surdimensionnée. Ne remplacez jamais la marque et n’inventez aucune identité pour le véhicule.
-
-IDENTITÉ DU VÉHICULE ET VERROUILLAGE DU DESIGN
-
-Préservez fidèlement l’identité reconnaissable du véhicule d’origine, ses proportions propres au modèle, sa silhouette, la forme de sa carrosserie, sa calandre, ses phares, sa face avant, ses vitres, ses éléments stylistiques emblématiques et ses détails distinctifs.
-
-Transformez le véhicule en une machine de sport automobile vintage haut de gamme tout en conservant l’identité authentique de son constructeur et le caractère original de son design.
-
-TRANSFORMATION SPORT AUTOMOBILE
-
-Ajoutez des modifications de course élégantes et conçues de manière professionnelle :
-- Jantes en alliage premium haute performance.
-- Pneus de sport automobile à profil bas.
-- Éléments de carrosserie aérodynamiques raffinés.
-- Livrée de course vintage de bon goût.
-- Numéro de course clairement visible sur la portière.
-- Habitacle de course sombre avec sièges baquets visibles.
-- Aileron arrière discret et proportionné.
-- Décalcomanies techniques de sport automobile discrètes.
-
-Toutes les modifications doivent compléter le véhicule d’origine sans dominer ni dénaturer son design.
-
-TYPOGRAPHIE DE MARQUE
-
-Placez le véritable nom du constructeur derrière la voiture dans une typographie immense, grasse et en capitales.
-
-Déterminez automatiquement la marque correcte à partir de la photographie de référence, qu’il s’agisse de BMW, JAGUAR, MERCEDES-BENZ, PORSCHE ou d’un autre constructeur.
-
-Utilisez un lettrage éditorial sophistiqué et surdimensionné, aux proportions géométriques épurées. Assurez-vous que le nom de la marque est correctement orthographié et visuellement intégré à la composition.
-
-N’utilisez aucun nom de constructeur sans rapport, aucune marque de substitution ni aucun logo automobile aléatoire.
-
-COMPOSITION ET DIRECTION ARTISTIQUE
-
-Affiche éditoriale automobile de luxe, verticale, au format 3:4.
-
-Placez le véhicule entier au premier plan dans une vue avant trois quarts spectaculaire, légèrement orientée vers le spectateur. Gardez l’intégralité du véhicule visible, notamment toutes les roues, les pare-chocs et les éléments aérodynamiques.
-
-Placez la typographie surdimensionnée du constructeur derrière le véhicule, en permettant à la voiture de chevaucher naturellement les lettres.
-
-Utilisez un espace négatif équilibré, un alignement précis, une hiérarchie visuelle forte et une mise en page sophistiquée digne d’une affiche de collection.
-
-ARRIÈRE-PLAN ET ENVIRONNEMENT
-
-Créez un studio sombre haut de gamme avec un dégradé sophistiqué bleu nuit ou anthracite, un sol réfléchissant continu et de subtiles ombres de contact.
-
-Conservez un environnement minimaliste, épuré et entièrement centré sur le véhicule.
-
-ÉCLAIRAGE ET MATÉRIAUX
-
-Utilisez un éclairage automobile de studio haut de gamme, avec des reflets élégants sur le capot, le toit et les panneaux latéraux. Créez des reflets de peinture réalistes, des vitrages détaillés, des surfaces métalliques raffinées, des pneus texturés et une réaction précise des matériaux.
-
-Utilisez un éclairage directionnel doux, un contraste maîtrisé, des reflets subtils et des ombres d’ancrage naturelles.
-
-STYLE VISUEL
-
-Publicité automobile de luxe, héritage du sport automobile vintage, design éditorial suisse minimaliste, photographie de campagne haut de gamme, rendu automobile 3D photoréaliste, typographie sophistiquée, direction artistique professionnelle en studio et affiche automobile de collection.
-
-PROMPT NÉGATIF
-
-Mauvais constructeur, modèle incorrect, marque substituée, design automobile générique, calandre modifiée, phares incorrects, proportions déformées, roues malformées, pneus asymétriques, modifications de course excessives, véhicule recadré, roues coupées, personnes, pilotes, véhicules supplémentaires, décors extérieurs, routes, bâtiments, aspect cartoon, illustration, reflets excessifs, typographie désordonnée, nom de marque mal orthographié, logos aléatoires, texte inutile, filigrane.
-
-VERROUILLAGE DU FORMAT
-
-Format vertical 3:4. Véhicule entier totalement visible. Visuel de campagne automobile en haute résolution, ultradétaillé et photoréaliste.
-
-EXIGENCE FINALE
-
-Identifiez automatiquement le véritable constructeur et le modèle du véhicule à partir de la photographie téléversée. Préservez l’identité d’origine et le design reconnaissable du véhicule tout en le transformant en une machine de sport automobile vintage haut de gamme.
-
-Affichez clairement le nom correct du constructeur derrière le véhicule. Le résultat final doit ressembler à une affiche de campagne automobile de luxe bénéficiant d’une direction artistique professionnelle, avec une identité de marque exacte, une présentation spectaculaire en studio et une qualité visuelle exceptionnelle.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HYjBJhzXAAArIE5.jpg" width="700" alt="Affiche éditoriale de sport automobile vintage">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Visual AI Club](https://x.com/visualaiclub) | [X / Twitter](https://x.com/visualaiclub/status/2128163221638934650) | 2026-12-02 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2128163221638934650)**
-
-</div>
-
----
-
-### No. 56: Affiche éditoriale en photographie et papier découpé
-
-![Catégorie: Visuels créatifs](https://img.shields.io/badge/Cat%C3%A9gorie-Visuels%20cr%C3%A9atifs-lightgrey)
-
-#### 📚 Description
-
-Crée une affiche éditoriale verticale haut de gamme associant une photographie réaliste du sujet à sa réinterprétation en diorama 3D de papier découpé, avec des motifs botaniques, des graphismes géométriques et une typographie à empattements vintage.
-
-#### 🌟 Prompt
-
-Créez une affiche artistique éditoriale verticale haut de gamme au format 3:4, divisée en deux panneaux et …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Créez une affiche artistique éditoriale verticale haut de gamme au format 3:4, divisée en deux panneaux et mettant en scène [SUJET PRINCIPAL], avec [COULEUR PRINCIPALE], [COULEUR SECONDAIRE] et [COULEUR D'ACCENT] comme palette dominante.
-Panneau supérieur — Réalité photographique (50 %)
-Affichez la photographie de référence originale en préservant l'identité, la tenue, la pose, les proportions, les accessoires et les caractéristiques visuelles distinctives du sujet. Utilisez des textures réalistes, une lumière naturelle douce, une composition équilibrée et une photographie éditoriale haut de gamme.
-Panneau inférieur — Réinterprétation artistique (50 %)
-Réinterprétez le même sujet sous la forme d'un diorama 3D complexe et artisanal en papier découpé, placé dans une ouverture organique aux bords festonnés. Entourez le sujet de sculptures en papier superposées inspirées de [ENVIRONNEMENT OU THÈME].
-Préservez les détails reconnaissables, les couleurs et la silhouette. Utilisez des bords de papier incurvés, une épaisseur de papier réaliste, des textures tactiles, des couches superposées et de délicates ombres ambiantes.
-Détails de conception graphique
-Utilisez un fond en papier texturé ivoire chaud, de fines lignes circulaires de construction, des repères géométriques, de petites icônes illustrées représentant le sujet, de petits nuanciers de couleurs, de subtils motifs botaniques et une typographie à empattements vintage sobre.
-Ajoutez un petit titre indiquant [TITRE] ainsi que le numéro d'édition [NUMÉRO D'ÉDITION].
-Maintenez une relation visuelle cohérente entre les deux panneaux.
-Ambiance : [TON ÉMOTIONNEL]. Design éditorial contemporain haut de gamme, ingénierie artisanale du papier, direction artistique sophistiquée et tirage de collection de qualité muséale.
-Prompt négatif : aucun filigrane, texte aléatoire, anatomie déformée, objet inutile ou composition encombrée.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZT5Ey1XYAEiFQy.jpg" width="700" alt="Affiche éditoriale en photographie et papier découpé">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Sharon Riley](https://x.com/Just_sharon7) | [X / Twitter](https://x.com/Just_sharon7/status/2131602577074577627) | 2026-12-12 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2131602577074577627)**
-
-</div>
-
----
-
-### No. 57: Affiche de logo gonflé en 3D
-
-![Catégorie: Branding & Interface](https://img.shields.io/badge/Cat%C3%A9gorie-Branding%20%26%20Interface-lightgrey)
-
-#### 📚 Description
-
-Crée une affiche éditoriale verticale 9:16 transformant un logo de marque en sculpture gonflée 3D sur papier grunge avec une typographie surdimensionnée.
-
-#### 🌟 Prompt
-
-Créez une affiche de branding expérimentale premium dans une composition verticale stricte 9:16. VARIABLE 01 …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Créez une affiche de branding expérimentale premium dans une composition verticale stricte 9:16.
-
-VARIABLE 01 — LOGO : [LOGO]
-VARIABLE 02 — STYLE : [STYLE]
-Utilisez le logo officiel et immédiatement reconnaissable de [LOGO] et son nom de marque correctement orthographié. Préservez la géométrie authentique du logo, les proportions, la silhouette, l'identité visuelle et les caractéristiques reconnaissables de la marque. Ne redessinez pas, ne modifiez pas, ne simplifiez pas et ne reconstruisez pas incorrectement le logo.
-
-Transformez le symbole principal de [LOGO] en un grand objet sculptural gonflé en 3D. Donnez-lui une construction pneumatique douce de ballon avec un volume épais et arrondi, une pression d'air réaliste, de subtiles rides sur les bords, un matériau étiré, de minuscules plis de compression, des surfaces courbes lisses, des coutures réalistes le cas échéant, une réponse de matériau premium, de forts reflets spéculaires, une occlusion ambiante, des reflets réalistes et de douces ombres de contact.
-
-Appliquez [STYLE] comme direction artistique principale. Le style choisi doit influencer le traitement du matériau 3D, le langage graphique, le caractère typographique, les textures de soutien, l'ambiance lumineuse et les éléments visuels secondaires tout en gardant la composition centrale cohérente.
-
-COMPOSITION VERROUILLÉE
-
-Utilisez un fond de papier grunge blanc cassé couvrant tout le canevas 9:16. Incluez de subtiles fibres de papier, plis, froissures, rayures, encre délavée, imperfections de photocopie, marques d'impression usées, grain léger, fragments de demi-teinte contenus, minuscules graphiques de repérage/croix et bords naturellement usés.
-
-Placez le nom de la marque « [LOGO] » en HAUT-CENTRE, centré horizontalement avec un espace généreux. Utilisez une typographie propre, en gras, très lisible, appropriée à la marque et au style sélectionné.
-
-LA PRÉCISION DU TEXTE EST CRITIQUE : « [LOGO] » doit être orthographié parfaitement. Gardez le nom de marque en haut plat, net, propre, lisible et non déformé. Pas de lettres malformées, de caractères dupliqués, de symboles aléatoires, de charabia ou de mots supplémentaires.
-
-Derrière le logo 3D, placez une énorme superposition typographique fixe indiquant « [LOGO] », couvrant une grande partie de la section centrale. Rendez cette typographie d'arrière-plan surdimensionnée, en gras et partiellement rognée par les bords du canevas. Appliquez une impression grunge/usée contrôlée à ce grand texte tout en gardant les lettres identifiables.
-
-Placez le symbole 3D gonflé de [LOGO] comme point focal central dominant, chevauchant la typographie d'arrière-plan surdimensionnée. L'objet doit occuper environ 50–60% de la hauteur de l'affiche, créant une séparation évidente premier plan/arrière-plan et une profondeur dimensionnelle.
-
-Maintenez une forte hiérarchie visuelle :
-
-Petit nom propre « [LOGO] » — haut-centre
-
-Énorme typographie fixe « [LOGO] » — centre/arrière-plan
-Logo 3D gonflé — point focal dominant au premier plan
-Détails techniques/grunge minimaux — décoration secondaire
-Gardez un espace négatif généreux autour de la composition. Utilisez une grille éditoriale, une asymétrie contrôlée, un espacement de design graphique premium, un alignement précis, une superposition sophistiquée, un éclairage de studio réaliste, une direction artistique publicitaire haut de gamme, un rendu 3D tactile et une finition d'affiche imprimée soignée.
-
-Le résultat final doit ressembler à identité de marque contemporaine × sculpture 3D gonflée × [STYLE] × design d'affiche éditoriale expérimentale.
-
-RÈGLES STRICTES : 9:16 uniquement, fond grunge blanc cassé, un seul logo gonflé principal, nom de marque toujours en haut-centre, superposition surdimensionnée du nom de marque derrière le logo, géométrie correcte du logo, orthographe parfaite du nom de marque, pas d'objets non liés, pas de micro-texte inutile, pas de mots aléatoires, pas d'erreurs de texte, pas de filigrane, pas d'environnement de maquette.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HSXWDOha8AAYaFY.jpg" width="700" alt="Affiche de logo gonflé en 3D">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Shams](https://x.com/ShamsAmin56) | [X / Twitter](https://x.com/ShamsAmin56/status/2100322168185974959) | 2026-09-16 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2100322168185974959)**
-
-</div>
-
----
-
-### No. 58: Affiche artistique japonaise à la poésie orientale
-
-![Catégorie: Supports marketing](https://img.shields.io/badge/Cat%C3%A9gorie-Supports%20marketing-lightgrey)
-
-#### 📚 Description
-
-Crée une affiche artistique japonaise sophistiquée avec des couleurs froides désaturées, de vastes espaces négatifs, des métaphores visuelles et une mise en page éditoriale raffinée.
-
-#### 🌟 Prompt
-
-【Thème de l'affiche】 : 【Sujet visuel principal】 : 【Titre principal et titre anglais】 : 【Informations sur la …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-【Thème de l'affiche】 :
-【Sujet visuel principal】 :
-【Titre principal et titre anglais】 :
-【Informations sur la marque / l'exposition / l'événement】 :
-【Palette principale】 : bleu-gris peu saturé, blanc brume et bleu-vert encre profond
-【Langue du texte】 : chinois / japonais / anglais / bilingue
-【Format】 : 9:16
-
-Concevez une affiche artistique dotée d'un langage graphique japonais mature et d'une esthétique poétique orientale, associant des couleurs froides peu saturées, un espace négatif d'inspiration orientale, des métaphores visuelles, une composition asymétrique et une mise en page éditoriale raffinée.
-
-Expression visuelle
-
-Construisez autour du thème un élément visuel central possédant sa propre signification symbolique. Vous pouvez utiliser des objets associés à une nature miniature, une géométrie architecturale et des jeux d'ombre et de lumière, des dessins au trait détaillés de spécimens naturels, une photographie poétique de paysage ou un collage artistique de textes et d'images.
-
-Exprimez le thème par des contrastes d'échelle, des relations entre réel et illusion, des niveaux spatiaux et des métaphores visuelles, afin que l'image elle-même possède une dimension narrative et une valeur artistique.
-
-Couleur et texture
-
-Utilisez du bleu brume, du bleu gris-vert, du bleu sel marin, du blanc papier chaud et du bleu-vert encre profond, avec la possibilité d'ajouter quelques touches de rouge vermillon sec.
-
-L'ensemble doit être lumineux, peu saturé, calme et transparent, avec de délicats jeux naturels d'ombre et de lumière, des matières réalistes et une texture d'impression haut de gamme sur papier d'art mat. Peu saturé sans être délavé, doux sans être flou, chaleureux sans paraître vieilli.
-
-Composition et typographie
-
-Adoptez une composition éditoriale asymétrique et un système de grille implicite, en combinant avec souplesse de vastes espaces négatifs, des caractères géants décalés, des barres latérales verticales, des superpositions de texte et d'image, des recadrages partiels et des contrastes d'échelle.
-
-Utilisez des polices Song raffinées, des polices japonaises Mincho, des caractères anglais avec empattements, de fines polices sans empattements et une petite quantité d'écriture manuscrite naturelle.
-
-Créez de riches contrastes de hiérarchie typographique et un rythme visuel grâce au mélange de textes horizontaux et verticaux, de titres géants, de grands chiffres pour la date, de notes en colonnes étroites, de fines lignes de séparation et de minuscules informations institutionnelles.
-
-Faites participer conjointement le texte et l'image à la composition, en faisant coexister de vastes espaces vides avec des zones localisées à forte densité éditoriale. En fonction du thème, prévoyez des contenus textuels pertinents tels que le titre, le sous-titre, une courte phrase thématique, la présentation de l'événement, la date et le lieu.
-
-Exigences générales
-
-Présentez un niveau de conception digne d'un studio professionnel de design graphique japonais, d'une exposition d'art contemporain et d'une publication indépendante. Les différents thèmes peuvent modifier le sujet, le moyen d'expression et la mise en page, tout en conservant une cohérence de couleurs, de polices, de texture d'impression et de langage graphique.
-
-De loin, l'affiche doit paraître minimaliste et visuellement percutante ; de près, elle doit révéler une grande richesse de détails artistiques et une belle typographie.
-
-Évitez les compositions préfabriquées, la simplification excessive, les effets bon marché, les textes dépourvus de sens, la numérotation aléatoire, les symboles scintillants en forme d'étoile à quatre branches et les filigranes.
-
-Produisez directement une affiche artistique en haute définition, avec un texte exact, une composition complète et une qualité visuelle professionnelle adaptée à l'impression.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HX-mTmeagAAHe6g.jpg" width="700" alt="Affiche artistique japonaise à la poésie orientale">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Larus Canus](https://x.com/MrLarus) | [X / Twitter](https://x.com/MrLarus/status/2125600491799490993) | 2026-11-25 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2125600491799490993)**
-
-</div>
-
----
-
-### No. 59: Dérive abstraite à l’aquarelle
-
-![Catégorie: Illustration & IP](https://img.shields.io/badge/Cat%C3%A9gorie-Illustration%20%26%20IP-lightgrey)
-
-#### 📚 Description
-
-Crée une illustration abstraite et aérienne de n’importe quel sujet avec de larges coups de pinceau libres, des pigments diffus, des formes simplifiées et un fond blanc.
-
-#### 🌟 Prompt
-
-```
-Lavis abstrait à l’aquarelle représentant un(e) [sujet], coups de pinceau amples, libres et surdimensionnés, larges formes colorées fluides, détails minimaux, diffusion douce des pigments, texture expressive mouillé sur mouillé, formes simplifiées, composition aérienne, aucun travail au trait, aucun contour, fond blanc
-```
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HZLEQJOagAAo3Gt.jpg" width="700" alt="Dérive abstraite à l’aquarelle">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Amira Zairi](https://x.com/azed_ai) | [X / Twitter](https://x.com/azed_ai/status/2130981390586155505) | 2026-12-10 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2130981390586155505)**
-
-</div>
-
----
-
-### No. 60: Portrait macro intime d’un couple
-
-![Catégorie: Photographie & image](https://img.shields.io/badge/Cat%C3%A9gorie-Photographie%20%26%20image-lightgrey)
-
-#### 📚 Description
-
-Crée un portrait macro ultraréaliste d’un couple se touchant doucement du bout du nez, avec une peau naturelle très détaillée et une chaude lumière d’heure dorée.
-
-#### 🌟 Prompt
-
-Créez un portrait beauté DSLR ultraphotoréaliste en très gros plan d’un couple partageant un moment tendre et …
-
-<details>
-<summary>Afficher le prompt complet</summary>
-
-```
-Créez un portrait beauté DSLR ultraphotoréaliste en très gros plan d’un couple partageant un moment tendre et intime, nez contre nez. Le bout de leurs nez se touche délicatement et leurs fronts se rejoignent presque, capturant un instant paisible d’affection, de réconfort et de connexion sincère.
-
-IDENTITÉ ET DÉTAILS DE LA PEAU :
-Préservez avec exactitude l’identité faciale, les proportions du visage, les traits distinctifs et l’apparence naturelle des deux personnes à partir des photos de référence. Rendez la texture de la peau exceptionnellement détaillée et réaliste sur les DEUX visages : pores visibles, léger duvet, fins poils du visage, plis naturels de la peau, taches de rousseur subtiles et texture cutanée authentique. Aucun lissage artificiel, aucun effet de peau plastique, aucun filtre de beauté et aucune retouche excessive.
-
-POSE ET EXPRESSION :
-Cadrez les deux visages extrêmement proches l’un de l’autre, vus sous un angle latéral légèrement diagonal. Le bout de leurs nez se touche délicatement. Leurs yeux sont doucement fermés ou ils se regardent avec tendresse. Expressions naturelles et détendues, avec de très légers sourires sincères. Capturez la douceur spontanée de l’instant plutôt qu’une pose romantique mise en scène.
-
-ÉCLAIRAGE :
-Une douce lumière d’heure dorée tombe sur leurs visages, créant de délicats reflets sur l’arête du nez, les joues et la texture de la peau. De légères ombres apportent de la profondeur sans masquer les détails. Atmosphère chaleureuse et onirique.
-
-APPAREIL ET COMPOSITION :
-Objectif macro professionnel de portrait de 100 mm, f/2.8, avec une profondeur de champ extrêmement faible. Les deux visages et les bouts de nez en contact sont parfaitement nets, devant un arrière-plan neutre magnifiquement flouté. Cadrage extrêmement serré, les visages occupant presque toute l’image.
-
-STYLE :
-Une campagne luxueuse de soins de la peau rencontre la photographie de couple intime et artistique. Peau humaine naturelle, microdétails extraordinaires, anatomie faciale réaliste, chaleur cinématographique, émotion authentique, qualité DSLR professionnelle et photoréalisme 8K.
-
-Composition verticale 9:13. Aucun texte, aucun filigrane et aucune modification artificielle des visages.
-```
-
-</details>
-
-#### 🌁 Image générée
-
-<div align="center">
-<img src="https://image.moge.ai/prompt_media/HY1wiVGboAAYv_9.jpg" width="700" alt="Portrait macro intime d’un couple">
-</div>
-
-<br>
-
-<div align="center">
-
-| Auteur | Source | Publié le |
-| :---: | :---: | :---: |
-| [Ozair AI](https://x.com/Ozayrr_irl) | [X / Twitter](https://x.com/Ozayrr_irl/status/2129481964591911268) | 2026-12-06 |
-
-</div>
-
-<div align="center">
-
-**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2129481964591911268)**
+**[👉 Voir le prompt complet & copier →](https://moge.ai/fr/prompt/image/2130637545411166603)**
 
 </div>
 
